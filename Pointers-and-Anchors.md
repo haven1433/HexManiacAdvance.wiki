@@ -59,8 +59,8 @@ You can Right-Click on an anchor to list the pointers leading to it. If there ar
 
 Select any byte in the data, then type '^', followed by a name and optionally a format. If you enter a format, HMA will automatically try to re-interpret the current data using that format. For example, if you see bytes that you think are text, try clicking on it and typing something like:
 
-`^myNewText""'
+`^myNewText""`
 
-And then hit space to commit the anchor. If the data can be interpreted as text, you'll see the change immediately. If it can't, HMA will show you an error.
+And then hit space to commit the anchor. If the data can be interpreted as text, you'll see the change immediately. If it can't, HMA will display an error.
 
 For more information about adding new anchors with formats, see the [[Supported Formats]] page.
