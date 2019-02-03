@@ -1,0 +1,22 @@
+# Main Interface
+
+![](https://imgur.com/XIROOVj)
+
+Once you load a file, the main interface has a few differences to other hex editors you would use.
+* Instead of showing a text representation off to the side, text is recognized and translated inline.
+* Pointers are shown as an address surrounded by angle braces. If the data is known, a name can be shown instead of an address.
+* Locations being pointed to (anchors) have a small hat (^) next to them so you can easily see where data begins. You can right-click on the anchor to get a list of addresses that point to it.
+
+# Tools
+
+On the right edge of the application, you can find a list of tools. Each tool provides a rich editing experience for a specific type of data. Generally, tools support automatically moving data if the data grows to no longer fit at its current address.
+
+## Text Tool
+
+![](https://imgur.com/ykHSJOR)
+
+Ctrl+Click on a string to automatically open the string tool. This tool's width matches the width of the game's dialog box for easy line management.
+
+The text tool can be used to modify individual text, or text in an array of data, such as what's shown in the screenshot.
+* Text modified in the tool will be automatically resized and repointed as needed.
+* Text from an array will truncate based on the arrays limits, to keep the text from every growing beyond its allowed size.
