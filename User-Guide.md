@@ -3,3 +3,4 @@ Here you can find detailed information about the features and capabilities of He
 * [[Glossary]]: a list of terms used in the editor and documentation.
 * [[Overview of the Interface]]: a brief summary of where everything is in the editor.
 * [[Pointers and Anchors]]: an overview of some of the coolest features.
+* [[List of Auto Anchors]]: provides a list of anchors that the editor will find automatically.
