@@ -9,14 +9,23 @@ Once you load a file, the main interface has a few differences to other hex edit
 
 # Tools
 
-On the right edge of the application, you can find a list of tools. Each tool provides a rich editing experience for a specific type of data. Generally, tools support automatically moving data if the data grows to no longer fit at its current address.
+On the left edge of the application, you can find a list of tools. Each tool provides a rich editing experience for a specific type of data. Generally, tools support automatically moving data if the data grows to no longer fit at its current address.
 
 ## Text Tool
 
 ![](https://i.imgur.com/ykHSJOR.png)
 
-Ctrl+Click on a string to automatically open the string tool. This tool's width matches the width of the game's dialog box for easy line management.
+`(Note that the screenshot shows the tool on the right. In the current version of the editor, the tools are instead on the left.)`
+
+Ctrl+Click on a string to automatically open the text tool. This tool's width matches the width of the game's dialog box for easy line management.
 
 The text tool can be used to modify individual text, or text in an array of data, such as what's shown in the screenshot.
 * Text modified in the tool will be automatically resized and repointed as needed.
 * Text from an array will truncate based on the arrays limits, to keep the text from every growing beyond its allowed size.
+
+## Table Tool
+
+![](https://i.imgur.com/tATdy4i.png)
+
+Right Click on a table to show an option to open the table tool. This shows the same information from the table, but only a single element, with labels next to every item. It also provides drop-downs for enumerations (such as types, abilities, and items) and gives a richer editing experience for text in the table. The main view is great for copy/paste or rich editing, but the table tool provides an experience more similar to what some competing tools provide.
+
