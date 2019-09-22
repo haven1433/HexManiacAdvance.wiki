@@ -31,3 +31,17 @@ HexManiacAdvance automatically finds the Egg Moves. You can go to them by choosi
 You can edit the move or pokemon directly by just typing in the value that you want with any entry selected. For example, you can select an entry and then type `PoisonPowder` to make the pokemon able to learn PoisonPowder via breeding. Or you can type '[Squirtle]' to change the current entry to Squirtle, meaning that future moves in the list are available for squirtle to learn via breeding. Autocomplete can assist you when looking for moves and pokemon.
 
 You can also edit a the list of Egg Moves using the Text tool. With either the pointer to the table selected or any entry in the table selected, open the Text tool. Then you'll be able to freely edit and reorder the moves and pokemon. This also lets you edit list using copy / paste. When using a tool, if you change the size of a table, HexManiacAdvance will automatically repoint the data for you to prevent collisions.
+
+# Tutor Moves
+
+## What are Tutor Moves?
+
+## How are they stored in the ROM?
+
+## How can I edit Tutor Moves with HexManiacAdvance?
+
+### Basic Editing
+
+### Advanced Editing
+
+
