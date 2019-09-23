@@ -35,13 +35,30 @@ You can also edit a the list of Egg Moves using the Text tool. With either the p
 # Tutor Moves
 
 ## What are Tutor Moves?
+Through FireRed, LeafGreen, and Emerald, you can find characters willing to teach your pokemon special moves. Each of these moves can usually only be taught once, but there's no reason that needs to be true: it's just the limit put into the game scripts. Each of these moves is teachable to only some pokemon.
 
 ## How are they stored in the ROM?
 
+The moves are stored in a simple list, where each move takes up 2 bytes. There is no terminator.
+
+The game also stores a compatibility table, which uses 1 bit per move to express what moves are learnable for each pokemon. For example, in FireRed, Bulbasaur can learn "Swords Dance", "Body Slam", Double-Edge, Mimic, and Substitute, but not the other available tutor moves. So the bits for those moves are set to one, while the bits for the other moves are set to zero. FireRed has a similar 2-byte segment for each pokemon. Note that in Emerald, each segment is 4-bytes long, because there are more tutor moves.
+
 ## How can I edit Tutor Moves with HexManiacAdvance?
+
+HexManiacAdvance automatically finds both the list of tutor moves and the list of pokemon compatibility. You can edit them individually, but naively adding more moves to the end of the tutor move list won't work: the game is hard-coded to think that each compatibility is only two bytes long. However, if you want, you can ask HexManiacAdvance to edit the code to make this more dynamic.
+
+To do so, choose `Utilities -> Make Tutors Expandable`. Doing so will edit the game code to calculate the width of the bit-array based on the length of the tutor move list.
+
+Note that using the `Make Tutors Expandable` utility will break the 3 "special" tutors in FireRed and LeafGreen: the tutors for the elemental hyper beam moves teachable to the three starters are special and handled by unique code. If you still want them, it's fairly easy to add these back in once the utility is run.
 
 ### Basic Editing
 
+The tutor move list can be found by choosing `Edit -> Goto` and typing "tutormoves". You can edit the moves inline by selecting the move you want to edit. As you type, an auto-complete list will appear to help you choose a move. You can also use the Table tool to select the move from a list of all moves.
+
+The tutor compatibility list can be found by choosing -> `Edit -> Goto` and typing "tutorcompatibility". The easiest way to edit the table is using the table tool. For any pokemon you select, the table tool will show you a set of checkboxes, where each checkbox.
+
 ### Advanced Editing
 
+If you want to add a new move, select the last move in the list and choose "Add New" in the Table tool. However, note that this action is NOT SAFE unless you've used the `Utilities -> Make Tutors Expandable` tool. If you expanded tutors in this way without using the utility, it's not too late! You can run the utility at any time and it should work.
 
+Expanding the tutor move table will require repointing that table, along with expanding and repointing the tutor compatibility table. HexManiacAdvance will do all of the needed repoints and expansions automatically.
