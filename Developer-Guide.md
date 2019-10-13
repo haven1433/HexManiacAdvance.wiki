@@ -50,11 +50,59 @@ Next, the ViewPort is in change of editing. The ViewPort handles editing directl
 
 # The View
 
+The third assembly, `HexManiac.WPF`, contains not only all of the UI, but all of the IO. The class `WindowsFileSystem` in in charge of abstracting away the file system and clipboard, and `App.xaml.cs` handles command line arguments. But other than a few loose ends like that, you can think of the View as containing four layers.
+
+* The `MainWindow` includes the menu bar, start screen, and tabs.
+* A `TabView` shows the controls for a single file, including the tools, scrollbars, status bar, and hex area.
+* The `HexContent` maps to what's currently in the display of a single `ViewPort` ViewModel object, handling display and mouse/keyboard interaction.
+* The `FormatDrawer` contains the logic for how to draw single cells of content on the screen.
+
 ## MainWindow
+
+### The Menu
+
+Along with the always visible menu bar, the MainWindow is in charge of four context-sensitive controls that are displayed in the same space: Goto, Find, Messages, and Errors. All of these are shared by all of the tabs, so the MainWindow uses the `EditorViewModel` to control these.
+
+To improve visibility of these extra context-sensitive controls, the MainWindow also has a `FocusAnimationElement`, who's sole purpose is to pull the users focus up to the upper right corner whenever one of these context-sensitive controls appears.
+
+### The Tabs
+
+When there are no tabs showing, the MainWindow uses `StartScreen` to display useful (hopefully) information. This serves to keep the screen from being totally blank and help users get some ideas for getting started, as well as hopefully educating new users on the most important concepts for working with HexManiac: Pointers and Anchors.
+
+### Custom Code
+
+Not all of the logic is handled by the ViewModels. Whenever the user clicks a button that is routed directly to another IO task (such as opening the Wiki, opening the theme editor, or drag-dropping a file), the MainWindow includes custom code (which may call into the ViewModel). This code should be kept to a minimum.
 
 ## TabView
 
+### The Tools
+
+HexManiac provides custom tools to help work with some of the data. For example, text can be easily displayed in the hex view by just displaying text characters instead of raw hex bytes, but editing text in this way can be a bit of a chore. So a Text Tool is provided that lets you edit text in a more conventional way. The markup of the various tools lives in the `TabView.xaml`.
+
+* Text Tool: lets the user edit text-like data in a textbox instead of as individually overwritten cells.
+* Table Tool: lets the user edit single rows of table data with fields, combo boxes, and check boxes. Displays the data in a format that is less space-constrained, so it's easier to see the labels of each data part.
+* Code Tool: lets the user inspect the raw bytes based on their own knowledge instead of relying on data formatting. This can let them read assembly code, in-game scripts, or just look at raw bytes instead of formatted data to improve their understanding of what's going on in the file.
+
+### Anchor Editor
+
+Since anchors aren't really displayed in the data due to limited space, the TabView includes an Anchor Editor that lets you view and modify anchors that are already within the data. This can let you quickly copy/paste anchors and adjust formats, or just let you quickly see the name of a section you're looking at.
+
+### Row and Column Headers
+
+Generally, these display the address of the line and the offset of the current column, letting you scan the data quickly. However, this can be configured by the ViewModel, allowing it to show useful labels for rows and columns when names are more useful. Note that the column headers are displayed using a custom FrameworkElement called `HorizontalSlantedTextControl`, because displaying overlapping horizontal text in WPF is... complicated enough to warrant its own class.
+
 ## HexContent
 
+The majority of the `TabView` is filled with a single giant custom element, the `HexContent`. The HexContent`s job is to feel like a giant grid filled with cells, but to implement this very efficiently. This means that instead of using FrameworkElements for each cell, the entire grid is just a single flat FrameworkElement that manually handles mouse, keyboard, and resize events.
+
+Based on its relative lack of visual depth, `HexContent` doesn't have a xaml file: everything is handled in code. A lot of that code simply forwards to the `ViewPort` to perform work, but any pixel coordinates or keyboard events are first translated into a system-agnostic form. Likewise, the HexContent is responsible for displaying context menus, but it does so based on `IContextItem` objects fetched from its ViewPort.
+
+The code in HexContent is focused entirely on this translation or the creation/placement of visual elements that are displayed along with the grid, such as the autocomplete menu. The actual code for rendering individual cells goes one level further.
+
 ## FormatDrawer
+
+As mentioned earlier, the ViewPort contains a Width and Height, and any cell within that space can be queried for its data and its format. The formats use the Visitor Pattern to allow arbitrary operations to be run for all the formats. The `FormatDrawer` is one such operation: given a format, it understands how to draw it. The `HexContent` calls the `FormatDrawer` for every cell.
+
+For performance reasons, the `FormatDrawer` uses a combination of `FormattedText`s (for special cases) and `GlyphRun`s (for bulk drawing). Working with `GlyphRun` is painful, so most is abstracted away into the `GlyphCollector` helper class. Using `FormattedText` makes the code easy to work with, but a little slow. Using `GlyphRun` makes it possible to draw entire rows in a single sweep, massively speeding up the rendering.
+
 
