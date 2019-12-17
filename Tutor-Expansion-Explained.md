@@ -30,7 +30,7 @@ One of those helper routines in FireRed / LeafGreen starts at `11F430` / `11F408
 * Emerald: `61500C`
 
 The default tutor move table has two bytes per move.
-Since there are 15 moves in the move table (32 for Emerald), GameFreak just lays
+Since there are 15 moves in the move table (30 for Emerald), GameFreak just lays
 out the moveIDs, one after the other.
 
 *(FireRed and LeafGreen have 3 additional tutors, for the elemental hyper beams, but
@@ -92,7 +92,7 @@ Emerald's code is simpler, because it doesn't have to deal with the 3 special ca
 * Emerald: `615048`
 
 The default compatibility table has two bytes per pokemon (4 for Emerald).
-Since there are 15 moves in the move table (32 for Emerald), GameFreak uses 1 bit
+Since there are 15 moves in the move table (30 for Emerald), GameFreak uses 1 bit
 for each move for each pokemon to decide whether that pokemon can use that tutor.
 
 *(FireRed and LeafGreen have 3 additional tutors, for the elemental hyper beams, but
@@ -165,13 +165,16 @@ Then all the exact changes are explained in detail.
 
 ### Overview
 
-* Edit Special 397 to make it act the same for all tutorIDs
+* **Edit Special 397 to make it act the same for all tutorIDs.**
+
 This one is pretty simple. Replace a boundry check to not act different after the first 15 moves. No changes are needed here for Emerald, since it doesn't have the special-case tutors.
 
-* Edit `GetTutorMove` to remove special cases
+* **Edit `GetTutorMove` to remove special cases.**
+
 This one is also pretty easy. All the code we need is there, we can just make it shorter.
 
-* Edit `CanPokemonLearnTutorMove` to remove the special cases and work for widths
+* **Edit `CanPokemonLearnTutorMove` to remove the special cases and work for widths.**
+
 This is the fun change. Right now, the compatibility for a pokemon is loaded all at once.
 But since the game can only load up to 4 bytes into a single register, that approach limits us
 to only 32 moves. We can do some hacky if conditions to up the limit to 64 or even 128,
