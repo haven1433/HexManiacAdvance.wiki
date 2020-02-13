@@ -26,14 +26,16 @@ In general, this system is fairly lightweight and flexible, allowing a run to de
 
 ## DataFormats
 
-As mentioned, each run knows how to create a 'data format' (see `IDataFormat`) for a specific byte. This smaller model object contains only a single method by default: `Visit`. `IDataFormat` uses the visitor design pattern. As a downside, this means that `IDataFormat` and `IDataFormatVisitor` need to be aware of all implementations of `IDataFormat`. As an upside, this means that `IDataFormat` need not be aware of *any* operations that can be performed differently depending on which data format is in use. Some examples include:
+As mentioned, each run knows how to create a 'data format' (see `IDataFormat`) for a specific byte. This smaller model object contains only a single method by default: `Visit`. `IDataFormat` uses the visitor design pattern. As a downside, this means that `IDataFormat` and `IDataFormatVisitor` need to be aware of all implementations of `IDataFormat`. As an upside, this means that `IDataFormat` need not be aware of *any* operations that can be performed differently depending on which data format is in use. This is crucial, because many, many parts of the code need to behave differently depending on the data format, many of which the model should not know about. Some examples include:
 
-* Working with Cut/Copy/Paste/Delete.
-* Working with keyboard edits.
+* Working with Cut/Copy/Paste/Delete (how to serialize/deserialize the data).
+* Working with keyboard edits (what characters are valid, auto-complete, etc).
 * Bringing up different context menus when the user right-clicks.
 * Drawing a cell in the user interface containing the formatted byte.
 
-Thanks to the visitor pattern, each of these operations need to know about every possible DataFormat, but none of them need to know about each other.
+This last interaction specifically benefits from the Visitor pattern by allowing "how to draw the cell" to depend purely on a cell's data format, even though the implementation must live in the View.
+
+Thanks to the visitor pattern, each of these operations need to know about every possible DataFormat, but none of them need to know about each other. This allows code to be logically grouped to allow for a new operation or change to an operation to touch only a single file, while adding a new data format provides useful compile-time information to make sure no interactions get forgotten by the programmer.
 
 # The ViewModel
 Primary class to look at: src/HexManiac.Core/ViewModels/ViewPort.cs
