@@ -22,9 +22,17 @@ Once a file is loaded into a byte array, the main purpose of the model is to add
 * Runs know about locations that point to them.
 * Runs know how to create a "data format" (see `IDataFormat`) that describes a single byte within the run.
 
+![Example of a Run](https://i.imgur.com/32TJqQZ.png)
+
+_The highlighted bytes are a text run. The run includes the start point, the length, and the format. The actual data isn't considered part of the run object._
+
 In general, this system is fairly lightweight and flexible, allowing a run to describe a large number of different things within the file. For example, `PCSRun` describes a stream of bytes that represents text within the game. The run contains some utility methods for working with that data, but the entire data structure is only 16 bytes larger than a default object.
 
 ## DataFormats
+
+![Example Data Format](https://i.imgur.com/e2le4t0.png)
+
+_The highlighted byte is displayed using a DataFormat. A run creates a separate DataFormat for each byte. DataFormats are created on demand, and only exist for data currently being viewed._
 
 As mentioned, each run knows how to create a 'data format' (see `IDataFormat`) for a specific byte. This smaller model object contains only a single method by default: `Visit`. `IDataFormat` uses the visitor design pattern. As a downside, this means that `IDataFormat` and `IDataFormatVisitor` need to be aware of all implementations of `IDataFormat`. As an upside, this means that `IDataFormat` need not be aware of *any* operations that can be performed differently depending on which data format is in use. This is crucial, because many, many parts of the code need to behave differently depending on the data format, many of which the model should not know about. Some examples include:
 
@@ -42,13 +50,27 @@ Primary class to look at: src/HexManiac.Core/ViewModels/ViewPort.cs
 
 While the model mostly deals with an entire file, the ViewModel deals with only the part of a file that a user can see at a given time: a 'view port'. Within a single tab, the ViewPort is the most important ViewModel object, supported by the ToolTray. The tabs are collected together into the `EditorViewModel`, which represents the overall editor wrapped around the tabs, containing extra features like undo/redo, open new file, and save all.
 
-## ViewPort helpers: ScrollRegion and Selection
+![EditorViewModel image](https://i.imgur.com/M7t0dJz.png)
 
-The basic feature of the ViewPort is to provide an area (width, height, and data offset) in which to present data. This general "what am I showing" behavior is handled by the ScrollRegion.
+_The EditorViewModel is the ViewModel for the entire window: it handles multiple tabs and the menu._
 
-Beyond that, the ViewPort needs to handle the cursor and data selection. The keyboard and mouse commands for this live in the Selection helper class.
+![ViewPort](https://i.imgur.com/EuzvTvy.png)
+
+_The ViewPort includes the tools and hex associated with a single tab / single file._
+
+## ViewPort helpers: ToolTray, ScrollRegion, and Selection
+
+The basic feature of the ViewPort is to provide an area (width, height, and data offset) in which to present data. This general "what am I showing" behavior is handled by the `ScrollRegion`.
+
+Beyond that, the ViewPort needs to handle the cursor and data selection. The keyboard and mouse commands for this live in the `Selection` helper class.
+
+In addition, the ViewPort has a set of tools for editing data in a more user-friendly way. These tools are owned by the `ToolTray` helper class.
 
 Next, the ViewPort is in change of editing. The ViewPort handles editing directly, although many operations are offloaded to visitors for the different data formats, since editing often depends on the data format.
+
+![ViewPort helpers](https://i.imgur.com/TFyp973.png)
+
+_The ViewPort relies on the ToolTray (in blue), the Selection (in green), and the ScrollRegion (in red) classes to help manage the various ideas it's in charge of._
 
 # The View
 
@@ -93,6 +115,10 @@ Since anchors aren't really displayed in the data due to limited space, the TabV
 
 Generally, these display the address of the line and the offset of the current column, letting you scan the data quickly. However, this can be configured by the ViewModel, allowing it to show useful labels for rows and columns when names are more useful. Note that the column headers are displayed using a custom FrameworkElement called `HorizontalSlantedTextControl`, because displaying overlapping horizontal text in WPF is... complicated enough to warrant its own class.
 
+![TabView](https://i.imgur.com/PHxumR9.png)
+
+_Parts of the TabView. The tools (in blue), the anchor editor (in red), and the row headers (in yellow). The column headers (in orange) are rendered by the HorizontalSlantedTextControl helper class._
+
 ## HexContent
 
 The majority of the `TabView` is filled with a single giant custom element, the `HexContent`. The HexContent`s job is to feel like a giant grid filled with cells, but to implement this very efficiently. This means that instead of using FrameworkElements for each cell, the entire grid is just a single flat FrameworkElement that manually handles mouse, keyboard, and resize events.
@@ -107,4 +133,6 @@ As mentioned earlier, the ViewPort contains a Width and Height, and any cell wit
 
 For performance reasons, the `FormatDrawer` uses a combination of `FormattedText`s (for special cases) and `GlyphRun`s (for bulk drawing). Working with `GlyphRun` is painful, so most is abstracted away into the `GlyphCollector` helper class. Using `FormattedText` makes the code easy to work with, but a little slow. Using `GlyphRun` makes it possible to draw entire rows in a single sweep, massively speeding up the rendering.
 
+![FormatDrawer](https://i.imgur.com/0D8EBTt.png)
 
+_The FormatDrawer asks each cell for a DataFormat, and renders the cell differently depending on the DataFormat. It can render the cell as text, a number, an enum, a pointer, or many other things. The HexContent then adds extras like the cell-grid borders, the selection border, and horizontal scrolling as needed. The HexContent is in charge of all mouse and keyboard input, but lets the FormatDrawer do most of the conditional drawing logic._
