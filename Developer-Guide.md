@@ -50,11 +50,11 @@ Primary class to look at: src/HexManiac.Core/ViewModels/ViewPort.cs
 
 While the model mostly deals with an entire file, the ViewModel deals with only the part of a file that a user can see at a given time: a 'view port'. Within a single tab, the ViewPort is the most important ViewModel object, supported by the ToolTray. The tabs are collected together into the `EditorViewModel`, which represents the overall editor wrapped around the tabs, containing extra features like undo/redo, open new file, and save all.
 
-![EditorViewModel image](https://i.imgur.com/M7t0dJz.png)
+![EditorViewModel image](https://i.imgur.com/WOc1bCB.png)
 
 _The EditorViewModel is the ViewModel for the entire window: it handles multiple tabs and the menu._
 
-![ViewPort](https://i.imgur.com/EuzvTvy.png)
+![ViewPort](https://i.imgur.com/vCEL4zx.png)
 
 _The ViewPort includes the tools and hex associated with a single tab / single file._
 
@@ -99,6 +99,10 @@ Not all of the logic is handled by the ViewModels. Whenever the user clicks a bu
 
 ## TabView
 
+![TabView](https://i.imgur.com/PHxumR9.png)
+
+_Parts of the TabView. The tools (in blue), the anchor editor (in red), and the row headers (in yellow). The column headers (in orange) are rendered by the HorizontalSlantedTextControl helper class._
+
 ### The Tools
 
 HexManiac provides custom tools to help work with some of the data. For example, text can be easily displayed in the hex view by just displaying text characters instead of raw hex bytes, but editing text in this way can be a bit of a chore. So a Text Tool is provided that lets you edit text in a more conventional way. The markup of the various tools lives in the `TabView.xaml`.
@@ -114,10 +118,6 @@ Since anchors aren't really displayed in the data due to limited space, the TabV
 ### Row and Column Headers
 
 Generally, these display the address of the line and the offset of the current column, letting you scan the data quickly. However, this can be configured by the ViewModel, allowing it to show useful labels for rows and columns when names are more useful. Note that the column headers are displayed using a custom FrameworkElement called `HorizontalSlantedTextControl`, because displaying overlapping horizontal text in WPF is... complicated enough to warrant its own class.
-
-![TabView](https://i.imgur.com/PHxumR9.png)
-
-_Parts of the TabView. The tools (in blue), the anchor editor (in red), and the row headers (in yellow). The column headers (in orange) are rendered by the HorizontalSlantedTextControl helper class._
 
 ## HexContent
 
