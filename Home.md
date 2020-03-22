@@ -2,3 +2,4 @@ Hex Maniac Advance is a customized Hex Editor with features geared towards editi
 
 * [[User Guide]]
 * [[Developer Guide]]
+* [[Tutorials]]
