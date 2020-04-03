@@ -18,6 +18,12 @@ Example: If you're editing a file called `FireRed.gba`, then you can expect HexM
 
 Whenever you make a backup of your rom, you should make a backup of your TOML. Whenever you revert to using a backup because something broke, you should also revert your TOML. Whenever you rename your rom, you should rename your TOML. Treat this file as an extension of your rom.
 
+# Where does the original TOML file come from?
+
+Inside HexManiacAdvance's 'resources' folder is a file called `default.toml` and `tableReference.txt`. The default.toml file contains things loaded into the toml file that are the same for all the games: for example, the names of the evolution methods. tableReference.txt stores addresses and formats. Note that the addresses found within tableReference are NOT the expected location of the table: instead, it's the expected location of a *pointer* to the table. This is important, because it means that the initial guesses are more likely to be correct, and you rarely need to worry about editing this file.
+
+Once the TOML file is created, it'll store the addresses and lengths of various data within your rom. You're free to edit this file if some of the addresses, formats, or lengths are incorrect. But edit at your own risk: HexManiacAdvance will trust whatever you put in this file. If you tell it that there's a table called 'wombat' at a given address that contains a bunch of text and pointers, it'll believe you.
+
 # Editing Data vs editing Metadata
 
 Most of the time, you don't want to edit the metadata directly. Your metadata will update automatically as you edit your rom. However, sometimes you notice that the metadata is wrong, and you want to change it. This section covers how to do that.
@@ -37,12 +43,6 @@ Things that edit the data and update the metadata to match:
 
 Things that edit the data without touching the metadata:
 * In-place editing through the tools that doesn't change the length of the data. For example, decapitalization.
-
-# Where does the original TOML file come from?
-
-Inside HexManiacAdvance's 'resources' folder is a file called `default.toml` and `tableReference.txt`. The default.toml file contains things loaded into the toml file that are the same for all the games: for example, the names of the evolution methods. tableReference.txt stores addresses and formats. Note that the addresses found within tableReference are NOT the expected location of the table: instead, it's the expected location of a *pointer* to the table. This is important, because it means that the initial guesses are more likely to be correct, and you rarely need to worry about editing this file.
-
-Once the TOML file is created, it'll store the addresses and lengths of various data within your rom. You're free to edit this file if some of the addresses, formats, or lengths are incorrect. But edit at your own risk: HexManiacAdvance will trust whatever you put in this file. If you tell it that there's a table called 'wombat' at a given address that contains a bunch of text and pointers, it'll believe you.
 
 # Add new metadata
 
