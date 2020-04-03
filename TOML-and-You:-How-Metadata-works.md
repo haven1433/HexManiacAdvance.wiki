@@ -51,4 +51,4 @@ Click anywhere in the file, then type `^` followed by the name for the anchor, t
 * HexManiacAdvance will look for any pointers to that location and display the name in the pointer instead of the address.
 * This anchor name will be remembered next time you open HexManiacAdvance.
 
-If you want to add more complex metadata, take a look at the list of available formats by either browsing your TOML file or looking at the [[List of Available Formats]].
+If you want to add more complex metadata, take a look at the list of available formats by either browsing your TOML file or looking at the [[Supported Formats]].
