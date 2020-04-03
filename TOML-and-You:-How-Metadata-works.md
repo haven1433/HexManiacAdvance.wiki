@@ -1,89 +1,59 @@
-Many other rom editing programs use an INI file to understand where everything is stored in the different base ROMs. You can even edit the INI file to tell the program where the data is stored if you moved it, or if you applied a patch that moved it. HexManiacAdvance does something similar using TOML files.
+# What is Metadata?
 
-Instead of coming with a single settings file that is used with the program no matter which file is loaded, HexManiacAdvance gives each ROM you load its own matching TOML file. If you're in the habit of storing backups of your ROM between big changes, you should store the TOML file too - it's matched to the individual changes within your ROM.
+The rom includes lots of data. HexManiacAdvance uses [[Pointers and Anchors]] to provide navigation through this data, but also to be able to tell what the data is.
 
-# Generating the TOML file
-When you first open a new ROM, a new file will be generated for in automatically. Instead of looking in set locations for all the data, HexManiacAdvance will dynamically search your ROM for useful data and automatically add names to important sections. See [[List of Auto Anchors]] for a list of all the data HexManiacAdvance will find automatically.
+![The metadata `""` at `18E194` tells HexManiacAdvance that it should expect text data.](https://i.imgur.com/32TJqQZ.png)
 
-If you open a ROM and some of the data found is clearly wrong, please open an issue. There are far too many ROMs for one person to test them all, but if problems are shared, then the auto-search algorithm can be improved.
+There are lots of different kinds of metadata, but what metadata is available is based on your rom.
 
-The auto-search is only done if there is no TOML file. Once completed, a TOML file is generated, and you can modify it / add to it to your liking. 
+* Tracks locations of useful data.
+* Tracks formats of data so it can be displayed correctly.
+* Tracks movement of data when when you expand or repoint it.
 
-# A sample TOML file
+The most important thing to remember about metadata is:
 
-```
-[[NamedAnchors]]
-Name = '''GameTitle'''
-Address = 0x0000A0
-Format = '''`asc`12'''
+# HexManiacAdvance stores ROM specific metadata in a .TOML that lives with your ROM.
 
-[[NamedAnchors]]
-Name = '''GameCode'''
-Address = 0x0000AC
-Format = '''`asc`4'''
+Example: If you're editing a file called `FireRed.gba`, then you can expect HexManiacAdvance to create a file next to it called `FireRed.toml` that it uses to store the metadata.
 
-[[NamedAnchors]]
-Name = '''MakerCode'''
-Address = 0x0000B0
-Format = '''`asc`2'''
+Whenever you make a backup of your rom, you should make a backup of your TOML. Whenever you revert to using a backup because something broke, you should also revert your TOML. Whenever you rename your rom, you should rename your TOML. Treat this file as an extension of your rom.
 
-[[NamedAnchors]]
-Name = '''RomName'''
-Address = 0x000108
-Format = '''`asc`32'''
+# Editing Data vs editing Metadata
 
-[[NamedAnchors]]
-Name = '''movenames'''
-Address = 0x247094
-Format = '''[name""13]355'''
+Most of the time, you don't want to edit the metadata directly. Your metadata will update automatically as you edit your rom. However, sometimes you notice that the metadata is wrong, and you want to change it. This section covers how to do that.
 
-[[NamedAnchors]]
-Name = '''pokenames'''
-Address = 0x245EE0
-Format = '''[name""11]412'''
+There are three main ways to edit the metadata without editing the data:
+* Close HexManiacAdvance and edit the TOML file using Notepad.exe or any other text editor.
+This lets you see all the addresses and formats of everything in your ROM all at once. This is suggested for making large changes, such as updating a table location after editing it with another tool.
+* Click on an anchor `^` in the editor and edit the content of the Anchor editor.
+This lets you see your changes in the editor live as you make them. This is suggested for making single changes to existing tables.
+* Go to an addresses and then type `^` followed by a name and a format. This is capable of working through in an automated fashion with copy/paste, so it's the recommended method of sharing metadata changes with others over the internet.
 
-[[NamedAnchors]]
-Name = '''trainerclassnames'''
-Address = 0x23E558
-Format = '''[name""13]108'''
+Note that other interactions with the editor will make changes to the data along with the metadata. So for clicking "add new on a table" will repoint the known data and extend it, rather than interpreting the next row of bytes as another element.
 
-[[NamedAnchors]]
-Name = '''abilitynames'''
-Address = 0x24FC40
-Format = '''[name""13]78'''
+Things that edit the data and update the metadata to match:
+* Changing the length of a table or text using the tools.
+* Typing "+" at the end of a table to extend it.
 
-[[NamedAnchors]]
-Name = '''types'''
-Address = 0x24F1A0
-Format = '''^[name""7]18'''
+Things that edit the data without touching the metadata:
+* In-place editing through the tools that doesn't change the length of the data. For example, decapitalization.
 
-[[NamedAnchors]]
-Name = '''items'''
-Address = 0x3DB028
-Format = '''[name""14 index: price: holdeffect: description<> keyitemvalue. bagkeyitem. pocket. type. fieldeffect<> battleusage:: battleeffect<> battleextra::]375'''
+# Where does the original TOML file come from?
 
-[[NamedAnchors]]
-Name = '''pokestats'''
-Address = 0x254784
-Format = '''[hp. attack. def. speed. spatk. spdef. type1.types type2.types catchRate. baseExp. evs: item1:items item2:items genderratio. steps2hatch. basehappiness. growthrate. egg1. egg2. ability1.abilitynames ability2.abilitynames runrate. unknown. padding:]pokenames'''
+Inside HexManiacAdvance's 'resources' folder is a file called `default.toml` and `tableReference.txt`. The default.toml file contains things loaded into the toml file that are the same for all the games: for example, the names of the evolution methods. tableReference.txt stores addresses and formats. Note that the addresses found within tableReference are NOT the expected location of the table: instead, it's the expected location of a *pointer* to the table. This is important, because it means that the initial guesses are more likely to be correct, and you rarely need to worry about editing this file.
 
-[[NamedAnchors]]
-Name = '''abilitydescriptions'''
-Address = 0x24FB08
-Format = '''[description<>]abilitynames'''
+Once the TOML file is created, it'll store the addresses and lengths of various data within your rom. You're free to edit this file if some of the addresses, formats, or lengths are incorrect. But edit at your own risk: HexManiacAdvance will trust whatever you put in this file. If you tell it that there's a table called 'wombat' at a given address that contains a bunch of text and pointers, it'll believe you.
 
-[[NamedAnchors]]
-Name = '''movedata'''
-Address = 0x250C04
-Format = '''[effect. power. type.types accuracy. pp. effectAccuracy. target. priority. more::]movenames'''
+# Add new metadata
 
-[[NamedAnchors]]
-Name = '''eggmoves'''
-Address = 0x25EF0C
-Format = '''`egg`'''
+The easiest way to add new metadata is inline in HexManiacAdvance.
 
-#################################
+![Make a new anchor named `bob`](https://i.imgur.com/DKjEjfH.gif)
 
-```
+Click anywhere in the file, then type `^` followed by the name for the anchor, then press space or enter to save. This new, blank anchor will get stored in the TOML. Already this is useful:
 
-Each named anchor provides a name and a format to a section of data. As you use the editor and add more sections of useful data, the number of named anchors will increase. For more information on anchors, see [[Pointers-and-Anchors]].
+* You can now use Edit -> Goto (or Ctrl+G) to jump back to this spot in the data.
+* HexManiacAdvance will look for any pointers to that location and display the name in the pointer instead of the address.
+* This anchor name will be remembered next time you open HexManiacAdvance.
+
+If you want to add more complex metadata, take a look at the list of available formats by either browsing your TOML file or looking at the [[List of Available Formats]].
