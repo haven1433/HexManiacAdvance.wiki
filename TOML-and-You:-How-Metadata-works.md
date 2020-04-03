@@ -20,7 +20,7 @@ Whenever you make a backup of your rom, you should make a backup of your TOML. W
 
 # Where does the original TOML file come from?
 
-Inside HexManiacAdvance's 'resources' folder is a file called `default.toml` and `tableReference.txt`. The default.toml file contains things loaded into the toml file that are the same for all the games: for example, the names of the evolution methods. tableReference.txt stores addresses and formats **(most of which are tables, but that's not actually required)**. Note that the addresses found within tableReference are NOT the expected location of formatted data: instead, it's the expected location of a *pointer* to the formatted data. This is important, because it means that the initial guesses are more likely to be correct, and you rarely need to worry about editing this file.
+Inside HexManiacAdvance's 'resources' folder is a file called `default.toml` and `tableReference.txt`. The default.toml file contains things loaded into the toml file that are the same for all the games: for example, the names of the evolution methods. tableReference.txt stores addresses and formats *(most of which are tables, but that's not actually required)*. Note that the addresses found within tableReference are NOT the expected location of formatted data: instead, it's the expected location of a *pointer* to the formatted data. This is important, because it means that the initial guesses are more likely to be correct, and you rarely need to worry about editing this file.
 
 Once the TOML file is created, it'll store the addresses and lengths of various data within your rom. You're free to edit this file if some of the addresses, formats, or lengths are incorrect. But edit at your own risk: HexManiacAdvance will trust whatever you put in this file. If you tell it that there's some formatted data called 'wombat' at a given address that contains a bunch of text and pointers, it'll believe you.
 
@@ -36,8 +36,8 @@ This lets you see your changes in the editor live as you make them. This is sugg
 * Go to an addresses and then type `^` followed by a name and a format. This is capable of working through in an automated fashion with copy/paste, so it's the recommended method of sharing metadata changes with others over the internet.
 
 Note that other interactions with the editor will make changes to the data along with the metadata.
-* Clicking "add new" in the table tool is a *data edit*: it will see that the next row of bytes isn't all FF, so it'll repoint the table and add a new element at the bottom.
-* Changing the number at the end of the table format is a *metadata edit*: it will interpret the next row of bytes as a member of that table, without moving anything.
+* Clicking "add new" in the table tool is a **data edit**: it will see that the next row of bytes isn't all FF, so it'll repoint the table and add a new element at the bottom.
+* Changing the number at the end of the table format is a **metadata edit**: it will interpret the next row of bytes as a member of that table, without moving anything.
 
 # Add new metadata
 
