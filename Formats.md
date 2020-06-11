@@ -19,6 +19,8 @@ A little text in the header uses ASCII. The ASCII format is also included since 
 Tables are extremely important, because they can contain related data of mixed length that can all be referred to together as a single element.
 
 ## Raw-Length Table
+|                  |                               |
+| ---------------- | ----------------------------- |
 | Format Specifier | `[{element content}]{length}` |
 | Example          | `pokenames[name""11]412`      |
 
@@ -27,6 +29,7 @@ Raw tables have a fixed length. You can extend them, but their length is just a 
 ![Raw table example](https://i.imgur.com/aI0uRrh.png)
 
 ## Matched-Length Tables
+|                  |                                               |
 | ---------------- | --------------------------------------------- |
 | Format Specifier | `[{element content}]{name}{+offset}{-offset}` |
 | Example          | ``frontsprites[sprite<`lzs4x8x8`> uncompressedLength: index:]pokenames+28``       |
@@ -36,6 +39,7 @@ Matched-Length tables have a length that depends on another table. This effectiv
 ![Matched Table example](https://i.imgur.com/GlnTPBp.png)
 
 ## Stream Tables
+|                  |                                   |
 | ---------------- | --------------------------------- |
 | Format Specifier | `[{element content}]!{End Token}` |
 | Example          | ``overworld.palettes[pal<`ucp4`> id:|h unused:]!0000000000000000``       |
