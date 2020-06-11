@@ -11,6 +11,7 @@ Most text in the game is formatted this way. The text ends with FF. The format c
 Format Specifier: `` `asc`{length} ``
 
 A little text in the header uses ASCII. The ASCII format is also included since many other types of files use it.
+
 ![ASCII example](https://i.imgur.com/A9xtpXB.png)
 
 # Tables
