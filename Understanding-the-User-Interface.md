@@ -16,7 +16,7 @@ To simplify the tutorial, all the examples will be from FireRed 1.0. But the oth
 # What is Hex?
 Pokemon FireRed is 16 MB long, or 16777216 bytes. Each byte can have a value from `0` to `255`. These numbers are a bit unwieldy when written in base-10, where each digits in `0123456789`. Since computers work rather well with powers of 2, we can use the 16 digits in `0123456789ABCDEF` to store numbers in a way that's both more compact and easier to remember. By convention, these base 16 numbers (called hexadecimal) begin with a `0x` prefix, to help us remember that they're in base 16. With this information, we can write the length of the rom (16 MB) as 0x1000000. Each byte can now have a value that ranges from 0x00 to 0xFF.
 
-[TODO Image]
+![](https://i.imgur.com/ZqLjMCZ.png)
 
 # Exploring the HexContent: How to interpret the data you see.
 
@@ -27,17 +27,17 @@ However, even just in this initial view of the very beginning of the FireRed rom
 * **The values 00 and FF are displayed in a different color.** Many times the values `00` and `FF` have a special meaning to the game. To help you pick them out easier, they're displayed a bit differently, to help them stand out. `B5` is also displayed slightly differently (it's underlined), because B5 is often the second byte of a thumb subroutine.
 * **"POKEMON FIRE" and other text is readable.** In a few cases, HexManiacAdvance will display a formatted value in a cell instead of a raw hex value. These values tell you what the data in that cell actually *represents* in the game. You can still see the raw hex by selecting those bytes and looking in the bottom right corner of the application.
 
-[TODO Image 2]
+![](https://i.imgur.com/3xuiiMq.png)
 
 This second capability, the ability to interpret the value of bytes, is what makes HexManiacAdvance so powerful and useful.
 
 Scrolling down just a little bit, you'll notice another set of formatted data: sets of four bytes, displayed in blue, wrapped in `<>` angle braces, with names inside. You can hover to see the full name.
 
-[TODO Image 3]
+![](https://i.imgur.com/tEk4Oku.png)
 
 These are called **Pointers**. A pointer is always 4 bytes long. These 4 bytes, instead of representing a value themselves, represent a link to another location in the rom. You can Ctrl+Click to follow the link, or double-click. Go ahead and do so now, which will bring you to another part of the rom. For example, if you followed the `data.pokemon.names` pointer, your screen will look something like this:
 
-[TODO Image 4]
+![](https://i.imgur.com/Po6mM63.png)
 
 Ignore the tool panel (on the left) for now and focus on the HexContent. You'll notice a few more changes.
 
@@ -64,7 +64,7 @@ The table tool extracts data for the currently selected element of a table and s
 
 At the very top of the table tool is a drop-down list that includes every table loaded in the game. This can be unwieldy, but is a good way to see every table currently available in HexManiacAdvance.
 
-[TODO Image 5]
+![](https://i.imgur.com/qSqU4yo.png)
 
 1. Each table's name is shown as a section header. You can click on them to expand/collapse those sections.
 2. Some table data is shown as text fields. You can freely edit these.
@@ -80,14 +80,14 @@ The table tool includes a few other useful features as well.
 
 ## Text Tool
 
-[TODO Image 6]
+![](https://i.imgur.com/ID8rMvv.png)
 
 * Reading long text in the Hex Content can be difficult, with arbitrary line wraps not matching up with the lines of the text. The text tool allows you to see text close to how it will appear in the game.
 * Editing text in the text tool is a snap: you can copy/paste text, delete unwanted words, and expand the text as needed. If the new text no longer fits in the original location, the text tool will repoint your text to a safe location automatically.
 
 ## Image Tool
 
-[TODO Image 7]
+![](https://i.imgur.com/R6caSx0.png)
 
 The image tool lets you see a loaded sprite and palette, and their addresses, in one place. When appropriate, it can show you what that sprite looks like with that palette. And when a sprite knows what palette it's supposed to use, that palette will be loaded automatically whenever you click on the sprite.
 
