@@ -1,6 +1,10 @@
 # Official Tutorials
 * [[Understanding the User Interface]]
 
+# Videos
+* [How to edit Text](https://www.youtube.com/watch?v=FPqmbglCKKQ&feature=youtu.be)
+* [How to edit Tables](https://www.youtube.com/watch?v=btOPCAz0n1Q&feature=youtu.be)
+
 # Guest Tutorials
 * [[Evolution Editing]] by NRGKing
 * [Tutor Expansion](https://www.pokecommunity.com/showthread.php?t=433707) by Tarma
