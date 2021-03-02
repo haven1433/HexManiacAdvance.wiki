@@ -51,4 +51,23 @@ The `@{` and `@}` operators can be nested.
 
 # Other commands
 
-TODO
+## .thumb / .end
+Using `.thumb` and `.end`, it's possible to put thumb code directly into the editor and have it interpreted correctly. The `.` prefix is used over the `@` prefix used by other commands. This is to maximize compatibility with any thumb scripts found online.
+
+## !lz
+Using `@!lz(length)` lets you create blank compressed data. This is important for pasting compressed data into freespace, since compressed data has different tokens then raw data.
+
+The length is in base 10, and you usually want it to be a multiple of 32 for things like sprites and palettes.
+
+If `@!lz` is used over existing data with a different format, HexManiacAdvance will show an error. If `@!lz` is used at the start of an existing. It will _not_ produce the error if the existing data is compressed data with the exact same length. This is to allow for things like copying sprite data and pasting it over another sprite.
+
+## !00
+Using `@!00(length)` lets you create blank data. The data gets filled with `00`. Length is in base 10.
+
+If used at the start of a table and the length is a multiple of the table's element length and is no larger than the table, data will be cleared from the table. If used at the start of some other data stream, if the length matches the data stream length, no data is cleared and no error is given. This is because clearing isn't really needed in this case. Finally, if used in an area that doesn't have enough freespace, HexManiacAdvance will show an error.
+
+## put
+Using `@!put(value)` will write some number of bytes where you are as raw bytes, without moving the cursor. This is probably the most dangerous command, because after changing the bytes, metadata will not be automatically updated to match. So you could break compressed data, break text, or break pointers if you're not careful. Nevertheless, the ability to write a bit of data without moving the cursor is useful for a variety of situations.
+
+## game
+Finally, `@!game(code)` is a way to conditionally run part of a paste script, depending on the game code of the file you're editing. For example, `@!game(bpre0)` will only run the following parts of the script (up to the next `game` command) if you're working with a FireRed 1.0 base. Likewise, `@!game(bpre0_bpre1)` will run the following parts of the script for both FireRed 1.0 and FireRed 1.1.
