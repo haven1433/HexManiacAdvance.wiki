@@ -1,5 +1,6 @@
 # Official Tutorials
 * [[Understanding the User Interface]]
+* [[Getting HexManiacAdvance to recognize extra pokemon added with PGE]]
 
 # Videos
 * [How to edit Text](https://www.youtube.com/watch?v=FPqmbglCKKQ&feature=youtu.be)
