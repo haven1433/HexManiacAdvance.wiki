@@ -5,6 +5,8 @@ If your rom is called `MyRom.gba` and you've opened it with HMA, then you should
 # How PGE Pokemon Expansion Works
 By default, there are more pokemon sprites, icons, and footprints, than there are pokemon. This is to handle things like Unown having extra sprites, along with the special pokemon-that-isn't-a-pokemon: the egg. This can be confusing to work with, so PGE changes it so that the tables are the same length. You need to tell HMA about this change in relationship.
 
+Since PGE moves the tables when expanding them, it might be best to start with a fresh .toml file. You can rename or delete your existing one and then open your rom with HMA to make it generate a new one. This new one should find all the names, sprites, and other data that PGE expanded / moved.
+
 ## Edit the Relationship between sprites and pokemon
 Look in your .toml file for all the places that mention `data.pokemon.names+28` or `data.pokemon.names+1`. Here's an example of one:
 
