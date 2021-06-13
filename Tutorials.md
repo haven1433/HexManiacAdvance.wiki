@@ -10,3 +10,4 @@
 * [[Evolution Editing]] by NRGKing
 * [Tutor Expansion](https://www.pokecommunity.com/showthread.php?t=433707) by Tarma
 * [How to add new trainers](https://drive.google.com/file/d/1yZ8-konGFNEgu3lzNSA92HHZ4KsRyrgw/view?usp=sharing) by TheDiamondMinerX
+* [Inserting Battle Backgrounds](https://whackahack.com/foro/threads/insertar-battle-background-32-colores.65964/) by  Tohru/Zelda
