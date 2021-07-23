@@ -63,4 +63,4 @@ Select any byte in the data, then type `^`, followed by a name and optionally a 
 
 And then hit space to commit the anchor. If the data can be interpreted as text, you'll see the change immediately. If it can't, HMA will display an error.
 
-For more information about adding new anchors with formats, see the [[Supported Formats]] page.
+For more information about adding new anchors with formats, see the [[Formats]] page.
