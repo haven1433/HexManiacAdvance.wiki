@@ -29,7 +29,7 @@ Tables are extremely important, because they can contain related data of mixed l
 |                  |                               |
 | ---------------- | ----------------------------- |
 | Format Specifier | `[{element content}]{length}` |
-| Example          | `pokenames[name""11]412`      |
+| Example          | `^pokenames[name""11]412`      |
 
 Raw tables have a fixed length. You can extend them, but their length is just a simple number.
 
@@ -39,7 +39,7 @@ Raw tables have a fixed length. You can extend them, but their length is just a 
 |                  |                                               |
 | ---------------- | --------------------------------------------- |
 | Format Specifier | `[{element content}]{name}{+offset}{-offset}` |
-| Example          | ``frontsprites[sprite<`lzs4x8x8`> uncompressedLength: index:]pokenames+28``       |
+| Example          | ```^frontsprites[sprite<`lzs4x8x8`> uncompressedLength: index:]pokenames+28```       |
 
 Matched-Length tables have a length that depends on another table. This effectively links the tables together, allowing HexManiacAdvance to know that the tables have related data. Note that tables can have a linked-length without the length being the exact same: there can be a `+` or `-` factor after the name.
 
@@ -49,7 +49,7 @@ Matched-Length tables have a length that depends on another table. This effectiv
 |                  |                                   |
 | ---------------- | --------------------------------- |
 | Format Specifier | `[{element content}]!{End Token}` |
-| Example          | ``overworld.palettes[pal<`ucp4`> id:|h unused:]!0000000000000000``       |
+| Example          | ```^overworld.palettes[pal<`ucp4`> id:|h unused:]!0000000000000000```       |
 
 Stream tables continue until the end token is found.
 
@@ -57,13 +57,49 @@ Stream tables continue until the end token is found.
 
 # Image formats
 
+Image formats all follow a common pattern: {compression}{type}{bits}{size}{dependency} This can get a bit confusing, so let's break it down.
+
+* compression: if the format is for compressed data, it'll start with `lz`. If it's for uncompressed data, it'll start with `uc`.
+* type: (p) for palette, (s) for sprite, (t) for tileset, and (m) for tilemap.
+* bits: 4 if it uses 16 colors, 8 if it uses 256 colors. Special images also use 1 when they only use 2 colors (such as footprints) or 2 when they only use 4 colors (such as fonts).
+* size: for sprites and tilemaps, the size is specified as WxH, such as 6x4. The width is measured in tiles, which are 8x8 blocks of pixels. So a typical pokemon front sprite would be 64x64 pixels, which is 8x8 tiles.
+* dependency: sprites and tilesets may optionally include the name of a free palette, palette table, or palette field within the same table. This will cause HexManiacAdvance to always use that palette when displaying the sprite or tileset. Tilemaps may optionally include the name of a free tileset, tileset table, or tileset field within the same table; this will cause HexManiacAdvance to always use that tileset (and it's palette, if it has one) when displaying the tilemap.
+
+That's a lot of details, so examples are shown below.
+
 ## Compressed Palettes
+
+|                  |                                   |
+| ---------------- | --------------------------------- |
+| Format Specifier | `lzp4` |
+| Example          | ``` ^graphics.moves.surf.palette`lzp4` ```       |
 
 ## Uncompressed Palettes
 
+|                  |                                   |
+| ---------------- | --------------------------------- |
+| Format Specifier | `ucp4{:pages}` |
+| Example          | ``` ^graphics.titlescreen.pokemon.palette`ucp4:D` ```       |
+
+The 'pages' part of the format tells HexManiacAdvance both how many pages the palette has (how many sets of 16 colors), as well as a hint for where the game loads that palette in color space. This matters for tilemaps and tilesets that use the palette, since the tilemap has to track which tiles use which palettes. There are 16 pages, 0 through F.
+
 ## Compressed Sprites
 
+|                  |                                   |
+| ---------------- | --------------------------------- |
+| Format Specifier | `lzs4x{width}x{height}{|palette}` |
+| Example          | ``` ^graphics.bag.male`lzs4x8x8|graphics.bag.palette` ```       |
+
+Note that the amount of data in the compressed sprite can actually be any multiple of the width-height chosen: this effectively splits the sprite into 'pages', where each page has the width/height that you specified. In the case of this example, each backpack image is actually 8 tiles wide and 8 tiles tall, but the actual sprite sheet contains 4 different backpack images. HexManiacAdvance will automatically calculate the number of pages in a compressed sprite sheet based on the width/height that you choose.
+
 ## Uncompressed Sprites
+
+|                  |                                   |
+| ---------------- | --------------------------------- |
+| Format Specifier | `ucs4x{width}x{height}{|palette}` |
+| Example          | ``` ^graphics.items.fossils.sprite1`ucs4x8x8|graphics.items.fossils.palette1` ```       |
+
+Compressed sprites are allowed to have multiple pages, but uncompressed sprites are not: the data that you specify will all show up in a single view.
 
 ## Compressed Tilesets
 
