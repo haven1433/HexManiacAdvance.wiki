@@ -8,7 +8,10 @@ Most text in the game is formatted this way. The text ends with FF. The format c
 ![Pokemon Character Set example](https://i.imgur.com/d0wTxTR.png)
 
 ## ASCII
-Format Specifier: `` `asc`{length} ``
+|                  |                               |
+| ---------------- | ----------------------------- |
+| Format Specifier:| ``` `asc`{length} ``` |
+| Example:         | ``` ^data.header.romname`asc`32 ``` |
 
 A little text in the header uses ASCII. The ASCII format is also included since many other types of files use it.
 
