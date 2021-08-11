@@ -2,10 +2,14 @@ The heart of HexManiacAdvance rests in what data formats it's capable of underst
 
 # Text
 ## Pokemon Character Set
-Format Specifier: ""
+| | |
+| - | - |
+| Format Specifier: | ``` "" ``` |
+| Example: | ``` ^"" ``` |
 
 Most text in the game is formatted this way. The text ends with FF. The format can optionally end with a number when used in a table, which makes the text always use that many bytes.
 ![Pokemon Character Set example](https://i.imgur.com/d0wTxTR.png)
+While most anchors require names, text is an exception: because there are just _so many_ blobs of text in the game, and often a pointer in a table will point to text, it's perfectly fine to have an anchor to text that is missing a name.
 
 ## ASCII
 |                  |                               |
