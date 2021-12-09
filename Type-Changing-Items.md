@@ -1,7 +1,7 @@
 # The Goal
 This tutorial lets you add type-changing items to FireRed. You'll be able to make custom items (or change existing items) so that a pokemon holding the item changes their secondary type.
 
-[Download this script](https://github.com/haven1433/HexManiacAdvance/blob/master/src/HexManiac.WPF/Scripts/type_items.hma).
+Download the script: [Right click this text and choose `Save link as...`](https://github.com/haven1433/HexManiacAdvance/blob/master/src/HexManiac.WPF/Scripts/type_items.hma).
 
 # Using the Script
 
