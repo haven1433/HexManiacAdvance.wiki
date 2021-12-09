@@ -1,3 +1,5 @@
+![Water-type Bulbasaur](https://i.imgur.com/jNP17PY.png)
+
 # The Goal
 This tutorial lets you add type-changing items to FireRed. You'll be able to make custom items (or change existing items) so that a pokemon holding the item changes their secondary type.
 
@@ -11,3 +13,4 @@ Download the script: [Right click this text and choose `Save link as...`](https:
 3. **Change the item effect parameter** to whatever type you want to change to. For example, if you set it to 5, then any pokemon holding that item will gain the secondary type of ROCK.
 4. Add `Haven's Secondary Type Items` to your hack's Credits. 
 
+![Table Changes](https://i.imgur.com/i6hCJCh.png)
