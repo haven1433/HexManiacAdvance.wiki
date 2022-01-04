@@ -49,7 +49,7 @@ Matched-Length tables have a length that depends on another table. This effectiv
 |                  |                                   |
 | ---------------- | --------------------------------- |
 | Format Specifier | `[{element content}]!{End Token}` |
-| Example          | ```^overworld.palettes[pal<`ucp4`> id:|h unused:]!0000000000000000```       |
+| Example          | `` ^overworld.palettes[pal<`ucp4`> id:\|h unused:]!0000000000000000`` |
 
 Stream tables continue until the end token is found.
 
@@ -87,8 +87,8 @@ The 'pages' part of the format tells HexManiacAdvance both how many pages the pa
 
 |                  |                                   |
 | ---------------- | --------------------------------- |
-| Format Specifier | `lzs4x{width}x{height}{|palette}` |
-| Example          | ``` ^graphics.bag.male`lzs4x8x8|graphics.bag.palette` ```       |
+| Format Specifier | `lzs4x{width}x{height}{\|palette}` |
+| Example          | `` ^graphics.bag.male`lzs4x8x8\|graphics.bag.palette` ``       |
 
 Note that the amount of data in the compressed sprite can actually be any multiple of the width-height chosen: this effectively splits the sprite into 'pages', where each page has the width/height that you specified. In the case of this example, each backpack image is actually 8 tiles wide and 8 tiles tall, but the actual sprite sheet contains 4 different backpack images. HexManiacAdvance will automatically calculate the number of pages in a compressed sprite sheet based on the width/height that you choose.
 
@@ -96,8 +96,8 @@ Note that the amount of data in the compressed sprite can actually be any multip
 
 |                  |                                   |
 | ---------------- | --------------------------------- |
-| Format Specifier | `ucs4x{width}x{height}{|palette}` |
-| Example          | ``` ^graphics.items.fossils.sprite1`ucs4x8x8|graphics.items.fossils.palette1` ```       |
+| Format Specifier | `ucs4x{width}x{height}{\|palette}` |
+| Example          | `` ^graphics.items.fossils.sprite1`ucs4x8x8\|graphics.items.fossils.palette1` ``       |
 
 Compressed sprites are allowed to have multiple pages, but uncompressed sprites are not: the data that you specify will all show up in a single view.
 
