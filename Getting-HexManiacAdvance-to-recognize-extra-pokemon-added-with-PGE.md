@@ -14,7 +14,7 @@ Look in your .toml file for all the places that mention `data.pokemon.names+28` 
 [[NamedAnchors]]
 Name = '''graphics.pokemon.sprites.front'''
 Address = 0x2350AC
-Format = '''[sprite<`lzs4x8x8`> uncompressedLength: index:]**data.pokemon.names+28**'''
+Format = '''[sprite<`lzs4x8x8`> uncompressedLength: index:]data.pokemon.names+28'''
 ```
 
 You can see the `data.pokemon.names+28` at the end of the `Format` line. Because of the changes from PGE, you want to strip off the `+28`. Do the same thing with each copy of `data.pokemon.names+28` or `data.pokemon.names+1` that you find:
@@ -23,7 +23,7 @@ You can see the `data.pokemon.names+28` at the end of the `Format` line. Because
 [[NamedAnchors]]
 Name = '''graphics.pokemon.sprites.front'''
 Address = 0x2350AC
-Format = '''[sprite<`lzs4x8x8`> uncompressedLength: index:]**data.pokemon.names**'''
+Format = '''[sprite<`lzs4x8x8`> uncompressedLength: index:]data.pokemon.names'''
 ```
 
 ## Extend your number of pokemon
@@ -33,7 +33,7 @@ Look in your .toml file for this part:
 [[NamedAnchors]]
 Name = '''data.pokemon.names'''
 Address = 0x245EE0
-Format = '''[name""11]**412**'''
+Format = '''[name""11]412'''
 ```
 
 For this one, the format line should end in a number. By default, it's 412. Change that number to however many pokemon you have in your game. If you make it too small, not all your pokemon will show up correctly. If you make it too big, some metadata may get cleared due to overlaps. You can always backup your toml file if you're not sure. For example, if you have added 50 pokemon, then you have 412+50=462, so you would change it to:
@@ -42,7 +42,7 @@ For this one, the format line should end in a number. By default, it's 412. Chan
 [[NamedAnchors]]
 Name = '''data.pokemon.names'''
 Address = 0x245EE0
-Format = '''[name""11]**462**'''
+Format = '''[name""11]462'''
 ```
 
 ... And that's it! Your pokemon should show up correctly in HMA now.
