@@ -10,3 +10,8 @@ Download the script: [Right click this text and choose `Save link as...`](TODO).
 2. Edit the table to change which types are modified by which abilities. By default, the script only puts one entry in the table, causing the Blaze ability to make all normal moves into Fire moves. You can delete that one, it's only meant as an example.
 3. **You can add multiple rows for a single ability**. For example, you could make an ability `Normalize` that changes all types to Normal by adding one row for each type that you want the ability to change.
 4. Add `Haven's Type-Swap Abilities` to your hack's Credits.
+
+# Notes
+* Moves that change their own types, like WeatherBall and Hidden Power, override this effect.
+* Moves that don't care about types, like Sonic Boom and Dragon Rage, override this effect.
+* Status moves like Thunder Wave are unaffected.
