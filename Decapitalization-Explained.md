@@ -1,4 +1,5 @@
-# List of tables that are currently decapitalized by this utility (only if HMA can find them in your game, since not all tables are in all games):
+# Tables Decapitalized by the Utility
+*(only if HMA can find them in your game, since not all tables are in all games)*
 * Ability Names
 * Contest Types
 * Decoration Names
@@ -22,5 +23,5 @@
 * Multichoice List Options available to scripts
 * Every instance of the text `POKéMON`
 
-# Text that is currently _not_ edited by this utility:
+# Text that is currently _not_ edited by this utility
 * The battle commands Fight/Item/Run
