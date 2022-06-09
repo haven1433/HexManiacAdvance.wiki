@@ -7,6 +7,7 @@ Expansion
 * [[Rom Expansion Explained]]
 * [[Tutor Expansion Explained]]
 * [[Move Expansion Explained]]
+* [[Tileset Animations Explained]]
 * [[Pokemon Expansion Explained]]
 
 Misc
