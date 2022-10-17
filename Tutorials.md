@@ -1,22 +1,22 @@
 # Main Tutorial Series
 These tutorials were compiled from the community and cover many topics, basic and advanced, helpful for people as they begin rom hacking and using HexManiacAdvance.
 
-| Tutorial                                     | Author             | Link      |
-| -------------------------------------------- | ------------------ | --------- |
-| Basic 1: Editing Pokemon                     | _It could be You!_ | _pending_ |
-| Basic 2: Pokedex Editing                     | _It could be You!_ | _pending_ |
-| Basic 3: Editing Moves                       | _It could be You!_ | _pending_ |
-| Basic 4: Editing Shiny Odds                  | _It could be You!_ | _pending_ |
-| Basic 5: Editing Items                       | _It could be You!_ | _pending_ |
-| Basic 6: Editing Trainers                    | _It could be You!_ | _pending_ |
-| Basic 7: Making a custom Overworld character | _It could be You!_ | _pending_ |
-| Basic 8: Creating/Using patches              | _It could be You!_ | _pending_ |
-| Basic 9: Using HMA scripts                   | _It could be You!_ | _pending_ |
-| Advanced 0: Toml, Pointers, and Anchors      | _It could be You!_ | _pending_ |
-| Advanced 1: Working with Tables              | _It could be You!_ | _pending_ |
-| Advanced 2: Editing Text Data                | Starstruck Shiny   | [YouTube](https://www.youtube.com/watch?v=8WQuf43lsBo&ab_channel=StarstruckShiny) |
-| Advanced 3: Image Editing                    | _It could be You!_ | _pending_ |
-| Advanced 4: Using Python to Automate tasks   | _It could be You!_ | _pending_ |
+| Tutorial                                     | Author                      | Link      |
+| -------------------------------------------- | --------------------------- | --------- |
+| Basic 1: Editing Pokemon                     | _It could be You!_          | _pending_ |
+| Basic 2: Pokedex Editing                     | EmiyaSora (Keyblade Friend) | [Wiki](https://github.com/haven1433/HexManiacAdvance/wiki/Basic-Tutorial-2:-Pokedex-Editing) |
+| Basic 3: Editing Moves                       | _It could be You!_          | _pending_ |
+| Basic 4: Editing Shiny Odds                  | _It could be You!_          | _pending_ |
+| Basic 5: Editing Items                       | _It could be You!_          | _pending_ |
+| Basic 6: Editing Trainers                    | _It could be You!_          | _pending_ |
+| Basic 7: Making a custom Overworld character | _It could be You!_          | _pending_ |
+| Basic 8: Creating/Using patches              | _It could be You!_          | _pending_ |
+| Basic 9: Using HMA scripts                   | _It could be You!_          | _pending_ |
+| Advanced 0: Toml, Pointers, and Anchors      | _It could be You!_          | _pending_ |
+| Advanced 1: Working with Tables              | _It could be You!_          | _pending_ |
+| Advanced 2: Editing Text Data                | Starstruck Shiny            | [YouTube](https://www.youtube.com/watch?v=8WQuf43lsBo&ab_channel=StarstruckShiny) |
+| Advanced 3: Image Editing                    | _It could be You!_          | _pending_ |
+| Advanced 4: Using Python to Automate tasks   | _It could be You!_          | _pending_ |
 
 
 
