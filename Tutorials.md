@@ -6,7 +6,7 @@ These tutorials were compiled from the community and cover many topics, basic an
 | Basic 1: Editing Pokemon                     | _It could be You!_          | _pending_ |
 | Basic 2: Pokedex Editing                     | EmiyaSora (Keyblade Friend) | [Wiki](https://github.com/haven1433/HexManiacAdvance/wiki/Basic-Tutorial-2:-Pokedex-Editing) |
 | Basic 3: Editing Moves                       | _It could be You!_          | _pending_ |
-| Basic 4: Editing Shiny Odds                  | _It could be You!_          | [Wiki](https://github.com/haven1433/HexManiacAdvance/wiki/Basic-Tutorial-4:-Editing-Shiny-Odds) |
+| Basic 4: Editing Shiny Odds                  | Greenphx          | [Wiki](https://github.com/haven1433/HexManiacAdvance/wiki/Basic-Tutorial-4:-Editing-Shiny-Odds) |
 | Basic 5: Editing Items                       | _It could be You!_          | _pending_ |
 | Basic 6: Editing Trainers                    | _It could be You!_          | _pending_ |
 | Basic 7: Making a custom Overworld character | _It could be You!_          | _pending_ |
