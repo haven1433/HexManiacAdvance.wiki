@@ -6,7 +6,7 @@ Greetings, in this tutorial we will learn how to create a customized Pokédex wi
 3. Choose the following commands (at this point, both FireRed and Emerald share the same steps):
 Scripts > Pokédex > Regional Length
 
-
+![](https://i.imgur.com/KgXBmza.png)
 
 
 
@@ -17,8 +17,7 @@ Scripts > Pokédex > Regional Length
 
 4. In this menu (which is the one for FireRed), use a double click on the “151” number:
  
-
-
+![](https://i.imgur.com/HGdMVmC.png)
 
 
 
@@ -30,18 +29,27 @@ Scripts > Pokédex > Regional Length
 
 5. Let’s say you want a Regional Dex like Platinum, so in that case, change the number into “210”:
  
+![](https://i.imgur.com/QajCnq6.png)
+
+
 6. The numbers automatically updated each other, so the first step is complete! Make sure to save your progress and create a backup here.
 Note 1: If it’s on an Emerald Rom, the Regional Dex number will be 202, so keep that in mind and either expand the Pokédex a bit more or use those slots as you like.
 Note 2: For both games, the maximum number for the Regional Pokédex will be 255, due to limitations on the binary system.
 7. Now that the Pokédex has been updated, use these commands (only for FireRed):
 Go to the Utilities menu > Pokédex > Reorder National Dex
 
+![](https://i.imgur.com/lZivi3u.png)
  
 In the base FireRed Rom, that means your Regional Pokédex will end around Granbull, as each row has a total of 23 Pokémon.
+
 This is because FireRed’s Regional Pokédex has the same order as the National Pokédex, so the Regional Pokédex function won’t be necessary here.
+
+![](https://i.imgur.com/Llf9UAD.png)
  
 If you’re using Emerald, follow this route instead: 
-Go to the Utilities menu > Pokédex > Reorder Regional Dex
+
+* Go to the Utilities menu > Pokédex > Reorder Regional Dex
+
 You need to use the Regional Pokédex first because Hoenn’s is not the same as the National Dex number, but should you desire the National Pokédex to be the same, make sure to reorder it to match Hoenn’s Regional one so no mistakes will happen.
 
 8. Which Pokémon shouldn’t be replaced?
@@ -75,7 +83,9 @@ Then, let’s search for Paras and Venonat’s slots, and change their names to 
 After that, once you’ve downloaded your sprites, use the Import button to change their Sprites and Icons (make sure to choose the Cautious button to not change other Pokémon’s colors and palettes).
 
 Once that’s done, make sure to order all Pokémon so they’re together in Pre-Evolutions and Evolutions:
- 
+
+![](https://i.imgur.com/uC8noB9.png)
+
 Look for a limbo slot Pokémon (after Celebi and before Treecko), and repoint everything there, from sprites, palettes and icons. Then, look for the “??????” Pokémon before Bulbasaur and repoint it’s moveset too.
 
 With the new changes, the 210’s slot now is Aipom, but you can change it to your liking as long as it’s no more than 210 (or the number you chose).
@@ -92,10 +102,14 @@ https://www.pokecommunity.com/showthread.php?t=375327&page=3
 * https://www.pokecommunity.com/showthread.php?t=390701
 
 You will notice that all default cries have the “Compressed” and “Clean Repointed Cry” checked with a symbol, so in order to add a newer cry, you need to make sure to uncheck the “Compressed” one:
+
+![](https://i.imgur.com/llJstrA.png)
  
 Here we have Paras’s cry, and we will replace it with Sizzilipede’s cry.
 To do so, we’ll go to Cry > Import > Search for your Cries and add it:
  
+![](https://i.imgur.com/YIS5UTr.png)
+
 It will then repoint itself automatically into free space, so don’t worry about it.
 
 * After this, you can follow the steps over and over again until you’ve changed the Regional Pokédex to your liking (make sure to have as many backups as you need, the more the better), but there’s a final catch, FireRed has a feature that blocks evolutions from Pokémon that aren’t the first 151, so a special script will need to be added in order to fix that.
@@ -117,7 +131,10 @@ It will then repoint itself automatically into free space, so don’t worry abou
     https://www.pokecommunity.com/showthread.php?t=365303
 * Click on the Import button to add the newer fossil sprite.
 * Go to Bulbapedia to find the text of the new fossil, and add it as well.
- 
+
+![](https://i.imgur.com/1SrSszB.png)
+
+![](https://i.imgur.com/T94jnRO.png)
  
 * Go to Data > Pokémon > Stats to replace Omanyte’s sprites/icons with those of Tirtouga, and Kabuto’s with those of Amaura, using the steps above. Make sure to use Esperance Cry’s Editor as well.
 * Go to Scripts > Text > Multichoice, and search for any mention of Omanyte and Kabuto, and replace it with Tirtouga and Amaura. (The 3DFED0, 3DFEE0, 3DFF00 and 3DFF18 ones, repoint them just in case).
