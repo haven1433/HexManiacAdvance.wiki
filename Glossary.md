@@ -18,9 +18,9 @@ Most complex data in the game is stored in tables. An table is a list of a numbe
 ## Text
 A variable-length set of bytes that represent characters displayed to the player. For example, "The water is dyed a deep blue."
 
-In an anchor format, text uses the "" characters. In tables, text is always a fixed length, so it uses a number after the quotes to express the length of the text. For example, the pokenames table is:
+In an anchor format, text uses the "" characters. In tables, text is always a fixed length, so it uses a number after the quotes to express the length of the text. For example, the `data.pokemon.names` table is:
 
-> ^pokenames[name""11]
+> ^data.pokemon.names[name""11]
 
 Which means that each name occupies 11 bytes.
 
