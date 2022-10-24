@@ -1,3 +1,5 @@
+*(Adapted from a Word document, written by EmiyaSora. Thanks EmiyaSora!)*
+
 1. Open up Hex Maniac Advance.
 
 2. Go to Data > Pokémon Stats (For both FireRed and Emerald the tutorial will be similar for now).
@@ -12,7 +14,7 @@
 
 > Note: here is where the tutorials diverge.
 
-5. For FireRed, click on the magnifying glass icon and type “Bulbasaur”, “Charmander” and “Squirtle”.
+5. *(FireRed only)* click on the magnifying glass icon and type “Bulbasaur”, “Charmander” and “Squirtle”.
 
 ![](https://i.imgur.com/BjCOXeA.png)
 
@@ -25,7 +27,7 @@
 ![](https://i.imgur.com/vT5qbUd.png)
 ![](https://i.imgur.com/B43pJXo.png)
 
-6. For Emerald.
+6. *(Emerald only)*
 
 6.1. Only change the names for testing (since finding second frames for sprites may be quite difficult).
 
@@ -44,7 +46,9 @@
 ![](https://i.imgur.com/GdICGL6.png)
 
 7. Is it possible to edit Casino Reward Pokémon in FireRed?
-Note 2: this is experimental so, if you’re going to do it, make sure to have lots of backups without the edit, just in case it doesn’t works out, okay?
+
+> Note 2: this is experimental so, if you’re going to do it, make sure to have lots of backups without the edit, just in case it doesn’t works out, okay?
+
 Abra, Clefairy, Dratini, Scyther and Porygon are rewards in Celadon’s Casino, and, like the Starters and Fossils, their names won’t automatically change there even if you edit them alongside the sprites and icons so, we will use the magnifying glass icon to look out for one of them, in this case Dratini:
 
 ![](https://i.imgur.com/cBKlSTG.png)
