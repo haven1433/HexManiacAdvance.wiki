@@ -3,7 +3,7 @@ These tutorials were compiled from the community and cover many topics, basic an
 
 | Tutorial                                     | Author                      | Link      |
 | -------------------------------------------- | --------------------------- | --------- |
-| Basic 1: Editing Pokemon                     | Locemo                      | [Wiki](https://github.com/haven1433/HexManiacAdvance-wiki/Basic-Tutorial-1:-Pokemon-Editing) |
+| Basic 1: Editing Pokemon                     | Locemo                      | [Wiki](https://github.com/haven1433/HexManiacAdvance/wiki/Basic-Tutorial-1:-Pokemon-Editing) |
 | Basic 2: Pokedex Editing                     | EmiyaSora (Keyblade Friend) | [Wiki](https://github.com/haven1433/HexManiacAdvance/wiki/Basic-Tutorial-2:-Pokedex-Editing) |
 | Basic 3: Editing Moves                       | Starstruck Shiny            | [YoutTube](https://www.youtube.com/watch?v=G0zG_N9WSBI&ab_channel=StarstruckShiny) |
 | Basic 4: Editing Shiny Odds                  | Greenphx          | [Wiki](https://github.com/haven1433/HexManiacAdvance/wiki/Basic-Tutorial-4:-Editing-Shiny-Odds) |
