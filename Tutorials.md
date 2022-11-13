@@ -8,7 +8,7 @@ These tutorials were compiled from the community and cover many topics, basic an
 | Basic 3: Editing Moves                       | Starstruck Shiny            | [YouTube](https://www.youtube.com/watch?v=G0zG_N9WSBI&ab_channel=StarstruckShiny) |
 | Basic 4: Editing Shiny Odds                  | Greenphx          | [Wiki](https://github.com/haven1433/HexManiacAdvance/wiki/Basic-Tutorial-4:-Editing-Shiny-Odds) |
 | Basic 5: Editing Items                       | _It could be You!_          | _pending_ |
-| Basic 6: Editing Trainers                    | _It could be You!_          | _pending_ |
+| Basic 6: Editing Trainers                    | Starstruck Shiny            | _pending_ |
 | Basic 7: Making a custom Overworld character | _It could be You!_          | _pending_ |
 | Basic 8: Creating/Using patches              | _It could be You!_          | _pending_ |
 | Basic 9: Using HMA scripts                   | _It could be You!_          | _pending_ |
