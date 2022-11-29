@@ -54,6 +54,26 @@ The `@{` and `@}` operators can be nested.
 ## .thumb / .end
 Using `.thumb` and `.end`, it's possible to put thumb code directly into the editor and have it interpreted correctly. The `.` prefix is used over the `@` prefix used by other commands. This is to maximize compatibility with any thumb scripts found online.
 
+## !importimage(path Greedy)
+
+Path is relative to the automation script. So if the image is in the same folder as the script, you could overwrite bulbasaur's front sprite by doing this:
+
+```
+@graphics.pokemon.sprites.front/bulbasaur/sprite/
+@!importimage(1.png greedy)
+```
+
+The import options here are `Greedy`, `Cautious`, and `Smart`, same as when importing interactively.
+
+## !exportimage(path)
+
+Path is relative to the automation script. So if the image is in the same folder as the script, you could export bulbasaur's front sprite by doing this:
+
+```
+@graphics.pokemon.sprites.front/bulbasaur/sprite/
+@!exportimage(1.png)
+```
+
 ## !lz
 Using `@!lz(length)` lets you create blank compressed data. This is important for pasting compressed data into freespace, since compressed data has different tokens then raw data.
 
@@ -66,8 +86,23 @@ Using `@!00(length)` lets you create blank data. The data gets filled with `00`.
 
 If used at the start of a table and the length is a multiple of the table's element length and is no larger than the table, data will be cleared from the table. If used at the start of some other data stream, if the length matches the data stream length, no data is cleared and no error is given. This is because clearing isn't really needed in this case. Finally, if used in an area that doesn't have enough freespace, HexManiacAdvance will show an error.
 
-## put
+## !put
 Using `@!put(value)` will write some number of bytes where you are as raw bytes, without moving the cursor. This is probably the most dangerous command, because after changing the bytes, metadata will not be automatically updated to match. So you could break compressed data, break text, or break pointers if you're not careful. Nevertheless, the ability to write a bit of data without moving the cursor is useful for a variety of situations.
 
-## game
+## .python / .end
+
+While `.thumb` / `.end` allow you to write thumb code directly to the game, `.python` / `.end` allow you to gain access to HMA's python ui automation tool, so that you can make .hma scripts that can do more interesting things with loops. For example, here's an example .hma script that uses the .python directive to change all pokemon EV yields to 0:
+
+```python
+# Change all EV yields to 0
+
+.python
+for pokemon in table['data.pokemon.stats']:
+  pokemon.evs = 0
+.end
+```
+
+## !game
 Finally, `@!game(code)` is a way to conditionally run part of a paste script, depending on the game code of the file you're editing. For example, `@!game(bpre0)` will only run the following parts of the script (up to the next `game` command) if you're working with a FireRed 1.0 base. Likewise, `@!game(bpre0_bpre1)` will run the following parts of the script for both FireRed 1.0 and FireRed 1.1.
+
+
