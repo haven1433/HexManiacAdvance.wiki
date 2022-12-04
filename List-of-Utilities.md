@@ -1,6 +1,5 @@
 Pokedex
 * [[Pokedex Conversion Explained]]
-* [[Pokemon Expansion Explained]]
 * [[Sorting Level Up Moves Explained]]
 
 Expansion
