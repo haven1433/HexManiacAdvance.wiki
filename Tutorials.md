@@ -11,7 +11,7 @@ These tutorials were compiled from the community and cover many topics, basic an
 | Basic 6: Editing Trainers                    | Starstruck Shiny            | [YouTube](https://www.youtube.com/watch?v=NZoIevjHBsc&ab_channel=StarstruckShiny) |
 | Basic 7: Making a custom Overworld character | _It could be You!_          | _pending_ |
 | Basic 8: Creating/Using patches              | Starstruck Shiny            | [YouTube](https://www.youtube.com/watch?v=oSP-RmC6gp8) |
-| Basic 9: Using HMA scripts                   | _It could be You!_          | _pending_ |
+| Basic 9: Using HMA scripts                   | Starstruck Shiny            | [YouTube](https://youtu.be/UBcwRh-uADo) |
 | Basic 10: Editing Starter Pokemon            | EmiyaSora (Keyblade Friend) | [Wiki](https://github.com/haven1433/HexManiacAdvance/wiki/Basic-Tutorial-10:-Starter-Pokemon-Editing) |
 | Basic 11: Editing Tutors and TMs             | Starstruck Shiny            | [YouTube](https://www.youtube.com/watch?v=ZtBMpvMy4wg&ab_channel=StarstruckShiny) |
 | Advanced 0: Toml, Pointers, and Anchors      | _It could be You!_          | _pending_ |
