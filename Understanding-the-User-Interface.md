@@ -99,6 +99,10 @@ As with the other tools, the Image Tool supports automatic repointing: if the ne
 
 ## Code Tool
 
-The code tool is the most complex tool. Since so much of the game is code, and there are so many different kinds, the code tool is not often activated automatically. Additionally, code is not interpreted inline in the Hex Content like other data is. Instead, you need to select the appropriate type of code (thumb, script, animation, or battle script) and then highlight the bytes you would like to decompile.
+The code tool is the most complex tool. Since so much of the game is code, and there are so many different kinds, the code tool is not often activated automatically. Additionally, code is rarely interpreted inline in the Hex Content, unlike other data. Instead, you need to select the appropriate type of code (thumb, script, animation, battle script, or trainer AI script), and then either highlight the bytes you would like to decompile (for thumb code), or click the first byte of the script (for non-thumb code).
 
-Changes to the code are automatically recompiled back into the rom, and changes can be seen live. However, as of version 0.3.7, the code tool is still a **preview feature**. Further development is expected in the future, so the current interface should be considered temporary and subject to change.
+Changes to the code are automatically recompiled back into the ROM, and changes can be seen live. For most code types the GBA games use, you can type the start of a command, and a list of possible commands will appear, showing you what options you have for commands that start with the letters you just typed. Commands might have parameters, and you have to make sure you specify the right number. They may be pointers, names, or numbers. Any syntax/argument errors will stop HMA from compiling changes until you fix them all.
+
+As you are adding code in the code tool, the amount of bytes used for whatever code segment you're editing will increase, but if HMA can't fit any more bytes in the current location, HMA will either output an error saying something like "Script is 7 bytes long, but only 2 bytes are available." or move the text to free space, as defined by the "Free Space" field on the bottom left of the application. 
+
+In some cases, if you remember the name of a particular table and need to put its pointer into your code, you can type its name instead of its address. Also, you can type "<??????>" if you want to specify any address that's in free space, which is helpful for many NPC script commands.
