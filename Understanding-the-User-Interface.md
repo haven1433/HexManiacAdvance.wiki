@@ -64,14 +64,15 @@ The table tool extracts data for the currently selected element of a table and s
 
 At the very top of the table tool is a drop-down list that includes every table loaded in the game. This can be unwieldy, but is a good way to see every table currently available in HexManiacAdvance.
 
-![](https://i.imgur.com/qSqU4yo.png)
+![](https://i.imgur.com/ZcBNn0u.png)
 
 1. Each table's name is shown as a section header. You can click on them to expand/collapse those sections.
 2. Some table data is shown as text fields. You can freely edit these.
 3. Other table data is shown as selection boxes. You can use the drop-down to select an appropriate value from the list.
-4. If a table entry represents a set of yes/no values, those values are shown as labeled checkboxes.
-5. If a value is based on some other list in the rom (for example, pokemon abilities or types), there is a small arrow button next to the data that lets you jump to the source of that data.
-6. Most tables can be extended by choosing "Add New" while the last element of the table is selected. However, many table lengths are hardcoded in various places in the game, so simply expanding the table in this way is often not sufficient to do complex things like adding new moves, tutors, items, tms, types, or pokemon.
+4. If a value is based on some other table in the rom (for example, pokemon ability names or type names), there is a small arrow button next to the data that lets you jump to the source of that data.
+5. Most tables can be extended by choosing "Add New" while the last element of the table is selected. However, many table lengths are hardcoded in various places in the game, so simply expanding the table in this way is often not sufficient to do complex things like adding new moves, tutors, items, tms, types, or pokemon.
+6. Some tables are linked, such as the pokemon name, stats, and tutors. This can lead to the table tool having a lot of information in it. You can use the filter to hide fields you're not interested in, helping you quickly search through the data.
+7. Images can also appear in tables. HMA can import/export images, or open an image editor tab. Or you can use the arrow next to the image pointer jump directly to the image data, and view the image in the separate image tool.
 
 The table tool includes a few other useful features as well.
 * If the table is expanded, other "matched" tables (such as all the pokemone-related tables) will automatically be expanded by the same length.
