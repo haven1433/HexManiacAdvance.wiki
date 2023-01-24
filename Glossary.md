@@ -27,3 +27,27 @@ Which means that each name occupies 11 bytes.
 Since text can be variable-length, one byte has to be used to tell the game that the text is done. This byte, 0xFF, is represented in Hex Maniac by the closing quotation mark (").
 
 Ctrl+Click on text will open the text tool, which provides a text-specific editing experience.
+
+# Map Glossary
+
+Mapping involves a lot of types of data. Enough that it deserves its own glossary.
+
+| Term     | Definition |
+| -------- | ---------- |
+| behavior     | Decides special behavior of a block, such as it being a door, or water, or ice, or grass |
+| block        | 8 tiles arranged into 2 layers, 2 wide and 2 tall. Each tile can have a different palette |
+| blockmap     | A list of which blocks and collisions should go in which cells. |
+| blockset     | Data for a combination of block data, block behaviors, a tileset, and palettes. A map can have a primary blockset and a secondary blockset. |
+| border block | repeated pattern of blocks that are shown outside the edge of a layout |
+| cell         | An individual 16x16 square on a map that characters can walk through. Each cell has both a block and collision. |
+| collision    | Also called 'movement permission'. Determines whether you can walk through a cell, or if it's a wall, etc. HMA shows the selected collision via a light border around all cells that have that collision. |
+| connections  | Maps that are connected to the current map via a North/South/East/West/Dive/Emerge movement.
+| events       | OWs, Scripts, Signposts, and Warps that appear on your map. OWs appear as sprites on your map, while Scripts/Signposts/Warps appear as colored squares. |
+| layout       | A bunch of cells, arranged in a grid. This is the data that you normally think of as the 'map' and also includes the border block. |
+| OWs          | An 'overworld event' usually visible as an item you can pick up or a character you can interact with. |
+| map header   | Additional information about your map, such as the weather, whether or not you can run, the music, and a list of map scripts that are not tied to a specific event or cell. |
+| palette      | 16 colors, used to color a tile or OW |
+| palette slot | One of 16 slots used to store background palettes, or one of 16 slots used to store foreground palettes. The GBA can only load 16+16 palettes at a time. |
+| tile         | 1 layer of 8x8 pixels using 1 palette |
+| tileset      | A set of up to 1024 8x8 tiles |
+
