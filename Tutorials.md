@@ -39,6 +39,7 @@ These tutorials were compiled from the community and cover many topics, basic an
 * [Inserting Battle Backgrounds](https://whackahack.com/foro/threads/insertar-battle-background-32-colores.65964/) by  Tohru/Zelda
 * [Custom Evolution Stones](https://www.pokecommunity.com/showthread.php?p=10391891#post10391891) by Devidra
 * [Edit World Map / Town Map](https://cdn.discordapp.com/attachments/1028725876059275284/1055531910140526674/world_map_tutorial.pdf) by Shiny Hunter
+* [How to make new Pokemon Moves](https://www.youtube.com/watch?v=elPmWTitMcw&ab_channel=PKsLab) by PKsLab
 
 # HMA Scripts
 * [[Additional HMA Scripts]]
