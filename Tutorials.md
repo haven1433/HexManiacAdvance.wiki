@@ -40,6 +40,7 @@ These tutorials were compiled from the community and cover many topics, basic an
 * [Custom Evolution Stones](https://www.pokecommunity.com/showthread.php?p=10391891#post10391891) by Devidra
 * [Edit World Map / Town Map](https://cdn.discordapp.com/attachments/1028725876059275284/1055531910140526674/world_map_tutorial.pdf) by Shiny Hunter
 * [How to make new Pokemon Moves](https://www.youtube.com/watch?v=elPmWTitMcw&ab_channel=PKsLab) by PKsLab
+* [Quick-edit FireRed Titlescreen](https://www.youtube.com/watch?v=YdTKY7YpWAo&ab_channel=VersekrDark) by VersekrDark
 
 # HMA Scripts
 * [[Additional HMA Scripts]]
