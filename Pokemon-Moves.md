@@ -9,7 +9,7 @@ Most pokemon can learn moves by leveling up. For example, Bulbasaur learns Leech
 Each pokemon has a table of moves they can learn. Each moves takes up 2 bytes. 7 bits are used for the level, and 9 bits are used for the move. This means that pokemon can only learn 512 unique moves via leveling up. After the last move, the table ends with FF FF. Finally, the game maintains a table of pointers, where each pointer leads to one of these level-up move tables.
 
 ## How can I edit them with HexManiacAdvance?
-HexManiacAdvance automatically finds the level-up moves. You can go to them by choosing `Edit -> Goto` and then typing `lvlmoves`.
+HexManiacAdvance automatically finds the level-up moves. You can go to them by choosing `Edit -> Goto` and then typing `data.pokemon.moves.levelup`.
 
 You can edit the move directly by just typing in the value that you want with a level-move pair selected. For example, you can select a pair and then type `15 PoisonPowder` to make the pokemon learn PoisonPowder at level 15. Autocomplete can assist you when looking for moves.
 
@@ -26,7 +26,7 @@ In the generation 3 pokemon games, it's possible to leave two pokemon in the day
 The game stores a single massive list, where each 2-bytes represents either a pokemon or a move. If it's a move, it's just the 2-byte code for the move. If it's the pokemon, it's the 2-byte code for the pokemon plus 20000. I'm not sure why they picked 20000, but since there are less than 20000 moves, it makes it easy to do some simple math to determine whether those two bytes represent a pokemon or a move.
 
 ## How can I edit them with HexManiacAdvance
-HexManiacAdvance automatically finds the Egg Moves. You can go to them by choosing `Edit -> Goto` and then typing `eggmoves`.
+HexManiacAdvance automatically finds the Egg Moves. You can go to them by choosing `Edit -> Goto` and then typing `data.pokemon.moves.egg`.
 
 You can edit the move or pokemon directly by just typing in the value that you want with any entry selected. For example, you can select an entry and then type `PoisonPowder` to make the pokemon able to learn PoisonPowder via breeding. Or you can type '[Squirtle]' to change the current entry to Squirtle, meaning that future moves in the list are available for squirtle to learn via breeding. Autocomplete can assist you when looking for moves and pokemon.
 
@@ -53,9 +53,9 @@ Note that using the `Make Tutors Expandable` utility will break the 3 "special" 
 
 ### Basic Editing
 
-The tutor move list can be found by choosing `Edit -> Goto` and typing "tutormoves". You can edit the moves inline by selecting the move you want to edit. As you type, an auto-complete list will appear to help you choose a move. You can also use the Table tool to select the move from a list of all moves.
+The tutor move list can be found by choosing `Edit -> Goto` and typing "data.pokemon.moves.tutors". You can edit the moves inline by selecting the move you want to edit. As you type, an auto-complete list will appear to help you choose a move. You can also use the Table tool to select the move from a list of all moves.
 
-The tutor compatibility list can be found by choosing -> `Edit -> Goto` and typing "tutorcompatibility". The easiest way to edit the table is using the table tool. For any pokemon you select, the table tool will show you a set of checkboxes, where each checkbox.
+The tutor compatibility list can be found by choosing -> `Edit -> Goto` and typing "data.pokemon.moves.tutorcompatibility". The easiest way to edit the table is using the table tool. For any pokemon you select, the table tool will show you a set of checkboxes, where each checkbox.
 
 ### Advanced Editing
 
