@@ -15,8 +15,6 @@ On the left edge of the application, you can find a list of tools. Each tool pro
 
 ![](https://cdn.discordapp.com/attachments/757371993900449845/1033945410147991603/unknown.png)
 
-`(Note that the screenshot shows the tool on the right. In the current version of the editor, the tools are instead on the left.)`
-
 Ctrl+Click on a string to automatically open the text tool. This tool's width matches the width of the game's dialog box for easy line management.
 
 The text tool can be used to modify individual text, or text in an array of data, such as what's shown in the screenshot.
