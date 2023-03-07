@@ -13,7 +13,7 @@ Sometimes, the game will need to reference data in another location. It does thi
 * The 3 address bytes are reversed.
 * A 4th byte, `08`, is added to the end.
 
-A pointer can also end with `09` if the ROM is more than 16MB.
+A pointer can also end with `09` if the ROM is more than 16 MB. ROM addressess after 0xFFFFFF will have corresponding pointers end with `09`.
 
 ## What do they look like?
 
@@ -23,7 +23,7 @@ Sometimes, a pointer will have a name in it instead of an address. That means it
 
 ## How do I use them?
 
-You can `Ctrl+Click` on a pointer to automatically follow it to its destination anchor. Or you can `Right-Click` on it for more options.
+You can `Ctrl+Click` or double-click on a pointer to automatically follow it to its destination anchor. Or you can `Right-Click` on it for more options.
 
 ## How do I add one?
 
@@ -39,9 +39,9 @@ An anchor is a location in the ROM that is pointed to by something else. An anch
 
 ## Example
 
-While editing a Pokemon ROM, choose "Edit -> Goto", then type in `pokenames`. The editor will automatically jump to a list of names of all the pokemon. Just above, the data, you should see something like:
+While editing a Pokemon ROM, choose "Edit -> Goto", then type in `data.pokemon.names`. The editor will automatically jump to a list of names of all the pokemon. Just above, the data, you should see something like:
 
-`^pokenames[name""11]412`
+`^data.pokemon.names[name""11]412`
 
 This is the anchor. Whenever you click on a `^` in the data, you'll see information about the anchor in the row above the data.
 
