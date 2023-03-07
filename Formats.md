@@ -49,11 +49,11 @@ Matched-Length tables have a length that depends on another table. This effectiv
 |                  |                                   |
 | ---------------- | --------------------------------- |
 | Format Specifier | `[{element content}]!{End Token}` |
-| Example          | `` ^overworld.palettes[pal<`ucp4`> id:\|h unused:]!0000000000000000`` |
+| Example          | `` ^graphics.overworld.palettes[pal<`ucp4`> id:\|h unused:]!0000000000000000`` |
 
 Stream tables continue until the end token is found.
 
-![Stream Table example](https://i.imgur.com/qujtr5h.png)
+![Stream Table example](https://cdn.discordapp.com/attachments/757371993900449845/1070880778336084028/image.png)
 
 # Image formats
 
