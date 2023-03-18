@@ -19,7 +19,7 @@ While most anchors require names, text is an exception: because there are just _
 
 A little text in the header uses ASCII. The ASCII format is also included since many other types of files use it.
 
-![ASCII example](https://i.imgur.com/A9xtpXB.png)
+![ASCII example](https://cdn.discordapp.com/attachments/561296209529274380/1086649965012594760/GameTitle_LG1.1.png)
 
 # Tables
 
@@ -29,21 +29,21 @@ Tables are extremely important, because they can contain related data of mixed l
 |                  |                               |
 | ---------------- | ----------------------------- |
 | Format Specifier | `[{element content}]{length}` |
-| Example          | `^pokenames[name""11]412`      |
+| Example          | `^data.pokemon.names[name""11]412`      |
 
 Raw tables have a fixed length. You can extend them, but their length is just a simple number.
 
-![Raw table example](https://i.imgur.com/aI0uRrh.png)
+![Raw table example](https://cdn.discordapp.com/attachments/561296209529274380/1086650592161697823/pokenames.png)
 
 ## Matched-Length Tables
 |                  |                                               |
 | ---------------- | --------------------------------------------- |
 | Format Specifier | `[{element content}]{name}{+offset}{-offset}` |
-| Example          | ```^frontsprites[sprite<`lzs4x8x8`> uncompressedLength: index:]pokenames+28```       |
+| Example          | ```^graphics.pokemon.sprites.front[sprite<`lzs4x8x8`> uncompressedLength: index:]pokenames+28```       |
 
 Matched-Length tables have a length that depends on another table. This effectively links the tables together, allowing HexManiacAdvance to know that the tables have related data. Note that tables can have a linked-length without the length being the exact same: there can be a `+` or `-` factor after the name.
 
-![Matched Table example](https://i.imgur.com/GlnTPBp.png)
+![Matched Table example](https://cdn.discordapp.com/attachments/561296209529274380/1086651441822842920/frontsprites.png)
 
 ## Stream Tables
 |                  |                                   |
