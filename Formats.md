@@ -19,7 +19,7 @@ While most anchors require names, text is an exception: because there are just _
 
 A little text in the header uses ASCII. The ASCII format is also included since many other types of files use it.
 
-![ASCII example](https://cdn.discordapp.com/attachments/561296209529274380/1086649965012594760/GameTitle_LG1.1.png)
+![ASCII example](https://cdn.discordapp.com/attachments/561296209529274380/1086652458060746883/ROM_Name.png)
 
 # Tables
 
@@ -39,7 +39,7 @@ Raw tables have a fixed length. You can extend them, but their length is just a 
 |                  |                                               |
 | ---------------- | --------------------------------------------- |
 | Format Specifier | `[{element content}]{name}{+offset}{-offset}` |
-| Example          | ```^graphics.pokemon.sprites.front[sprite<`lzs4x8x8`> uncompressedLength: index:]pokenames+28```       |
+| Example          | ```^graphics.pokemon.sprites.front[sprite<`lzs4x8x8`> uncompressedLength: index:]data.pokemon.names+28```       |
 
 Matched-Length tables have a length that depends on another table. This effectively links the tables together, allowing HexManiacAdvance to know that the tables have related data. Note that tables can have a linked-length without the length being the exact same: there can be a `+` or `-` factor after the name.
 
