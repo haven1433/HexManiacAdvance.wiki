@@ -2,6 +2,7 @@
 
 # Credits
 Authors: Nexxo 18 and Shiny Hunter
+
 Translator: Shiny Till Dawn
 
 # Tutorial
