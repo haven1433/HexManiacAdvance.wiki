@@ -38,7 +38,7 @@ These tutorials were compiled from the community and cover many topics, basic an
 * [How to add new trainers](https://drive.google.com/file/d/1yZ8-konGFNEgu3lzNSA92HHZ4KsRyrgw/view?usp=sharing) by TheDiamondMinerX
 * [Inserting Battle Backgrounds](https://whackahack.com/foro/threads/insertar-battle-background-32-colores.65964/) by  Tohru/Zelda
 * [Custom Evolution Stones](https://www.pokecommunity.com/showthread.php?p=10391891#post10391891) by Devidra
-* [Edit World Map / Town Map](https://cdn.discordapp.com/attachments/1028725876059275284/1055531910140526674/world_map_tutorial.pdf) by Shiny Hunter
+* [Edit World Map / Town Map](https://github.com/haven1433/HexManiacAdvance/wiki/Editing-the-World-Map-%E2%81%84-Town-Map) by Nexxo18 and Shiny Hunter
 * [How to make new Pokemon Moves](https://www.youtube.com/watch?v=elPmWTitMcw&ab_channel=PKsLab) by PKsLab
 * [Quick-edit FireRed Titlescreen](https://www.youtube.com/watch?v=YdTKY7YpWAo&ab_channel=VersekrDark) by VersekrDark
 * [Editing Goto Shortcuts in HMA](https://www.youtube.com/watch?v=2DX3_hBoK8A) by Starstruck Shiny
