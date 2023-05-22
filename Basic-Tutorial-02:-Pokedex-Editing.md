@@ -50,7 +50,7 @@ In both games, there’s a number of Pokémon connected to scripts and overworld
 
 
 * For FireRed: Bulbasaur, Charmander, Squirtle, both Nidoran lines (they’re hard coded to give birth to each other), Hypno, Electrode, Hitmonlee, Hitmonchan, Lapras, Eevee, Omanyte, Kabuto, Aerodactyl, Snorlax, Articuno, Zapdos, Moltres, Mewtwo, Togepi, Unown, Raikou, Entei, Suicune, Ho-Oh, Lugia, Azurill, Shedinja (hardcoded to have 1 HP at all times), Volbeat and Illumise (also hardcoded to give birth to each other, but they could be changed with Legendary Pokémon), Wynaut and Deoxys. 
-* For Emerald: both Nidoran lines (same reason as above), Geodude, Electrode, Mew, Chikorita, Cyndaquil, Totodile, Sudowoodo, Ho-Oh, Lugia, Treecko, Torchic, Mudkip, Azurill, Shedinja (hardcoded to have 1 HP at all times), Volbeat and Illumise (same reasons as above), Nosepass, Lileep, Anorith, Castform, Kecleon, Wynaut, Beldum, Regirock, Regice, Registeel, Latias, Latios, Kyogre, Groudon, Rayquaza, Jirachi and Deoxys.
+* For Emerald: both Nidoran lines (same reason as above), Geodude, Electrode, Mew, Chikorita, Cyndaquil, Totodile, Sudowoodo, Ho-Oh, Lugia, Treecko, Torchic, Mudkip, Azurill, Shedinja (hardcoded to have 1 HP at all times), Volbeat and Illumise (same reasons as above), Nosepass, Lileep, Anorith, Castform, Kecleon, Wynaut, Wailmer/Wailord, Relicanth (Regi puzzle), Beldum, Regirock, Regice, Registeel, Latias, Latios, Kyogre, Groudon, Rayquaza, Jirachi and Deoxys.
 * Geodude and Nosepass are mentioned because they’re also obtainable via Rock Smash.
 
 > Note 3: If you want, in the Utilities menu, go to the Script button and drag the Fairy type script into Hex Maniac, so your game will have the Fairy type ready to go, as well as update all the mons too.
