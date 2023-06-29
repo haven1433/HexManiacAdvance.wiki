@@ -3,6 +3,8 @@ Tutorial modified for use in HMA by Mechanical / Ben
 
 ### How to run a script from an items "Use" command or from registering it from select: IN HMA!
 
+(This tutorial is for Pokemon FireRed.)
+
 This is supposed to give you the opportunity to call event scripts directly from your bag.
     This gives you the option to do so many things like interacting with the overworld itself,
     or creating callable scripts like the Move Tutors or Move Reminders, or even the Pokemon
