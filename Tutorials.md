@@ -46,6 +46,7 @@ These tutorials were compiled from the community and cover many topics, basic an
 * [Updating Unown Form Sprites](https://docs.google.com/document/d/1_o9puqodkv6u61mnxBi6YWiRTARpalG2/edit) by Axcellerator 
 * [Changing Castform's Sprites](https://docs.google.com/document/d/1_syLKmbkR5qWum6s9yKrCNnWb77ZGgnr/edit) by Axcellerator 
 * [Making Scripts Callable from Items in FireRed](https://github.com/haven1433/HexManiacAdvance/wiki/Making-Scripts-Callable-from-Items) by Mechanical / Ben
+* [Forcing a Silent Pokémon Evolution in FireRed](about:blank) by Mechanical / Ben
 
 # HMA Scripts
 * [[Additional HMA Scripts]]
