@@ -15,7 +15,7 @@ These tutorials were compiled from the community and cover many topics, basic an
 | Basic 10: Editing Starter Pokemon            | EmiyaSora (Keyblade Friend) | [Wiki](https://github.com/haven1433/HexManiacAdvance/wiki/Basic-Tutorial-10:-Starter-Pokemon-Editing) |
 | Basic 11: Editing Tutors and TMs             | Starstruck Shiny            | [YouTube](https://www.youtube.com/watch?v=ZtBMpvMy4wg&ab_channel=StarstruckShiny) |
 | Basic 12: Introduction to Map Editing        | Haven                       | [YouTube](https://www.youtube.com/watch?v=JUclpPtEyA4&ab_channel=haven1433) |
-| Basic 13: All About HMA's Settings           | Starstruck Shiny            | [YouTube](:) |
+| Basic 13: All About HMA's Settings           | Starstruck Shiny            | [YouTube](https://www.youtube.com/watch?v=iSxnohrCzP8) |
 | Advanced 0: Toml, Pointers, and Anchors      | _It could be You!_          | _pending_ |
 | Advanced 1: Working with Tables              | Starstruck Shiny          | [YouTube](https://www.youtube.com/watch?v=xCV2qgd4BFM) |
 | Advanced 2: Editing Text Data                | Starstruck Shiny            | [YouTube](https://www.youtube.com/watch?v=8WQuf43lsBo&ab_channel=StarstruckShiny) |
