@@ -8,6 +8,10 @@ Think of .HMA files as smart patches that can be applied to your game. Simple on
 
 You can see all the official scripts HMA supports by choosing `Utilities -> Scripts` from the menu. Additional scripts are available through the HMA Discord server. You can apply a script to your game by opening your game in HexManiacAdvance, and then dragging the .hma file over HexManiacAdvance.
 
+# Writing your own HMA Scripts
+Since HMA scripts are just text files with addresses, anchors, and edits, you can write your own to share changes with the community.
+[Click Here](HexManiac Automation Scripts) to learn how.
+
 # All games:
 
 ## Add Fairy Type
