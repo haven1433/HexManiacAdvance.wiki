@@ -50,4 +50,4 @@ These tutorials were compiled from the community and cover many topics, basic an
 * [Forcing a Silent Pokémon Evolution in FireRed](https://github.com/haven1433/HexManiacAdvance/wiki/Silent-Pok%C3%A9mon-Evolutions-Tutorial) by Mechanical / Ben
 
 # HMA Scripts
-* [[Additional HMA Scripts]]
+* [[What are HMA Scripts?]]
