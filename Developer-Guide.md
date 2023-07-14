@@ -1,9 +1,10 @@
 # Overview
 
-HexManiacAdvance (intenally known as just HexManiac) is designed as three main parts.
+HexManiacAdvance (intenally known as just HexManiac) is designed as four main parts.
 
 * HexManiac.Core: Contains the meat of the logic.
-* HexManiac.Tests: Contains 500+ automated tests, validating that all the features work as expected.
+* HexManiac.Integration: Contains 30+ automated tests, validating complicated features that need real data to work.
+* HexManiac.Tests: Contains 2500+ unit tests, validating that all the individual features work as expected.
 * HexManiac.WPF: Contains all the UI elements, controlling how everything is displayed.
 
 The application is built using the Model-View-ViewModel design pattern. All the View pieces are contained within HexManiac.WPF, while all the ViewModel and Model parts are stored in HexManiac.Core.
@@ -11,11 +12,14 @@ The application is built using the Model-View-ViewModel design pattern. All the 
 # The Model
 Primary class to look at: src/HexManiac.Core/Models/PokemonModel.cs
 
-The model for a single file is broken between two categories of types. Runs, which represent ranges of related data: and DataFormats, which represent the metadata for a single byte. All the runs for a file exist all the time, but DataFormats are added and removed on the fly based on what the user is doing.
+The model for a single file is broken between two categories of types. Runs, which represent ranges of related data: and DataFormats, which represent the metadata for a single byte. All the runs for a file exist all the time, but DataFormats are added and removed on the fly based on what the user is doing. Besides the list of Runs, the Model is also in charge of tracking other metadata, such as
+* Constants (Addresses that all contain the same logical value, so they need to be updated in sync)
+* Lists (Enumerations of names for things that don't have names stored in the data)
+
 
 ## Runs
 
-Once a file is loaded into a byte array, the main purpose of the model is to add meta data, making it possible to understand the *purpose* behind different sections of the file. To this end, the model primarily stores an ordered list of 'runs' (see `IFormattedRun`) which obey the following rules:
+Once a file is loaded into a byte array, the main purpose of the model is to add metadata, making it possible to understand the *purpose* behind different sections of the file. To this end, the model primarily stores an ordered list of 'runs' (see `IFormattedRun`) which obey the following rules:
 
 * A run has a start point and a length.
 * Runs cannot overlap.
@@ -48,7 +52,7 @@ Thanks to the visitor pattern, each of these operations need to know about every
 # The ViewModel
 Primary class to look at: src/HexManiac.Core/ViewModels/ViewPort.cs
 
-While the model mostly deals with an entire file, the ViewModel deals with only the part of a file that a user can see at a given time: a 'view port'. Within a single tab, the ViewPort is the most important ViewModel object, supported by the ToolTray. The tabs are collected together into the `EditorViewModel`, which represents the overall editor wrapped around the tabs, containing extra features like undo/redo, open new file, and save all.
+While the model mostly deals with an entire file, the ViewModel deals with only the part of a file that a user can see at a given time: a 'view port'. Within a single tab, the ViewPort is the most important ViewModel object, supported by the ToolTray. The tabs are collected together into the `EditorViewModel`, which represents the overall editor wrapped around the tabs, containing extra features like undo/redo, open new file, and save all. The EditorViewModel can contain other kinds of tabs, such as the pokedex order editor, image editor, or map editor. Each has their own desires for what to display, so each has their own ViewModel.
 
 ![EditorViewModel image](https://i.imgur.com/WOc1bCB.png)
 
@@ -74,7 +78,7 @@ _The ViewPort relies on the ToolTray (in blue), the Selection (in green), and th
 
 # The View
 
-The third assembly, `HexManiac.WPF`, contains not only all of the UI, but all of the IO. The class `WindowsFileSystem` in in charge of abstracting away the file system and clipboard, and `App.xaml.cs` handles command line arguments. But other than a few loose ends like that, you can think of the View as containing four layers.
+The last assembly, `HexManiac.WPF`, contains not only all of the UI, but all of the IO. The class `WindowsFileSystem` in in charge of abstracting away the file system and clipboard, and `App.xaml.cs` handles command line arguments. But other than a few loose ends like that, you can think of the View as containing four layers.
 
 * The `MainWindow` includes the menu bar, start screen, and tabs.
 * A `TabView` shows the controls for a single file, including the tools, scrollbars, status bar, and hex area.
@@ -95,7 +99,7 @@ When there are no tabs showing, the MainWindow uses `StartScreen` to display use
 
 ### Custom Code
 
-Not all of the logic is handled by the ViewModels. Whenever the user clicks a button that is routed directly to another IO task (such as opening the Wiki, opening the theme editor, or drag-dropping a file), the MainWindow includes custom code (which may call into the ViewModel). This code should be kept to a minimum.
+Not all of the logic is handled by the ViewModels. Whenever the user clicks a button that is routed directly to another IO task (such as opening the Wiki, opening the theme editor, or drag-dropping a file), the MainWindow includes custom code (which may call into the ViewModel). This code should be kept to a minimum, since code in the View cannot easily be tested with the automated tests.
 
 ## TabView
 
