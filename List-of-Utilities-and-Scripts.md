@@ -36,7 +36,7 @@ Update Existing Mechanics
 * [[Scripts - Customize Nature Stats]]
 * [[Scripts - Expand Starters (Emerald Only)]]
 * [[Scripts - Add Constants for Professor Pokemon (Ruby/Sapphire)]]
-* [[Scripts - [[callasm Battlescript Command]]
+* [[Scripts - callasm Battlescript Command]]
 
 Other
 * [[Scripts ‐ Item Effect to Change Secondary Type]]
