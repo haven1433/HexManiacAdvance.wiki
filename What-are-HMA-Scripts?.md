@@ -10,7 +10,7 @@ You can see all the official scripts HMA supports by choosing `Utilities -> Scri
 
 # Writing your own HMA Scripts
 Since HMA scripts are just text files with addresses, anchors, and edits, you can write your own to share changes with the community.
-[Click Here](HexManiac Automation Scripts) to learn how.
+[Click Here](https://github.com/haven1433/HexManiacAdvance/wiki/HexManiac-Automation-Scripts) to learn how.
 
 # All games:
 
