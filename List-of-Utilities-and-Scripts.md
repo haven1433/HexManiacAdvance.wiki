@@ -16,6 +16,7 @@ Misc
 
 # Scripts
 [Using HMA Scripts](https://raw.githubusercontent.com/haven1433/HexManiacAdvance/master/src/HexManiac.WPF/Scripts/_Using_HMA_Scripts.txt)
+
 Want to learn to make your own HMA scripts to share with others? [Start Here](https://github.com/haven1433/HexManiacAdvance/wiki/HexManiac-Automation-Scripts)
 
 Adding Mechanics From Later Generations
