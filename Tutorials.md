@@ -28,6 +28,7 @@ These tutorials were compiled from the community and cover many topics, basic an
 # Other Official Tutorials
 * [[Understanding the User Interface]]
 * [[Getting HexManiacAdvance to recognize extra pokemon added with PGE]]
+* [[Everything You Need for Event Scripting in HexManiacAdvance]]
 
 # Videos
 * [How to edit Text](https://www.youtube.com/watch?v=FPqmbglCKKQ&feature=youtu.be)
