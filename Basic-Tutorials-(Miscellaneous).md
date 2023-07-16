@@ -22,4 +22,4 @@ https://www.youtube.com/watch?v=ZtBMpvMy4wg
 https://www.youtube.com/watch?v=JUclpPtEyA4
 
 ### Basic Tutorial #13: All About HMA's Settings
-https://youtube.com/watch?v=iSxnohrCzP8
+https://www.youtube.com/watch?v=iSxnohrCzP8
