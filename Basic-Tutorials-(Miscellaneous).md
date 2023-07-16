@@ -20,3 +20,6 @@ https://www.youtube.com/watch?v=ZtBMpvMy4wg
 
 ### Basic Tutorial #12: Intro to Mapping
 https://www.youtube.com/watch?v=JUclpPtEyA4
+
+### Basic Tutorial #13: All About HMA's Settings
+https://youtube.com/watch?v=iSxnohrCzP8
