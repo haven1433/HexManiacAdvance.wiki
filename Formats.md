@@ -114,6 +114,12 @@ Compressed tilesets contain all of the parts needed to construct a large image (
 
 ## Compressed Tilemaps
 
+|                  |                                   |
+| ---------------- | --------------------------------- | 
+| Format Specifier | `lzm4x{width}x{height}{\|tileset}` or `lzm8x{width}x{height}{\|tileset}` |
+| Example          | `` ^graphics.townmap.tilemap`lzm8x64x64\|graphics.townmap.tileset` ``       |
+
+Compressed tilemaps are made up of tiles from the image's corresponding tileset.
 ## Uncompressed Tilemaps
 
 # Special use formats
