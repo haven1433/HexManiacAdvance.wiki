@@ -106,4 +106,4 @@ Changes to the code are automatically recompiled back into the ROM, and changes 
 
 As you are adding code in the code tool, the amount of bytes used for whatever code segment you're editing will increase, but if HMA can't fit any more bytes in the current location, HMA will either output an error saying something like "Script is 7 bytes long, but only 2 bytes are available." or move the text to free space, as defined by the "Free Space" field on the bottom left of the application. 
 
-In some cases, if you remember the name of a particular table and need to put its pointer into your code, you can type its name instead of its address. Also, you can type "<??????>" if you want to specify any address that's in free space, which is helpful for many NPC script commands.
+In some cases, if you remember the name of a particular table and need to put its pointer into your code, you can type its name instead of its address. Also, you can type "\<auto\>" within script commands that have pointer parameters if you want to specify any address that's in free space, which is helpful for many NPC script commands.
