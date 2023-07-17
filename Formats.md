@@ -103,6 +103,13 @@ Compressed sprites are allowed to have multiple pages, but uncompressed sprites 
 
 ## Compressed Tilesets
 
+|                  |                                   |
+| ---------------- | --------------------------------- |
+| Format Specifier | `lzt4{\|palette}` or `lzt8{\|palette}` |
+| Example          | `` ^graphics.townmap.tileset`lzt8\|graphics.townmap.palette` ``       |
+
+Compressed tilesets contain all of the parts needed to construct a large image (a tilemap) while saving as much space in the ROM as possible. Tilesets don't have defined heights nor widths, so opening them in the Image Editor will minimize the perimeter of what's seen, but a slider will let the user change the area of the displayed tileset.
+
 ## Uncompressed Tilesets
 
 ## Compressed Tilemaps
