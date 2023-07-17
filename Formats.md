@@ -112,6 +112,13 @@ Compressed tilesets contain all of the parts needed to construct a large image (
 
 ## Uncompressed Tilesets
 
+|                  |                                   |
+| ---------------- | --------------------------------- |
+| Format Specifier | `uct4x{number of tiles}{\|palette}` |
+| Example          | `` ^graphics.text.box.signpost`uct4x19\|graphics.text.box.palette` ``       |
+
+Uncompressed tilesets have a set number of different tiles for corresponding tilemaps to use.
+
 ## Compressed Tilemaps
 
 |                  |                                   |
