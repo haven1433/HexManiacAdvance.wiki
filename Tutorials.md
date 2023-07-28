@@ -19,9 +19,10 @@ These tutorials were compiled from the community and cover many topics, basic an
 | Advanced 0: Toml, Pointers, and Anchors      | _It could be You!_          | _pending_ |
 | Advanced 1: Working with Tables              | Starstruck Shiny          | [YouTube](https://www.youtube.com/watch?v=xCV2qgd4BFM) |
 | Advanced 2: Editing Text Data                | Starstruck Shiny            | [YouTube](https://www.youtube.com/watch?v=8WQuf43lsBo&ab_channel=StarstruckShiny) |
-| Advanced 3: Image Editing                    | _It could be You!_          | _pending_ |
+| Advanced 3: Image Editing                    | Starstruck Shiny            | _pending_ |
 | Advanced 4: Using Python to Automate tasks   | _It could be You!_          | _pending_ |
 | Advanced 5: Font Editing                     | Starstruck Shiny            | [YouTube](https://youtu.be/I-tL6j5SSaY) |
+| Advanced 6: Getting Started for Developers   | _It could be You!_          | _pending_ |
 
 
 
