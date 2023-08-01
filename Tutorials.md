@@ -22,7 +22,7 @@ These tutorials were compiled from the community and cover many topics, basic an
 | Advanced 3: Image Editing                    | Starstruck Shiny            | [YouTube](https://www.youtube.com/watch?v=EfS3gH2F5Vc) |
 | Advanced 4: Using Python to Automate tasks   | _It could be You!_          | _pending_ |
 | Advanced 5: Font Editing                     | Starstruck Shiny            | [YouTube](https://youtu.be/I-tL6j5SSaY) |
-| Advanced 6: Getting Started for Developers   | _It could be You!_          | _pending_ |
+| Advanced 6: Getting Started for Developers   | Starstruck Shiny            | [YouTube](https://youtu.be/kB6VSnNkaMo) |
 
 
 
