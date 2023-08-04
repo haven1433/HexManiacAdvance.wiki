@@ -50,7 +50,7 @@ Ignore the tool panel (on the left) for now and focus on the HexContent. You'll 
   * `[name""11]`: this memory is a table of text blocks, called 'names', that are each 11 bytes long.
   * `412`: there are 412 items in this table.
 
-A more complete explanation of anchors and formats can be found in [[Supported Formats]].
+A more complete explanation of anchors and formats can be found in the [[Formats]] page.
 
 Once HexManiacAdvance has opened your rom once, it'll create a `.toml` file for your rom, which will live next to your rom. It stores all the metadata about your game, including addresses of various tables and how all the data is related. You can edit the `.toml` file to adjust how your rom is interpreted. But most importantly: **when you make a backup of your rom, make a backup of your rom's `.toml` file too!** This will keep the metadata in sync with your changes. For more information, see [[TOML and You: How Metadata works]].
 
