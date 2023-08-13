@@ -3,7 +3,7 @@
 General Tutorials:
 * [Getting Started]() - Learn what event scripts are, how to reach them, and some basics.
 * [Using Templates]() - Use built-in templates to create most basic scripts quickly.
-* [Scripting Basics]() - Common commands, auto, and sections.
+* [Scripting Basics](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Scripting-Basics) - Common commands, auto, and sections.
 * [Branching Scripts]() - Writing scripts that make choices.
 * [Flags]() - Remembering simple things.
 * [Variables]() - Remembering numbers.
