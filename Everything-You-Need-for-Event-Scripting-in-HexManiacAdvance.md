@@ -4,9 +4,12 @@ General Tutorials:
 * [Getting Started](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Getting-Started) - Learn what event scripts are, how to reach them, and some basics.
 * [Using Templates](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Using-Templates) - Use built-in templates to create most basic scripts quickly.
 * [Scripting Basics](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Scripting-Basics) - Common commands, auto, and sections.
-* [Branching Scripts]() - Writing scripts that make choices.
 * [Flags]() - Remembering simple things.
 * [Variables]() - Remembering numbers.
+* [Specials]() - Understanding the `special` and `special2` commands.
+* [Script Events]() - Writing scripts that are tied to a specific location in the map, rather than an NPC.
+* [Map Header Scripts]() - Writing scripts that are tied to a map, rather than an NPC.
+* [A Complete Examples]() - Writing a script that uses specials, flags, and sections to give the player an item.
 
 Specific Topics:
 * [[Trainer Encounters]]
