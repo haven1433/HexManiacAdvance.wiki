@@ -47,6 +47,7 @@ This NPC is a bit more complicated, so let's examine some of the commands.
 | Command        | Info |
 | -------------- | ---- |
 | lock           | Makes the NPC not move around or look around until `release` is called.         |
+| faceplayer     | Makes the NPC face the player.                                                  |
 | msgbox.yesno   | Shows some text (from a pointer) and asks the user to pick yes or no.           |
 | if.yes.goto    | Jumps to another section of the script (or an address) if the user chose 'yes'. |
 | if.no.goto     | Jumps to another section of the script (or an address) if the user chose 'no'.  |
