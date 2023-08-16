@@ -9,4 +9,5 @@ General Tutorials:
 * [Variables]() - Remembering numbers.
 
 Specific Topics:
+* [[Trainer Encounters]]
 * [[Legendary Pokémon Encounters]]
