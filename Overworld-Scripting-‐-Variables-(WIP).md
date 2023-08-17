@@ -10,4 +10,6 @@ Flags are also used for similar purposes, but they work differently  and are not
 
 The domain of valid variable numbers is rigid for the Generation 3 Pokémon games, so a ROM hacker cannot supply any number willy-nilly. Fortunately, the decompilations of Pokémon Ruby, FireRed, and Emerald have information on which variables are valid and unused. 
 
-To access them in HMA, click [Help], then hover over [Online Reference Content] and the name of the ROM that's being edited, and select [List of Variables].
+To access them in HMA, click [Help], then hover over [Online Reference Content] and the name of the ROM that's being edited, and select [List of Script Variables]. You'll be redirected to a GitHub page that lists each variable in the game: the name & the number. 
+
+![Image of Emerald's variables](about:blank)
