@@ -17,3 +17,30 @@ To access them in HMA, click [Help], then hover over [Online Reference Content] 
 # Commands that use Variables
 
 Quite a few commands use variables as parameters and/or modify the values of some variables after being executed. Some common ones will be listed below:
+
+## `if.compare.goto`/`if.compare.call`
+
+These commands will inspect the value of a specified variable. If it meets a certain criterion, then the current script will jump to a new address, either permanently or temporarily. It takes in several parameters: a variable number, a comparison operator, a value to compare to, and a pointer to continue the script in that order.
+
+The difference between the `goto` portion and the `call` portion is that the former continues the script (if the comparison was true) at the new address with no chance of `return`ing to the previous segment of script code while the latter does the same, albeit expecting a `return` command to go back to the script that had the `if.compare.call` command.
+
+Example: In this line of code, `if.compare.call 0x40FA <= 2 <E3CF64>`, the script will temporarily go to address E3CF64 if and only if the value stored in variable 0x40FA is less than or equal to 2.
+
+## `setvar`
+
+This command will change a specified variable to a new value. It takes in two parameters: a variable number, and a value. For example, `setvar 0x8004 5` will modify variable 0x8004 so that its new value is 5. 
+
+This is helpful to prevent infinite loops on script tiles where variable numbers are required to configure them. It's also useful for marking milestones in the story part of a ROM hack. Some `special` commands require one or more `setvar` commands to be ran beforehand as they depend on certain variables being equal to certain numbers.
+
+## `addvar`/`subvar`
+These commands will perform arithmetic on a specified variable. The `addvar` command will add a specified number to the variable's current value while `subvar` does the opposite. It takes in two parameters: a variable number, and a value. For example, running `subvar 0x40FA 4` will take away 4 from the current value of variable 0x40FA.
+
+## `countPokemon`
+This command will set variable 0x800D to the number of Pokémon that are present in the player's party. No parameters are needed. Use an `if.compare.goto` command afterwards for the script to make use of that information.
+
+## `random`
+This command will set variable 0x800D to a random number within a specified domain. It takes in one parameter: a value that indicates the number of possible outcomes. More specifically, the random number that can be generated will always be between 0 and one less than the specified number, inclusively.
+
+Example: Executing `random 6` will make it so that variable 0x800D can be set to 0, 1, 2, 3, 4, or 5.
+
+To store this value for later use — as this particular variable can change without warning — a `copyvar` command will come in handy.
