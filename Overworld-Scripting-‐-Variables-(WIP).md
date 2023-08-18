@@ -35,6 +35,11 @@ This is helpful to prevent infinite loops on script tiles where variable numbers
 ## `addvar`/`subvar`
 These commands will perform arithmetic on a specified variable. The `addvar` command will add a specified number to the variable's current value while `subvar` does the opposite. It takes in two parameters: a variable number, and a value. For example, running `subvar 0x40FA 4` will take away 4 from the current value of variable 0x40FA.
 
+## `copyvar`
+This command will set the value of one variable to the value of a second variable. It takes in two parameters: a destination variable number and a different variable number that's used as a "template." Like `addvar`, `setvar`, and `subvar`, the first parameter is the variable that's getting changed, and it's getting changed to the current value of the second parameter's variable.
+
+Example: Running `copyvar 0x40F7 0x800D` will copy the value from variable 0x800D and paste it to variable 0x40F7.
+
 ## `countPokemon`
 This command will set variable 0x800D to the number of Pokémon that are present in the player's party. No parameters are needed. Use an `if.compare.goto` command afterwards for the script to make use of that information.
 
