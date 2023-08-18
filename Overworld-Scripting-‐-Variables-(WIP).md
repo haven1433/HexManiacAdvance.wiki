@@ -12,6 +12,4 @@ The domain of valid variable numbers is rigid for the Generation 3 Pokémon game
 
 To access them in HMA, click [Help], then hover over [Online Reference Content] and the name of the ROM that's being edited, and select [List of Script Variables]. You'll be redirected to a GitHub page that lists each variable in the game: the name & the number. 
 
-<iframe src="https://i.imgur.com/takddlm.mp4" title="Animated GIF of finding the variables page from HMA"></iframe>
-![Animated GIF of finding the variables page from HMA](https://i.imgur.com/takddlm.mp4)
-![Image of Emerald's variables]()
+![Animated GIF of finding the variables page from HMA](https://github.com/haven1433/HexManiacAdvance/assets/80070404/f7331a90-91d1-43e3-9cd7-f5497dffb03d)
