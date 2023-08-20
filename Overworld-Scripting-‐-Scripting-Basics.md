@@ -29,7 +29,7 @@ I can see MIRAGE ISLAND today!
   end
 ```
 
-Sections are also useful when script commands need to be looped for a period of time; HMA would make it easier to clarify which block of commands were effectively being run multiple times as opposed to once. This could be useful if a character doesn't want to take "no" for an answer or if a number needed to be multitplied by another number.
+Sections are also useful when script commands need to be looped for a period of time; HMA would make it easier to clarify which block of commands were effectively being run multiple times as opposed to once. This could be useful if a character doesn't want to take "no" for an answer or if a number needed to be multiplied by another number.
 
 When creating a script from scratch, you can use names like `<section1>`, `<section2>`, `<fullBag>`, or practically anything each time you need to use a command that can disjoint code (such as `goto` or `call`). This way, there's no need to scroll through the ROM and manually search for free space offsets — HMA will handle all of that for you. Here is a sample script that makes use of sections:
 
