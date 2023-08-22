@@ -1,3 +1,7 @@
+# Broken
+
+Note that the Entrance ability script does not work. You shouldn't use it! This may be revisited in a future update.
+
 ![Bulbasaur with Imposter](https://i.imgur.com/y4bm3hk.png)
 
 # The Goal
