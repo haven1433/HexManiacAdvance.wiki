@@ -1,0 +1,42 @@
+A `Flag` is a value in your save file that answers a single yes-or-no question about your current progress.
+* Have you picked up the item?
+* Have you collected the badge?
+* Have you answered the riddle?
+
+Another such question is "have you beat this trainer?" but since there are so many trainers, they get their own set of flags.
+
+You can see the list of all flags and what they're used for in the vanilla games within the Help menu.
+
+# Example Script using a Flag
+
+In this example, you want an NPC to give you an item, but only once. So the outline for the script might look like:
+```
+if the flag is set, goto bottom
+  "Here you go!"
+  add item
+  set flag
+bottom:
+  "Enjoy!"
+```
+
+Here's what that might look like as an actual script:
+
+![image](https://github.com/haven1433/HexManiacAdvance/assets/10834600/2f569948-b365-48f1-96dc-abd71cdf5c01)
+
+Things to note:
+
+* The flag is checked at the beginning of the script so you can skip to the end if the script has run before.
+* The flag is set as you get the item, since that's what we want to track.
+* The script still needs all the standard `lock`/`faceplayer`/`release`/`end` commands that you'd expect.
+
+# Using a flag to show/hide an NPC
+
+TODO
+
+# Choosing an unused flag
+
+TODO
+
+# Finding where a flag is used
+
+TODO
