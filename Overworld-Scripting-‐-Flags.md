@@ -31,7 +31,11 @@ Things to note:
 
 # Using a flag to show/hide an NPC
 
-TODO
+Each object event can be hidden or shown using a flag.
+
+![image](https://github.com/haven1433/HexManiacAdvance/assets/10834600/bc404247-0208-423a-84e6-29bdbd7ab31b)
+
+When the flag is 'set', the NPC will be hidden. When the flag is 'clear', the NPC will be shown. This is how items in the overworld work: whenever you pick them up, their flag gets changed to 'set'. If you later clear the flag in another script, it'll make the item show again.
 
 # Choosing an unused flag
 
@@ -39,4 +43,12 @@ TODO
 
 # Finding where a flag is used
 
-TODO
+Any time you see a flag used in a script, you can right-click the flag to get an option to find where that flag is used in the game.
+
+![image](https://github.com/haven1433/HexManiacAdvance/assets/10834600/190d3948-6bc2-42ce-8ebd-76f72a699ba9)
+
+The results will include:
+
+* Any command that uses that flag, such as `setflag`, `clearflag`, or `if.flag.set.goto`.
+* Any object that uses that flag to show/hide itself.
+
