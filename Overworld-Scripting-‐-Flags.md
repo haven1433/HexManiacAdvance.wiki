@@ -21,7 +21,7 @@ bottom:
 
 Here's what that might look like as an actual script:
 
-![image](https://github.com/haven1433/HexManiacAdvance/assets/10834600/2f569948-b365-48f1-96dc-abd71cdf5c01)
+![image](https://github.com/haven1433/HexManiacAdvance/assets/10834600/474074e1-5980-45bf-92e7-f497dd056fa1)
 
 Things to note:
 
