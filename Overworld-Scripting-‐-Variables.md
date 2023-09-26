@@ -49,3 +49,6 @@ This command will set variable 0x800D to a random number within a specified doma
 Example: Executing `random 6` will make it so that variable 0x800D can be set to 0, 1, 2, 3, 4, or 5.
 
 To store this value for later use — as this particular variable can change without warning — a `copyvar` command will come in handy.
+
+# Script Tiles
+The reason why most script tiles cause the game to freeze upon being stepped on is that there are a few fields that the user left blank.
