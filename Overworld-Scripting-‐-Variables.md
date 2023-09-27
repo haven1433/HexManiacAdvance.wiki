@@ -51,4 +51,8 @@ Example: Executing `random 6` will make it so that variable 0x800D can be set to
 To store this value for later use — as this particular variable can change without warning — a `copyvar` command will come in handy.
 
 # Script Tiles
-The reason why most script tiles cause the game to freeze upon being stepped on is that there are a few fields that the user left blank.
+The reason why most script tiles cause the game to freeze upon being stepped on is that there are a few fields that the user left blank. 
+
+<img src="https://cdn.discordapp.com/attachments/561296209529274380/1156587534760026162/image.png?ex=65158394&is=65143214&hm=b558d705ee466e8afa1d9c742831e5ec30830b7dafd47f115258afb3b8611f84&" width="700" height="444"></img>
+
+Notice that the `Trigger` field defaults to 0000. This is not a valid variable number. It will need to be changed to one of the valid variable numbers. Choose an unused variable number to have the most control over when a script tile can or cannot activate.
