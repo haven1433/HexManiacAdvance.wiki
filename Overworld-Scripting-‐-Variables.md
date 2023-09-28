@@ -55,4 +55,17 @@ The reason why most script tiles cause the game to freeze upon being stepped on 
 
 <img src="https://cdn.discordapp.com/attachments/561296209529274380/1156587534760026162/image.png?ex=65158394&is=65143214&hm=b558d705ee466e8afa1d9c742831e5ec30830b7dafd47f115258afb3b8611f84&" width="700" height="444"></img>
 
-Notice that the `Trigger` field defaults to 0000. This is not a valid variable number. It will need to be changed to one of the valid variable numbers. Choose an unused variable number to have the most control over when a script tile can or cannot activate.
+Notice that the `Trigger` field defaults to 0000. This is not a valid variable number. It will need to be changed to one of the valid variable numbers. Choose an unused variable number to have the most control over when a script tile can or cannot activate. The next heading will cover that. Script tiles check for the specified variable in the `Trigger` field.
+
+<img src="https://cdn.discordapp.com/attachments/556733292553043969/1091729556286734407/image.png?ex=65158c61&is=65143ae1&hm=13ac08a2bc1775cdee4e363308574905f9b868449385c3e0a405c44f578d0e27&" width="700" height="468"></img>
+
+For this tutorial, the variable number 0x4050 will be used for the `Trigger` field. Notice that, in the image below, the preceding 0x was omitted. This field will always be in hexadecimal, so the 0x is implied. (This particular variable is already used, but there are cases where ROM hackers can strategically use them.)
+
+The `Index` field defaults to 0. This field is the value that the variable must be set to upon stepping on the script tile in order for the script to activate. Since unused variables remain at 0 for their value, there may not be a need to (by default) change this checked value. According to the image, since the `Index` field of this script tile is now configured to 3, the script contained in the script tile will activate if and only if it's stepped on while variable 0x4050 is equal to 3.
+
+The `Elevation` field is more of a map-editor attribute. This field determines which elevation level (usually 3, could be 0 for any elevation) the player must be on in order for the script tile to activate. It's set to 3, in this case, but that is not relevant.
+
+## Caution
+One important thing about script tiles is that the script will always be executing when the player is on one of them (if all conditions were met). If the script ends, it starts back up again. There is a way to prevent this infinite loop and force the script to run once. 
+
+In the script, there must be a command present to alter the value of the variable that is being checked. The `setvar` command is the most recommended command to use, but `addvar` and `subvar` can also be used, depending on the scenario/use cases of the particular variable. For instance, the above script tile checks to see if varable 0x4050 is set to 3. If the tile's script has a `setvar 0x4050 1` command that will always be executed, then the conditions for the script tile will no longer be met, and the player will no longer be stuck until the game is reset.
