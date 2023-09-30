@@ -12,7 +12,7 @@ Flags are also used for similar purposes, but they work differently and are not 
 
 The domain of valid variable numbers is rigid for the Generation 3 Pokémon games, so a ROM hacker cannot supply any number willy-nilly. Fortunately, the decompilations of Pokémon Ruby, FireRed, and Emerald have information on which variables are valid and unused. 
 
-To access them in HMA, click [Help], then hover over [Online Reference Content] and the name of the ROM that's being edited, and select [List of Script Variables]. You'll be redirected to a GitHub page that lists each variable in the game: the name & the number. The variables in Pokémon Ruby are the same as in Pokémon Sapphire; likewise, the variables in Pokémon FireRed are the same as in LeafGreen.
+To access them in HMA, click [Help], then hover over [Online Reference Content] and the name of the ROM that's being edited, and select [List of Script Variables]. A GitHub page will show up that lists each variable in the game: the name & the number. The variables in Pokémon Ruby are the same as in Pokémon Sapphire; likewise, the variables in Pokémon FireRed are the same as in LeafGreen.
 
 ![Animated GIF of finding the variables page from HMA](https://github.com/haven1433/HexManiacAdvance/assets/80070404/f7331a90-91d1-43e3-9cd7-f5497dffb03d)
 
