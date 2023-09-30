@@ -75,3 +75,9 @@ In the script, there must be a command present to alter the value of the variabl
 # Choosing an Unused Variable
 
 When making new script tiles and/or scripts, there will be times when ROM hackers will need to use variables that are untouched in the ROM. Each ROM has a handful of unused variable numbers to pick from.
+
+When looking at the vars.h pages for the FireRed & Emerald decomps (see the [Resources](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Variables#resources) section), the reader will see some variable numbers that just say `VAR_(number)` (in FireRed/LeafGreen) or `VAR_UNUSED_(number)` (in Emerald). See below:
+
+![Depiction of unused vars in pokefirered and pokeemerald](https://cdn.discordapp.com/attachments/561296209529274380/1157736435428900914/Vars.png?ex=6519b193&is=65186013&hm=e1781bbc4c6e4a5950c88c33d976c732f4b26f2c357e790f32ff8ba1c288de3b&)
+
+Such variables are unused and can be used in ROM hacks without affecting the vanilla game's scripts, story lines, etc.
