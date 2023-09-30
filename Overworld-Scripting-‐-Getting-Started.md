@@ -11,13 +11,13 @@ Let's look at an example:
 ![image](https://github.com/haven1433/HexManiacAdvance/assets/10834600/5f3b4579-9c3e-41c4-8cc5-0568d140b45e)
 ```python
 section0: # 1BEB8C
-  give.item POTION 1
+  find.item POTION 1
   end
 ```
 This short script from Viridian City in FireRed 1.0 will give the player 1 Potion, then make the item disappear so you can't pick it up again. Even in this small example, you can see that a script can have a few different pieces.
 * A line that has a name followed by a colon is a **label**. This script has the `section0` label at the top.
 * A comment starts with `#`. Comments can be whatever you want, don't do anything, and aren't saved. HMA will automatically add comments to labels telling you what address they're at in the game.
-* Scripts are made of **commands**. Most commands have arguments to control what they do. So `give.item POTION 1` will give the player 1 Potion.
+* Scripts are made of **commands**. Most commands have arguments to control what they do. So `find.item POTION 1` will give the player 1 Potion.
 * Scripts use commands for everything they do, including ending. Scripts will usually have the `end` command as the last command, but sometimes other commands are used to end a script instead.
 
 # Viewing Existing Scripts in the Game
@@ -59,7 +59,7 @@ Even just with these commands, the script is able to make the NPC say 2 differen
 
 # Pointers in Scripts
 
-Each script command is expected to be a fixed length. For example, `lock` is only a single byte, while `if.yes.goto` is always 11 bytes. If a script has an argument that's always the same number of bytes (like `give.item`), the argument can just be part of the command. But if the script needs an argument that can be variable length (like text, or items in a shop, or a string of NPC movements), then the script will instead use a "Pointer" to the actual argument.
+Each script command is expected to be a fixed length. For example, `lock` is only a single byte, while `if.yes.goto` is always 11 bytes. If a script has an argument that's always the same number of bytes (like `find.item`), the argument can just be part of the command. But if the script needs an argument that can be variable length (like text, or items in a shop, or a string of NPC movements), then the script will instead use a "Pointer" to the actual argument.
 
 For example, `msgbox.default` needs to show some text, so it takes a single argument, a 4-byte address that tells the script where the text is. For your convenience, HMA displays this text in `{}` curly-braces directly under the command that uses it. If you change the text, HMA will edit the text at that address. If you make the text longer so that it no longer fits at the original address, HMA will repoint it to a new address so you can keep working without interruption.
 
