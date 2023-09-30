@@ -76,8 +76,22 @@ In the script, there must be a command present to alter the value of the variabl
 
 When making new script tiles and/or scripts, there will be times when ROM hackers will need to use variables that are untouched in the ROM. Each ROM has a handful of unused variable numbers to pick from.
 
-When looking at the vars.h pages for the FireRed & Emerald decomps (see the [Resources](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Variables#resources) section), the reader will see some variable numbers that just say `VAR_(number)` (in FireRed/LeafGreen) or `VAR_UNUSED_(number)` (in Emerald). See below:
+When looking at the `vars.h` pages for the FireRed & Emerald decomps (see the [Resources](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Variables#resources) section), the reader will see some variable numbers that just say `VAR_(number)` (in FireRed/LeafGreen) or `VAR_UNUSED_(number)` (in Emerald). See below:
 
 ![Depiction of unused vars in pokefirered and pokeemerald](https://cdn.discordapp.com/attachments/561296209529274380/1157736435428900914/Vars.png?ex=6519b193&is=65186013&hm=e1781bbc4c6e4a5950c88c33d976c732f4b26f2c357e790f32ff8ba1c288de3b&)
 
 Such variables are unused and can be used in ROM hacks without affecting the vanilla game's scripts, story lines, etc.
+
+## Finding Where a Variable is Used
+
+Ruby and Sapphire's decomps make looking for unused variables trickier as their `vars.h` file doesn't explicitly point them out. Also, if a ROM hacker already used some unused variables and forgot which ones were used, there is a way to check an individual variable number.
+
+The ROM hacker can write a test script that has something like `setvar [var number] [value]`. `[var number]` would be the variable number to check while `[value]` can be any integer. Afterwards, right-click the variable number, and click [Find Uses]. A new tab will open up that contains bytes and scripts that already use said variable. If no results were found, then the variable is unused by the ROM.
+
+![Celadon City's Route 16 Gate script](https://cdn.discordapp.com/attachments/1116807427967422525/1157742917604085820/image.png)
+
+This above image used an existing script to demonstrate the [Find Uses] feature, but the process is still the same.
+
+![Search results for var. 405E](https://cdn.discordapp.com/attachments/561296209529274380/1157744647754498159/image.png)
+
+This is a sample search results tab that can show up if a variable number is already used.
