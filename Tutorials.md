@@ -50,7 +50,7 @@ These tutorials were compiled from the community and cover many topics, basic an
 * [Changing Castform's Sprites](https://docs.google.com/document/d/1_syLKmbkR5qWum6s9yKrCNnWb77ZGgnr/edit) by Axcellerator 
 * [Making Scripts Callable from Items in FireRed](https://github.com/haven1433/HexManiacAdvance/wiki/Making-Scripts-Callable-from-Items) by Mechanical / Ben
 * [Forcing a Silent Pokémon Evolution in FireRed](https://github.com/haven1433/HexManiacAdvance/wiki/Silent-Pok%C3%A9mon-Evolutions-Tutorial) by Mechanical / Ben
-* [Inserting THUMB Code](https://youtu.be/gbihXV8i13w) by Starstruck Shiny ([Part 1](https://youtu.be/gbihXV8i13w)) ([Part 2](https://www.youtu.be/Tv0AhiQAlws))
+* [Inserting THUMB Code](https://youtu.be/gbihXV8i13w) by Starstruck Shiny ([Part 1](https://youtu.be/gbihXV8i13w)) ([Part 2](https://youtu.be/Tv0AhiQAlws))
 
 # HMA Scripts
 * [[What are HMA Scripts?]]
