@@ -79,7 +79,7 @@ Once that’s done, make sure to order all Pokémon so they’re together in Pre
 
 ![](https://i.imgur.com/uC8noB9.png)
 
-Look for a limbo slot Pokémon (after Celebi and before Treecko), and repoint everything there, from sprites, palettes and icons. Then, look for the “??????” Pokémon before Bulbasaur and repoint it’s moveset too.
+Look for the “??????” Pokémon before Bulbasaur and repoint it’s moveset.
 
 With the new changes, the 210’s slot now is Aipom, but you can change it to your liking as long as it’s no more than 210 (or the number you chose).
 
@@ -113,13 +113,13 @@ It will then repoint itself automatically into free space, so don’t worry abou
 12. **How to change fossils?**
 
 * Search the Goto button, and then choose Data > Items > Stats.
-* Repoint all descriptions, sprites and palettes (there should be 68 ones).
+* Repoint the description of it's shared with another item/move, so that you only change the description of the item you're editing.
 * Search for the Helix Fossil, and repoint its shared palette with the Dome Fossil as well.
 * Change their names to your liking (in this example, we’ll use the Cover and Sail Fossils). This link is recommended:
 
     https://www.pokecommunity.com/showthread.php?t=365303
 
-* Click on the Import button to add the newer fossil sprite.
+* For the image / palette, repoint then if they're shared. Then click on the Import button to add the newer fossil sprite.
 * Go to Bulbapedia to find the text of the new fossil, and add it as well.
 
 ![](https://i.imgur.com/1SrSszB.png)
