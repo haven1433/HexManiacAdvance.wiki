@@ -27,6 +27,10 @@ Dynamax will be available in battle when you set flag `0x918`. Additionally, you
 
 Dynamax by pressing START while selecting a Pokémon move in battle. Mega Evolutions / Z Moves take precedence over Dynamax, so be careful about what items your Pokémon hold in battle.
 
+## How to Make Dynamax Dens
+
+TODO
+
 # Using your own DPE/CFRU
 
 Both DPE/CFRU and Leon's base for it are designed to be customizable. Use those instead of HUBOL if you're interested in turning some of the features on/off for yourself. If you follow the official steps of applying Leon's patches, then the DPE, then the CFRU, HMA should still be able to pick up most of the data in the game.
@@ -38,3 +42,4 @@ Both DPE/CFRU and Leon's base for it are designed to be customizable. Use those 
 * [Dynamic Pokémon Expansion](https://github.com/Skeli789/Dynamic-Pokemon-Expansion)
 * [Complete FireRed Upgrade](https://github.com/Skeli789/Complete-Fire-Red-Upgrade)
 * [Complete FireRed Upgrade Documentation](https://github.com/Skeli789/Complete-Fire-Red-Upgrade/blob/ca188c03a4640cc5c8d06c9c9a057cb8cb1e936f/CFRU%20Documentation.pdf) (Official Guide by Skeli)
+* [Unbound Discord Server](https://discord.gg/CFMQKbxDTR) (For asking questions about DPE/CFRU)
