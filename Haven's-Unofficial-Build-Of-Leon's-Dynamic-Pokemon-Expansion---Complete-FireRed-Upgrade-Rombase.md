@@ -26,9 +26,25 @@ For example, if you set Brock to use both custom moves and custom items, and the
 
 Go check `data.traieners.evs` for more info, or to customize what each slot does. Note that expanding this table after insertion is _not_ safe.
 
+## Roaming Pokémon
+
+As with vanilla, you can edit the roaming maps using `data.maps.roaming.sets`. Roaming Pokémon always appear in maps from bank 3, so you use the table to specify _which_ maps from bank 3 are in each set. When you change maps, the roaming Pokémon will usually change to another map in the same set, but will occasionally switch to another set. There are 25 sets, and you should not expand them.
+
+You can setup Roaming Pokémon using the `cfru.init.roamer` macro, like this:
+
+```
+cfru.init.roamer Charizard 50 OnLand NotWater
+```
+
+* You can only have one roaming Pokémon of each species. If you try to add another, the `result` variable (0x800D) will be set to 0.
+* You can only have up to 10 roaming Pokémon at once. If you try to add another, the `result` variable (0x800D) will be set to 0.
+* When you successfully add a new roaming Pokémon, the `result` variable (0x800D) will be set to 1.
+
 ## How to use Mega Evolutions
 
 Mega Evolution will be available in battle if you have the key item Mega Ring in your inventory. If you don't have the ring, you won't be able to Mega Evolve. Additionally, your Pokémon needs to meet the criteria for one of its mega evolutions from the evolution table. This usually means holding a Mega Stone such as Venasaurite, but could mean having a specific learned move or holding a primal reversion item.
+
+When setting up a custom Mega Evolution on a new Pokémon, remember that you need to give the mega evolved form an entry in its evolution table to let it turn back into the normal form. Look at an existing Mega-Pokémon's evolution table to see how to set this up.
 
 Mega-Evolve by pressing START while selecting a Pokémon move in battle.
 
@@ -41,6 +57,8 @@ Use Z-Moves by pressing START while selecting a Pokémon move in battle.
 ## How to use Dynamax
 
 Dynamax will be available in battle when you set flag `0x918`. Additionally, you need to have the key item Dynamax Band in your inventory. If you don't have the band, or if the flag isn't set, you won't be able to Dynamax.
+
+When setting up a custom Gigantamax on a new Pokémon, remember that you need to give the mega evolved form an entry in its evolution table to let it turn back into the normal form. Look at an existing Gigantamax's evolution table to see how to set this up.
 
 Dynamax by pressing START while selecting a Pokémon move in battle. Mega Evolutions / Z Moves take precedence over Dynamax, so be careful about what items your Pokémon hold in battle.
 
