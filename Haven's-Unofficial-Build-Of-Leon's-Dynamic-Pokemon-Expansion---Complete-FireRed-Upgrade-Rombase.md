@@ -6,8 +6,22 @@ If you open an unedited BPRE0 rom in HexManiacAdvance, you can apply HUBOL DPE/C
 ## What changes are made compared to Leon's Rom Base?
 
 * Shortened item 370/371 names (MysticTicket / AuroraTicket) since they were too long.
+* Trainers that have either (or both) of auto-items or auto-moves for their Pokémon can now give their Pokémon IVs. The IVs can be any value between 0 and 255 (normal vanilla limit is 31), and the value will be applied to all IVs. Pokémon that use both custom moves and custom items still utilize the trainers-with-evs table instead (called `data.trainers.evs` in HMA).
 
 # Using Included Features
+
+## Using Trainers with EVs
+
+A new table, `data.trainers.evs`, lets you customize trainer Pokémon much more than you could before. If you set a Pokémon trainer to use custom moves and custom items, its "IVs" value will pull from this table.
+
+For example, if you set Brock to use both custom moves and custom items, and then set his first Geodude IVs = 10, then:
+* Nature: Geodude will be Modest
+* IVs: Geodude will have 31 IVs in each stat
+* EVs: Geodude will have 6 hp, 252 Special Attack, and 252 Special Defense EVs
+* Ball: It will use Brock's class-based ball
+* Ability: It will have a Random ability (from among the 2 abilities it could normally have).
+
+Go check `data.traieners.evs` for more info, or to customize what each slot does. Note that expanding this table after insertion is _not_ safe.
 
 ## How to use Mega Evolutions
 
@@ -33,7 +47,7 @@ TODO
 
 # Using your own DPE/CFRU
 
-Both DPE/CFRU and Leon's base for it are designed to be customizable. Use those instead of HUBOL if you're interested in turning some of the features on/off for yourself. If you follow the official steps of applying Leon's patches, then the DPE, then the CFRU, HMA should still be able to pick up most of the data in the game.
+Both DPE/CFRU and Leon's base for it are designed to be customizable. Use those instead of HUBOL if you're interested in turning some of the features on/off for yourself. If you follow the official steps of applying Leon's patches, then the DPE, then the CFRU, HMA should still be able to pick up most of the data in the game. However, any CFRU-specific tables (such as the trainers-with-evs table, or class-specific Pokéball table) probably won't be found automatically.
 
 # Links to the full documentation
 
