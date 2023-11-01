@@ -15,11 +15,14 @@ If you open an unedited BPRE0 rom in HexManiacAdvance, you can apply HUBOL DPE/C
 A new table, `data.trainers.evs`, lets you customize trainer Pokémon much more than you could before. If you set a Pokémon trainer to use custom moves and custom items, its "IVs" value will pull from this table.
 
 For example, if you set Brock to use both custom moves and custom items, and then set his first Geodude IVs = 10, then:
-* Nature: Geodude will be Modest
-* IVs: Geodude will have 31 IVs in each stat
-* EVs: Geodude will have 6 hp, 252 Special Attack, and 252 Special Defense EVs
-* Ball: It will use Brock's class-based ball
-* Ability: It will have a Random ability (from among the 2 abilities it could normally have).
+
+| Customize | Example |
+| --- | --- |
+| Nature | Geodude will be Modest |
+| IVs | Geodude will have 31 IVs in each stat |
+| EVs | Geodude will have 6 hp, 252 Special Attack, and 252 Special Defense EVs |
+| Ball | It will use Brock's class-based ball |
+| Ability | It will have a Random ability (from among the 2 abilities it could normally have). |
 
 Go check `data.traieners.evs` for more info, or to customize what each slot does. Note that expanding this table after insertion is _not_ safe.
 
