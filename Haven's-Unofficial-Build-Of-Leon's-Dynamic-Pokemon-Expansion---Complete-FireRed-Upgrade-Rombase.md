@@ -73,7 +73,7 @@ There's nothing you need to do to interact with these features. They're just cha
 
 * Experience points after catching a Pokémon
 * Day/Night
-* Additional Pokémon, Abilities, Moves, and Items
+* Additional Pokémon, Abilities, Moves, Tutors, TMs, and Items
 * Buy 10 Pokéballs to get a Premier Ball
 
 # Using your own DPE/CFRU
