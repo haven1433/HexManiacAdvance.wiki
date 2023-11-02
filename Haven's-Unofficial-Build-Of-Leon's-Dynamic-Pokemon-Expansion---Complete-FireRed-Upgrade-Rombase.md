@@ -26,6 +26,60 @@ For example, if you set Brock to use both custom moves and custom items, and the
 
 Go check `data.traieners.evs` for more info, or to customize what each slot does. Note that expanding this table after insertion is _not_ safe.
 
+## Feature Flags
+
+Use `setflag` and `clearflag` in scripts in your game to turn these features on/off.
+
+Battle Flags:
+
+| Name | Flag | Description | Clears After Battle? |
+| ---- | ---- | ----------- | -------------------- |
+| Inverse               | `0x900` | Enable [Inverse Battles](https://bulbapedia.bulbagarden.net/wiki/Inverse_Battle) | Yes |
+| Sky                   | `0x901` | Enable [Sky Battles](https://bulbapedia.bulbagarden.net/wiki/Sky_Battle) | Yes |
+| No Catching           | `0x902` | Cannot catch Pokémon during this battle | Yes |
+| No Running            | `0x903` | Cannot run away during this battle | Yes |
+| No Catching/Running   | `0x904` | Cannot catch Pokémon or run away during this battle | Yes |
+| Trainer Catching      | `0x905` | Can catch trainer Pokémon during this trainer battle | Yes |
+| Exp Share             | `0x906` | All Pokémon gain experience after the battle | |
+| Double Battle         | `0x907` | The next battle will be a double battle, if possible | |
+| Smart Wild            | `0x09C` | The next wild Pokémon you face will use AI instead of random moves. | Yes |
+| Scale Wild Pokémon    | `0x90D` | Wild Pokémon levels will match your team's **lowest** level | |
+| Scale Trainer Pokémon | `0x90E` | Trainer Pokémon levels will match your team's **highest** level | |
+| Hidden Ability        | `0x90F` | The next wild Pokémon (or `givepokemon`) will have its [Hidden Ability](https://bulbapedia.bulbagarden.net/wiki/Ability#Hidden_Abilities) | Yes |
+| Gigantamax            | `0x928` | The next wild Pokémon (or `givepokemon`) will be able to [Gigantamax](https://bulbapedia.bulbagarden.net/wiki/Gigantamax), if it has an evolution that supports it | Yes |
+| Wild Double           | `0x910` | The next wild battle will be a double | Yes
+| Shiny                 | `0x913` | The next wild Pokémon (or `givepokemon`) will be shiny | Yes |
+| No Bag                | `0x915` | No bag items in battle | |
+| Dynamax               | `0x918` | If you have the `Dynamax Band` item, you can Dynamax in battle | |
+| Fast Battle Messages  | `0x925` | Battle Messages won't pause | |
+| Reset Consumables     | `0x927` | Consumable Hold Items (like berries / gems) are reset after the battle | Yes |
+
+You can also use the macro `cfru.wild.moves` in scripts to set the moves of the next wild Pokémon you fight:
+
+```
+cfru.wild.moves SURF "ICE BEAM" SING EARTHQUAKE
+```
+
+Menu Flags:
+
+| Name | Flag | Description |
+| ----------- | ------- | ----------- |
+| Hide Bag    | `0x91B` | Don't show 'Bag' in the menu |
+| Hide Player | `0x91C` | Don't show 'Player' in the menu |
+| Hide Save   | `0x91D` | Don't show 'Save' in the menu |
+| Show DexNav | `0x91E` | Show `Tools` in the menu. The Tools menu replaces Pokédex, and lets you access both the Pokédex and the DevNav. Do not give the player the DexNav until they have the Pokédex. |
+
+Other Flags:
+
+| Name | Flag | Description |
+| ------------------------ | ------- | ----------- |
+| No Random Encounters     | `0x911` | No wild encounters from grass/caves/surfing. You can still get encounters from fishing / smashing rocks / sweet scent. | |
+| Enable Running           | `0x82F` | If not set, the player cannot run |
+| Move Relearner Any Level | `0x916` | Move Relearner teaches moves of any level |
+| Egg Relearner            | `0x917` | Move Relearner teaches egg moves |
+| Daily Events             | `0xE00` - `0xEFF` | Use these flags however you like. They will be automatically cleared every day. |
+
+
 ## Roaming Pokémon
 
 As with vanilla, you can edit the roaming maps using `data.maps.roaming.sets`. Roaming Pokémon always appear in maps from bank 3, so you use the table to specify _which_ maps from bank 3 are in each set. When you change maps, the roaming Pokémon will usually change to another map in the same set, but will occasionally switch to another set. There are 25 sets, and you should not expand them.
@@ -63,9 +117,9 @@ When setting up a custom Gigantamax on a new Pokémon, remember that you need to
 
 Dynamax by pressing START while selecting a Pokémon move in battle. Mega Evolutions / Z Moves take precedence over Dynamax, so be careful about what items your Pokémon hold in battle.
 
-## How to Make Dynamax Dens
+## How to Make Dynamax Raids
 
-TODO
+Raid battles are started with `special 0x118`. Flag `0x91A` is used to avoid forcing the end to a raid battle, and also disables catching the Raid Boss. No other documentation about the CFRU's Dynamax Raids exists.
 
 # Other Included Features
 
