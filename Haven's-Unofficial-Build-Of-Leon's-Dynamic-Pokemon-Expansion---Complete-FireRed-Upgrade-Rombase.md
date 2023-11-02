@@ -39,6 +39,7 @@ cfru.init.roamer Charizard 50 OnLand NotWater
 * You can only have one roaming Pokémon of each species. If you try to add another, the `result` variable (0x800D) will be set to 0.
 * You can only have up to 10 roaming Pokémon at once. If you try to add another, the `result` variable (0x800D) will be set to 0.
 * When you successfully add a new roaming Pokémon, the `result` variable (0x800D) will be set to 1.
+* If you choose to customize `data.maps.roaming.sets`, make sure to keep at least 2 different maps in each set, and at least one set with a different first map. Otherwise, roaming Pokémon have a 1/16 chance of hanging your game every time they change maps while on your map (usually because you failed to catch them).
 
 ## How to use Mega Evolutions
 
@@ -65,6 +66,15 @@ Dynamax by pressing START while selecting a Pokémon move in battle. Mega Evolut
 ## How to Make Dynamax Dens
 
 TODO
+
+# Other Included Features
+
+There's nothing you need to do to interact with these features. They're just changes you get by using this rombase.
+
+* Experience points after catching a Pokémon
+* Day/Night
+* Additional Pokémon, Abilities, Moves, and Items
+* Buy 10 Pokéballs to get a Premier Ball
 
 # Using your own DPE/CFRU
 
