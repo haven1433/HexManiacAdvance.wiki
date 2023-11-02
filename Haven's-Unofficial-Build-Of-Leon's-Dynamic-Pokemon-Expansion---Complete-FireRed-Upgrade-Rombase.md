@@ -53,6 +53,9 @@ Battle Flags:
 | Dynamax               | `0x918` | If you have the `Dynamax Band` item, you can Dynamax in battle | |
 | Fast Battle Messages  | `0x925` | Battle Messages won't pause | |
 | Reset Consumables     | `0x927` | Consumable Hold Items (like berries / gems) are reset after the battle | Yes |
+| Species Randomizer    | `0x940` | Use random Pokémon for wild, trainers, and givepokemon | |
+| Learnset Randomizer   | `0x941` | Learn random moves during levelup | |
+| Ability Randomizer    | `0x942` | Have random Abilities for Pokémon | |
 
 You can also use the macro `cfru.wild.moves` in scripts to set the moves of the next wild Pokémon you fight:
 
