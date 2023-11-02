@@ -130,8 +130,10 @@ There's nothing you need to do to interact with these features. They're just cha
 
 * Experience points after catching a Pokémon
 * Day/Night
-* Additional Pokémon, Abilities, Moves, Tutors, TMs, and Items
+* Additional Pokémon, Abilities (+ Hidden Abilities), Moves, Tutors, TMs, and Items
 * Buy 10 Pokéballs to get a Premier Ball
+* Ability popups in battle
+* Save File: More PC Boxes / Flags / Vars
 
 # Using your own DPE/CFRU
 
