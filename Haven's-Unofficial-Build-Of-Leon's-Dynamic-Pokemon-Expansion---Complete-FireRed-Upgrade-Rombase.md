@@ -130,10 +130,18 @@ There's nothing you need to do to interact with these features. They're just cha
 
 * Experience points after catching a Pokémon
 * Day/Night
-* Additional Pokémon, Abilities (+ Hidden Abilities), Moves, Tutors, TMs, and Items
+* Additional Pokémon, Abilities (+ Hidden Abilities), Moves, Tutors, OWs, TMs, and Items
 * Buy 10 Pokéballs to get a Premier Ball
-* Ability popups in battle
 * Save File: More PC Boxes / Flags / Vars
+* Fix for the "GameFreak Presents" intro screen
+* Gender Text Color
+* Faster New Game (skip controls tutorial)
+* Decapitalization
+* [Sideways Stairs](https://www.pokecommunity.com/showthread.php?t=378934)
+* Various battle engine improvements
+  * Ability popups in battle
+  * Press L on a move in battle for info about that move
+  * Indicate which moves are not effective / super effective
 
 # Using your own DPE/CFRU
 
