@@ -116,7 +116,7 @@ Use Z-Moves by pressing START while selecting a Pokémon move in battle.
 
 Dynamax will be available in battle when you set flag `0x918`. Additionally, you need to have the key item Dynamax Band in your inventory. If you don't have the band, or if the flag isn't set, you won't be able to Dynamax.
 
-When setting up a custom Gigantamax on a new Pokémon, remember that you need to give the mega evolved form an entry in its evolution table to let it turn back into the normal form. Look at an existing Gigantamax's evolution table to see how to set this up.
+When setting up a custom Gigantamax on a new Pokémon, remember that you need to give the Gigantamaxed form an entry in its evolution table to let it turn back into the normal form. Look at an existing Gigantamax's evolution table to see how to set this up.
 
 Dynamax by pressing START while selecting a Pokémon move in battle. Mega Evolutions / Z Moves take precedence over Dynamax, so be careful about what items your Pokémon hold in battle.
 
