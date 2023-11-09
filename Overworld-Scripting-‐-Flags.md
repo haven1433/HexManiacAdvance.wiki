@@ -39,7 +39,11 @@ When the flag is 'set', the NPC will be hidden. When the flag is 'clear', the NP
 
 # Choosing an unused flag
 
-TODO
+While writing a command that uses flags, a button will appear next to your cursor that lets you choose an unused flag.
+
+![image](https://github.com/haven1433/HexManiacAdvance/assets/10834600/c55ebcb0-8a14-48f1-9079-02f64c41323b)
+
+While the button is showing, you can also press Ctrl+U ("U" for "Unused").
 
 # Finding where a flag is used
 
