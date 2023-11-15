@@ -1,4 +1,4 @@
-At this point, you should understand the [basics of scripting](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Getting-Started). So now you're ready to try writing your first script!
+At this point, you should understand [what event scripts are](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Getting-Started). So now you're ready to try writing your first script!
 
 # Script Templates
 
