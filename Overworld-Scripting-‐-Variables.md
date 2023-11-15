@@ -76,13 +76,13 @@ In the script, there must be a command present to alter the value of the variabl
 
 When making new script tiles and/or scripts, there will be times when ROM hackers will need to use variables that are untouched in the ROM. Each ROM has a handful of unused variable numbers to pick from.
 
-The easiest way to get an usused variable is by using the "unused variable" button in HMA:
+The easiest way to get an unused variable is by using the "unused variable" button in HMA:
 
 ![Depiction of unused variable button](https://github.com/haven1433/HexManiacAdvance/assets/10834600/8504fa27-5671-4fb8-94a7-01e2c016644a)
 
 The button appears whenever you're adding or editing a command that uses a variable. Clicking this button (or pressing Ctrl+U) will automatically find an unused variable for you to use.
 
-However, some hackers will prefer to manually manage and track all their variables. You can use the decomp reference to get a full list of all variables, both used an unused. When looking at the `vars.h` pages for the FireRed & Emerald decomps (see the [Resources](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Variables#resources) section), the reader will see some variable numbers that just say `VAR_(number)` (in FireRed/LeafGreen) or `VAR_UNUSED_(number)` (in Emerald). See below:
+However, some hackers will prefer to manually manage and track all their variables. A hacker can use the decomp reference to get a full list of all variables, both used an unused. When looking at the `vars.h` pages for the FireRed & Emerald decomps (see the [Resources](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Variables#resources) section), the reader will see some variable numbers that just say `VAR_(number)` (in FireRed/LeafGreen) or `VAR_UNUSED_(number)` (in Emerald). See below:
 
 ![Depiction of unused vars in pokefirered and pokeemerald](https://cdn.discordapp.com/attachments/561296209529274380/1157736435428900914/Vars.png?ex=6519b193&is=65186013&hm=e1781bbc4c6e4a5950c88c33d976c732f4b26f2c357e790f32ff8ba1c288de3b&)
 
