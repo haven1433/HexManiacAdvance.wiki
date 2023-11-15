@@ -1,3 +1,5 @@
+[Click to return to the main scripting page](https://github.com/haven1433/HexManiacAdvance/wiki/Everything-You-Need-for-Event-Scripting-in-HexManiacAdvance)
+
 At this point, you should understand [what event scripts are](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Getting-Started). So now you're ready to try writing your first script!
 
 # Script Templates
