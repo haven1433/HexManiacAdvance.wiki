@@ -1,3 +1,5 @@
+[Click to return to the main scripting page](https://github.com/haven1433/HexManiacAdvance/wiki/Everything-You-Need-for-Event-Scripting-in-HexManiacAdvance)
+
 # What are Event Scripts?
 In Pokemon games, there are many characters and objects you can interact with in the overworld.
 * Pick up items from the ground.
