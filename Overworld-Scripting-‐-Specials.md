@@ -34,6 +34,18 @@ trainerbattle 01 [trainer name] 0 <introText> <defeatText> <continueScript>
 
 Fill in a valid song name (or number) and a trainer name (or ID), as well as a pointer to text for when the trainer is defeated. Note that due to the way this special works, the `introText` and `continueScript` pointers don't actually work, but it is a good practice to still put valid addresses. In addition, using this setup for NPCs that need to walk up to you prior to battling will cause the game to crash at runtime, so this setup would be most ideal for boss battles with more elaborate scripts.
 
+## DrawWholeMapView
+
+This special has a numeric ID of 0x91 in Pokémon Emerald and 0x8E everywhere else. When calling this via a `special` command, the map refreshes in-game (in a sense) so that edits to the map (mainly via `setmaptile` commands) will properly register in-game.
+
+## ShakeScreen
+
+This special has a numeric ID of 0x138 in Pokémon Emerald and 0x136 everywhere else. In Pokémon Ruby, Sapphire, and Emerald, the name is actually `ShakeCamera`. Depending on the values of a few temporary variables, calling it via a `special` command will cause the screen to shake as if an earthquake was occurring. ROM hackers can configure the shakes' intensity and direction by using a few `setvar` commands beforehand.
+
+## EnableNationalPokedex
+
+This special has a numeric ID of 0x1F3 in Pokémon Emerald and 0x16F in Pokémon FireRed and LeafGreen. The other handheld games do not have this special. When calling this via a `special` command, the player will have the National Dex from now on. In Pokémon FireRed and LeafGreen, another special, `IsNationalPokedexEnabled` (0x193) is used to determine whether or not to allow trading with the Hoenn games/evolve certain Generation I Pokémon. Most ROM hackers elect to enable the National Dex right away. 
+
 # Using Specials
 
 TBA
@@ -41,12 +53,3 @@ TBA
 # Finding Other Specials
 
 TBA
-
-Specials:
-- Heal party
-- Spawn/Despawn camera
-- 0x3E
-- DrawWholeMapView
-- Earthquake in the overworld
-- Activate Natl. Dex
-- Ghost battle
