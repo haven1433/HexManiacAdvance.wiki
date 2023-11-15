@@ -6,7 +6,7 @@ General Tutorials:
 * [Scripting Basics](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Scripting-Basics) - Common commands, auto, and sections.
 * [Flags](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Flags) - Remembering simple things.
 * [Variables](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Variables) - Remembering numbers.
-* [Specials]() - Understanding the `special` and `special2` commands.
+* [Specials](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Specials) - Understanding the `special` and `special2` commands.
 * [List of Every Available Scripting Command](https://github.com/haven1433/HexManiacAdvance/blob/master/src/HexManiac.Core/Models/Code/scriptReference.md) - Reference of every available command and special.
 * [Script Events]() - Writing scripts that are tied to a specific location in the map, rather than an NPC.
 * [Map Header Scripts]() - Writing scripts that are tied to a map, rather than an NPC.
