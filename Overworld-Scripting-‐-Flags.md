@@ -1,3 +1,5 @@
+[Click to return to the main scripting page](https://github.com/haven1433/HexManiacAdvance/wiki/Everything-You-Need-for-Event-Scripting-in-HexManiacAdvance)
+
 A `Flag` is a value in your save file that answers a single yes-or-no question about your current progress.
 * Have you picked up the item?
 * Have you collected the badge?
