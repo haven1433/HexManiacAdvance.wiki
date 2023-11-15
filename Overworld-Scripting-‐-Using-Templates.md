@@ -36,7 +36,7 @@ HMA is reading the script to create the template editing controls in the left pa
 
 ![image](https://github.com/haven1433/HexManiacAdvance/assets/10834600/6c98d28c-3f49-4f68-9648-f54309b4828a)
 
-*(The red NPC's script can be editing in the map editor even though it was already in the game! The blue NPC's script is too complicated to edit directly in the map editor.)*
+*(The red NPC's script can be edited in the map editor even though it was already in the game! The blue NPC's script is too complicated to edit directly in the map editor.)*
 
 ![simple-vs-complex-trainers](https://github.com/haven1433/HexManiacAdvance/assets/10834600/7d22c219-328d-4ca5-9c0d-5259283eb344)
 
