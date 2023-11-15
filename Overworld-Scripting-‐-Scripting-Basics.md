@@ -1,3 +1,7 @@
+[Click to return to the main scripting page](https://github.com/haven1433/HexManiacAdvance/wiki/Everything-You-Need-for-Event-Scripting-in-HexManiacAdvance)
+
+So you know [what event scripts are](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Getting-Started) and you know [how to use the templates](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Using-Templates). But reading scripts and using templates can only get you so far - it's time to start writing your own scripts! Lets spend a moment to learn about the most important concepts and commands to keep in mind when writing your own script.
+
 # Introduction
 This scripting tutorial will hone in on individual commands that are commonly used when configuring NPCs and map scripts in the overworld, as well as how scripts are divided up in Hex Maniac Advance (HMA) and what the `<auto>` argument does. Having the information on what these commands do will allow ROM hack developers to get the most out of this API; in other words, they can create characters and overworld events that work exactly how they want them to work.
 
@@ -95,7 +99,7 @@ You received 6 Smeargles!
 
 More sections were created to simulate a loop that executes 6 times so that the player receives 6 Smeargles instead of 1. `section1` sets a temporary variable to 0 to ensure that `section2` runs 6 times. `section2` is responsible for giving the player a Smeargle and updating the variable initialized in `section1`. Once 6 Smeargles are given (variable 0x8000 equals 6 or higher), `section2` jumps to `section3`, where one final message is printed, the NPC is unlocked, and the script ends.
 
-If you forgot to put an `end` command at the bottom of a script or section, HMA will automatically fill it in at the very end unless the bottom-most command is something like a `goto` command, where the script would jump to another area in the ROM instead.
+If you forgot to put an `end` command at the bottom of a script or section, HMA will automatically fill it in at the very end unless the bottom-most command is something like a `goto` or `return` command, where the script would jump to another area in the ROM instead.
 
 # Auto
 When supplying pointers for commands like `msgbox` or `applymovement`, instead of specifying a free space address in the ROM, an alternative is using the 
