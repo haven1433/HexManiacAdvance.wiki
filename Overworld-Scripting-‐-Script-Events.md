@@ -12,6 +12,8 @@ The 3 green cells in Cerulean City show that script events can trigger when the 
 
 In the example in Cerulean City, the only way the script can end is either the player losing the rival battle and warping away, or the player winning the battle and the script updating the value stored in the trigger variable.
 
+Besides the trigger/index, the script is also only run if the elevation matches the player. This only matters if you're making some kind of bridge, where the player can pass over or under. Otherwise, it's safe just to leave the script's elevation at `0` (always active) or `3` (player default elevation).
+
 # A short example
 
 ![script block](https://github.com/haven1433/HexManiacAdvance/assets/10834600/e542aa8c-c4ab-4246-ae3c-48dc1ab773b9)
