@@ -1,3 +1,5 @@
+[Click to return to the main scripting page](https://github.com/haven1433/HexManiacAdvance/wiki/Everything-You-Need-for-Event-Scripting-in-HexManiacAdvance)
+
 At the bottom of the map header panel, you can see a special set of scripts called "Map Header Scripts."
 
 ![Map Header Scripts](https://github.com/haven1433/HexManiacAdvance/assets/10834600/c2578522-209f-4f6e-bd78-9abf9b490298)
