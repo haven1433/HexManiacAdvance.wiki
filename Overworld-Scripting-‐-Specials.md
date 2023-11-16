@@ -48,7 +48,7 @@ This special has a numeric ID of 0x1F3 in Pokémon Emerald and 0x16F in Pokémon
 
 # Using Specials
 
-TBA
+You can find every available special, with examples from the game, [here](https://github.com/haven1433/HexManiacAdvance/blob/master/src/HexManiac.Core/Models/Code/scriptReference.md#specials).
 
 # Finding Other Specials
 
