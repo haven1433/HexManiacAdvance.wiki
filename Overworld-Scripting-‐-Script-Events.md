@@ -40,4 +40,6 @@ walk_up
   end
 ```
 
-Remember that by using `<auto>` for the movement and text, HMA will pick addresses near the script for that data and you won't have to worry about it yourself. The only other thing to note about the script is that we're using `move.npc 4 <auto>` because the npc that we want to move has the ID 4.
+* Remember that by using `<auto>` for the movement and text, HMA will pick addresses near the script for that data and you won't have to worry about it yourself.
+* We're using `move.npc 4 <auto>` because the npc that we want to move has the ID 4.
+* We're using `lockall` and `releaseall` instead of `lock` and `release` because `lock`/`release` only effect the OW that owns the script. This script is running from a script event, so `lock` and `release` won't do what we need.
