@@ -1,3 +1,5 @@
+[Click to return to the main scripting page](https://github.com/haven1433/HexManiacAdvance/wiki/Everything-You-Need-for-Event-Scripting-in-HexManiacAdvance)
+
 # Introduction
 
 This tutorial is centered around using specials, which are other events that ROM hackers can use in their scripts alongside regular scripting commands (like `playsong` and `trainerbattle`). All specials can be called with the `special` and `special2` script commands, and each special has its own numeric ID and name. 
