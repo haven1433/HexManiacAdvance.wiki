@@ -30,7 +30,7 @@ Example: In this line of code, `if.compare.call 0x40FA <= 2 <E3CF64>`, the scrip
 
 ## `setvar`
 
-This command will change a specified variable to a new value. It takes in two parameters: a variable number, and a value. For example, `setvar 0x8004 5` will modify variable 0x8004 so that its new value is 5. 
+This command will change a specified variable to a new value. It takes in two parameters: a variable number, and a value. For example, `setvar var4 5` will modify variable 0x8004 (var4) so that its new value is 5. 
 
 This is helpful to prevent infinite loops on script tiles where variable numbers are required to configure them. It's also useful for marking milestones in the story part of a ROM hack. Some `special` commands require one or more `setvar` commands to be ran beforehand as they depend on certain variables being equal to certain numbers.
 
@@ -40,13 +40,13 @@ These commands will perform arithmetic on a specified variable. The `addvar` com
 ## `copyvar`
 This command will set the value of one variable to the value of a second variable. It takes in two parameters: a destination variable number and a different variable number that's used as a "template." Like `addvar`, `setvar`, and `subvar`, the first parameter is the variable that's getting changed, and it's getting changed to the current value of the second parameter's variable.
 
-Example: Running `copyvar 0x40F7 0x800D` will copy the value from variable 0x800D and paste it to variable 0x40F7.
+Example: Running `copyvar 0x40F7 varResult` will copy the value from variable 0x800D (varResult) and paste it to variable 0x40F7.
 
 ## `countPokemon`
-This command will set variable 0x800D to the number of Pokémon that are present in the player's party. No parameters are needed. Use an `if.compare.goto` command afterwards for the script to make use of that information.
+This command will set variable 0x800D (varResult) to the number of Pokémon that are present in the player's party. No parameters are needed. Use an `if.compare.goto` command afterwards for the script to make use of that information.
 
 ## `random`
-This command will set variable 0x800D to a random number within a specified domain. It takes in one parameter: a value that indicates the number of possible outcomes. More specifically, the random number that can be generated will always be between 0 and one less than the specified number, inclusively.
+This command will set variable 0x800D (varResult) to a random number within a specified domain. It takes in one parameter: a value that indicates the number of possible outcomes. More specifically, the random number that can be generated will always be between 0 and one less than the specified number, inclusively.
 
 Example: Executing `random 6` will make it so that variable 0x800D can be set to 0, 1, 2, 3, 4, or 5.
 
