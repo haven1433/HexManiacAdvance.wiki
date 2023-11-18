@@ -8,6 +8,26 @@ Certain commands require the usage of variables to keep track of data, and the P
 
 Flags are also used for similar purposes, but they work differently and are not covered in this tutorial. In places that require a variable number, a flag number is not sufficient. Click [here](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Flags) for the Flags tutorial.
 
+## Variable Macros
+
+As of version 0.5.4.1 [citation needed], HMA officially supports aliases for certain variable numbers. Instead of typing `0x800D`, for instance, a user can type `varResult` within the script editor, and HMA will compile the correct bytes as if `0x800D` was typed. Auto-completion in the script editor will make inserting special variables into script commands as convenient as possible.
+
+The variable aliases list can be found in the [`default.toml`](https://github.com/haven1433/HexManiacAdvance/blob/master/src/HexManiac.Core/Models/Code/default.toml#L162) file. Notably, 
+
+* `temp0` through `tempF` are macros for `0x4000` through `0x400F`.
+* `gfx0` through `gfx` are macros for `0x4010` through `0x401F`.
+* `var0` through `varB` are macros for `0x8000` through `0x800B`.
+* `varFacing` is a macro for `0x800C`.
+* **`varResult` is a macro for `0x800D`.**
+* `varItemID` is a macro for `0x800E`.
+* `varLastTalked` is a macro for `0x800F`.
+* `varContestRank` is a macro for `0x8010`. (TBA)
+* `varContestCat` is a macro for `0x8011`.
+* `varMonBoxID` is a macro for `0x8012`.
+* `varMonBoxPos` is a macro for `0x8013`.
+* `var14` is a macro for `0x8014`.
+* `varOpponentA` is a macro for `0x8015`.
+
 # Resources 
 
 The domain of valid variable numbers is rigid for the Generation 3 Pokémon games, so a ROM hacker cannot supply any number willy-nilly. Fortunately, the decompilations of Pokémon Ruby, FireRed, and Emerald have information on which variables are valid and unused. 
