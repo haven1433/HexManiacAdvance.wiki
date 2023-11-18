@@ -39,6 +39,10 @@ To access them in HMA, click [Help], then hover over [Online Reference Content] 
 
 ![Animated GIF of finding the variables page from HMA](https://github.com/haven1433/HexManiacAdvance/assets/80070404/f7331a90-91d1-43e3-9cd7-f5497dffb03d)
 
+# Temporary Variables
+
+Variables 0x4000 through 0x400F (`temp0` through `tempF`) all reset to zero when changing maps (falling into a hole, leaving a building, etc.). These variables can be used to store temporary information that doesn't need to carry through the entire storyline of a ROM hack. Some script tiles can make use of these temporary variables so that they can be activated more than once.
+
 # Commands that use Variables
 
 Quite a few commands use variables as parameters and/or modify the values of some variables after being executed. Some common ones will be listed below:
