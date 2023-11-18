@@ -12,21 +12,24 @@ Flags are also used for similar purposes, but they work differently and are not 
 
 As of version 0.5.4.1 [citation needed], HMA officially supports aliases for certain variable numbers. Instead of typing `0x800D`, for instance, a user can type `varResult` within the script editor, and HMA will compile the correct bytes as if `0x800D` was typed. Auto-completion in the script editor will make inserting special variables into script commands as convenient as possible.
 
-The variable aliases list can be found in the [`default.toml`](https://github.com/haven1433/HexManiacAdvance/blob/master/src/HexManiac.Core/Models/Code/default.toml#L162) file. Notably, 
+The variable aliases list can be found in the [`default.toml`](https://github.com/haven1433/HexManiacAdvance/blob/master/src/HexManiac.Core/Models/Code/default.toml#L162) file by clicking [Utilities] and [Scripts] and going up one directory in File Explorer. Notably, 
 
 * `temp0` through `tempF` are macros for `0x4000` through `0x400F`.
 * `gfx0` through `gfx` are macros for `0x4010` through `0x401F`.
 * `var0` through `varB` are macros for `0x8000` through `0x800B`.
-* `varFacing` is a macro for `0x800C`.
-* **`varResult` is a macro for `0x800D`.**
-* `varItemID` is a macro for `0x800E`.
-* `varLastTalked` is a macro for `0x800F`.
-* `varContestRank` is a macro for `0x8010`. (TBA)
-* `varContestCat` is a macro for `0x8011`.
-* `varMonBoxID` is a macro for `0x8012`.
-* `varMonBoxPos` is a macro for `0x8013`.
-* `var14` is a macro for `0x8014`.
-* `varOpponentA` is a macro for `0x8015`.
+
+| Macro Name                      | Number |
+| ------------------------------- | ------ |
+| `varFacing` | `0x800C` |
+| **`varResult`** | **`0x800D`** |
+| `varItemID` | `0x800E` |
+| `varLastTalked` | `0x800F` |
+| `varContestRank` | `0x8010` (TBA) |
+| `varContestCat` | `0x8011` |
+| `varMonBoxID` | `0x8012` |
+| `varMonBoxPos` | `0x8013` |
+| `var14` | `0x8014` |
+| `varOpponentA` | `0x8015` |
 
 # Resources 
 
