@@ -10,7 +10,7 @@ Flags are also used for similar purposes, but they work differently and are not 
 
 ## Variable Macros
 
-As of version 0.5.4.1 [citation needed], HMA officially supports aliases for certain variable numbers. Instead of typing `0x800D`, for instance, a user can type `varResult` within the script editor, and HMA will compile the correct bytes as if `0x800D` was typed. Auto-completion in the script editor will make inserting special variables into script commands as convenient as possible.
+As of version 0.5.4, HMA officially supports aliases for certain variable numbers. Instead of typing `0x800D`, for instance, a user can type `varResult` within the script editor, and HMA will compile the correct bytes as if `0x800D` was typed. Auto-completion in the script editor will make inserting special variables into script commands as convenient as possible.
 
 The variable aliases list can be found in the [`default.toml`](https://github.com/haven1433/HexManiacAdvance/blob/master/src/HexManiac.Core/Models/Code/default.toml#L162) file by clicking [Utilities] and [Scripts] and going up one directory in File Explorer. Notably, 
 
