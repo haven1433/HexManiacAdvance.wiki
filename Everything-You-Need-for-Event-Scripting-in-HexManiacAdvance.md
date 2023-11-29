@@ -10,7 +10,7 @@ General Tutorials:
 * [List of Every Available Scripting Command](https://github.com/haven1433/HexManiacAdvance/blob/master/src/HexManiac.Core/Models/Code/scriptReference.md) - Reference of every available command and special.
 * [Script Events](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Script-Events) - Writing scripts that are tied to a specific location in the map, rather than an NPC.
 * [Map Header Scripts]() - Writing scripts that are tied to a map, rather than an NPC.
-* [A Complete Example]() - Writing a script that uses specials, flags, and sections to give the player an item.
+* [A Complete Example](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-A-Complete-Example) - Writing a script that uses specials, flags, and sections to give the player an item.
 
 Specific Topics:
 * [[Trainer Encounters]]
