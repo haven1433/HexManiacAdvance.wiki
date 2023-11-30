@@ -47,6 +47,10 @@ While writing a command that uses flags, a button will appear next to your curso
 
 While the button is showing, you can also press Ctrl+U ("U" for "Unused").
 
+# Temporary Flags
+
+Flags 0x0001 through 0x001F get reset when you switch maps. This makes the flags good for events that you want to repeat, like a trainer that you can re-battle every time you re-enter the map, or a breakable rock that you want to come back.
+
 # Finding where a flag is used
 
 Any time you see a flag used in a script, you can right-click the flag to get an option to find where that flag is used in the game.
