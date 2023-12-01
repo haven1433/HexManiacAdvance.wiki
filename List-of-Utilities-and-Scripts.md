@@ -40,5 +40,6 @@ Update Existing Mechanics
 
 Other
 * [[Scripts ‐ Item Effect to Change Secondary Type]]
+* [[Scripts - Items calling Battlescripts in Battle]]
 
 
