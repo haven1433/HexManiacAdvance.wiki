@@ -39,7 +39,8 @@ Update Existing Mechanics
 * [[Scripts - callasm Battlescript Command]]
 
 Other
-* [[Scripts ‐ Item Effect to Change Secondary Type]]
 * [[Scripts ‐ Combat Items]]
+* [[Scripts ‐ Item Effect to Change Secondary Type]]
+* [[Scripts - Tutor Items]]
 
 
