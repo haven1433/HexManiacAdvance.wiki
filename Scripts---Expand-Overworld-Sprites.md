@@ -19,3 +19,6 @@ Examples:
 
 The best way to set the `gfx` variables is in a Map Header `Transition` script. See Viridian City for an example (the old man that needs his coffee).
 
+![map header panel](https://github.com/haven1433/HexManiacAdvance/assets/10834600/2b416537-b48f-4cd4-bb45-434865705339)
+
+![script](https://github.com/haven1433/HexManiacAdvance/assets/10834600/99d3bb8e-8973-4772-a2ec-51115d23e434)
