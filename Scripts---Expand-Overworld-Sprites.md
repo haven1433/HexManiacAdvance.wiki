@@ -1,4 +1,10 @@
+Return to [[List of Utilities and Scripts]]
+
+# Overworld Sprites
+
 In the vanilla games, which Overworld Sprite gets assigned to which Overworld Object is decided by a 1-byte value in the Overworld Sprite. By default, the table is allowed to be up to 240 elements long, because the last 16 values are 'reserved' for dynamic sprites. Basically, if you set an object's graphics to be 240, it'll read from variable `gfx0` (0x4010), and then use the sprite from the table based on that value. A graphics value of 241 will read from `gfx1` (0x4011), 242 will read from `gfx2` (0x4012), etc.
+
+# Expansion
 
 Running this script expands the capabilities of this built-in system in 3 ways:
 * If the matching `gfx` variable is set to 0, the game will instead load a sprite from `graphics.overworld.sprites` in the normal way. This lets you put 256 sprites in the original table.
