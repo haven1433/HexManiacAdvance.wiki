@@ -8,6 +8,7 @@ Running this script expands the capabilities of this built-in system in 3 ways:
 Examples:
 
 | graphics index | gfx variable | gfx value | result                         |
+| -------------- | ------------ | --------- | ------------------------------ |
 | 46             | N/A          | N/A       | graphics.overworld.sprites/46  |
 | 246            | gfx6         | 0         | graphics.overworld.sprites/246 |
 | 246            | gfx6         | 19        | graphics.overworld.sprites/19  |
