@@ -37,10 +37,10 @@ Update Existing Mechanics
 * [[Scripts - Expand Starters (Emerald Only)]]
 * [[Scripts - Add Constants for Professor Pokemon (Ruby/Sapphire)]]
 * [[Scripts - callasm Battlescript Command]]
+* [[Scripts - Expand Overworld Sprites]]
 
 Other
 * [[Scripts ‐ Combat Items]]
 * [[Scripts ‐ Item Effect to Change Secondary Type]]
 * [[Scripts - Tutor Items]]
-
 
