@@ -7,7 +7,7 @@ In the vanilla games, which Overworld Sprite gets assigned to which Overworld Ob
 # Expansion
 
 Running this script expands the capabilities of this built-in system in 3 ways:
-* If the matching `gfx` variable is set to 0, the game will instead load a sprite from `graphics.overworld.sprites` in the normal way. This lets you put 256 sprites in the original table.
+* If the matching `gfx` variable is set to 0, the game will instead load a sprite from `graphics.overworld.sprites` in the normal way. This lets you put 256 sprites in the original table. (After applying this script, switching maps will reset the `gfx` variables to 0 to facilitate this.)
 * If the matching `gfx` variable is greater than 10000, the game will load a pokemon icon. An additional table called `graphics.overworld.pokemon` is added to facilitate this.
 * If the matching `gfx` variable is greater than 20000, the game will load an Overworld Sprite from a new `graphics.overworld.sprites20k` table. This table can have any number of overworld sprites in it.
 
