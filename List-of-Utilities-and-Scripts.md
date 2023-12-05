@@ -42,5 +42,5 @@ Update Existing Mechanics
 Other
 * [[Scripts ‐ Combat Items]]
 * [[Scripts ‐ Item Effect to Change Secondary Type]]
-* [[Scripts - Tutor Items]]
+* [[Scripts ‐ Tutor Items]]
 
