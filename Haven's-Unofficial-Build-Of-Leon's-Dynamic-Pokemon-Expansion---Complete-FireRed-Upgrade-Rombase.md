@@ -82,6 +82,14 @@ Other Flags:
 | Egg Relearner            | `0x917` | Move Relearner teaches egg moves |
 | Daily Events             | `0xE00` - `0xEFF` | Use these flags however you like. They will be automatically cleared every day. |
 
+## Regional Pokedex
+
+The DPE introduces a new table, called `data.pokedex.kanto`, to store the order of the regional dex. The default regional dex table always holds the hoenn region's order, because that's how GameFreak programmed it.
+
+You can still use HMA's utility to reorder the national dex. But to reorder/expand the regional dex, you have to edit the `data.pokedex.kanto` table.
+
+* Entry 0 of the table is the number of pokemon you want in the dex. It's shown as a pokemon, but really it's just the number that matters. If you want 151 pokemon in your regional dex, set this value to 151.
+* The remaining entries show you which pokemon will appear in each slot of the regional dex. So if you want the 7th pokemon to be Pikachu, set `data.pokedex.kanto/7` to Pikachu. This table is safe to expand, but make sure you update entry 0 to match.
 
 ## Roaming Pokémon
 
