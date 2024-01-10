@@ -50,8 +50,36 @@ This special has a numeric ID of 0x1F3 in Pokémon Emerald and 0x16F in Pokémon
 
 # Using Specials
 
-TODO
+To incorporate specials into scripts, one just needs to put `special [name]` or `special2 [name]` on its own line of code. Substitute `[name]` with the name of the desired special. (Make sure it's a special that exists in the edited game.) As for where to put the command in the script, it depends on what special is being used. Perhaps it needs to be placed after a message box, or it may need to be placed before a `trainerbattle` command. It may take a few tries to get the right placement, but that's OK. Making backups is recommended.
+
+Some specials require a `waitstate` command so that future commands don't run right away. Check [the documentation](https://github.com/haven1433/HexManiacAdvance/blob/master/src/HexManiac.Core/Models/Code/scriptReference.md) to see if the special in question mandates it. Usually, `waitstate` would occur right after the `special`/`special2` command.
+
+The difference between the 2 commands is that `special2` requires specifying a variable to store the return value of the special's operation. Some specials hard-code which variable to store information in, so those would not need a `special2` command, but using one anyway would not hurt. The other command (`special`) only requires a special's name.
+
+## Sample Code
+```
+msgbox.default <E4A820>
+{
+OK! Who wants to learn Comet Punch?
+}
+  setvar var5 30
+  special ChooseMonForMoveTutor
+  waitstate
+  lock
+  faceplayer
+  if.no.goto <E4A770>
+  msgbox.autoclose <E4A870>
+{
+Have fun!
+}
+  release
+  end
+```
+
+This code snippet comes from the [TM/Move Tutor Editing tutorial](https://www.youtube.com/watch?v=ZtBMpvMy4wg). After agreeing to teach a Pokémon Comet Punch, this code will run. It shows a message box that asks the player to select a Pokémon, and then a `special` is called to open the party menu and teach the selected Pokémon whichever move tutor ID is stored in `var5`. Afterwards, the code branches off into another section if the move was not taught after all. From there, either one message box shows or another.
+
+This command requires `waitstate` _and_ `lock` because this `special` allows other commands to run and other NPCs on the map to move.
 
 # Finding Other Specials
 
-You can find every available special, with examples from the game, [here](https://github.com/haven1433/HexManiacAdvance/blob/master/src/HexManiac.Core/Models/Code/scriptReference.md#specials).
+You can find every available special — with examples from the game — [here](https://github.com/haven1433/HexManiacAdvance/blob/master/src/HexManiac.Core/Models/Code/scriptReference.md#specials).
