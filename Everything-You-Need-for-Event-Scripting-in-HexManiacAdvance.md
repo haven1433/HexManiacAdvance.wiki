@@ -16,3 +16,4 @@ Specific Topics:
 * [[Trainer Encounters]]
 * [[Legendary Pokémon Encounters]]
 * [Differentiating XSE's and HMA's Script Editors](https://www.youtube.com/watch?v=l9L6k_gvo8c) - Comparing command syntax, shortcuts, and more.
+* [Multichoices](https://youtu.be/tkbsgpzvNko) - Constructing boxes of options for the player to select from.
