@@ -8,7 +8,8 @@ After applying the .hma script:
 
 * Goto `data.items.stats` and create your new item in any slot. Be sure to set the following fields:
 
-|| Field || Value ||
+| Field | Value |
+| --- | --- |
 | type  | Battle Menu |
 | battleusage | 1 |
 | battleeffect | <thumb.item_use.BattleUseFunc.BattleScriptItem+1> |
