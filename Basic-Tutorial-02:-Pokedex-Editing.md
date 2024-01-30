@@ -44,13 +44,9 @@ This is because FireRed’s Regional Pokédex has the same order as the National
 
 You need to use the Regional Pokédex first because Hoenn’s is not the same as the National Dex number, but should you desire the National Pokédex to be the same, make sure to reorder it to match Hoenn’s Regional one so no mistakes will happen.
 
-Watch this video to learn about editing Pokédex entries and other Pokédex data:
-<iframe src="https://www.youtube.com/embed/vCO3grm6qEE" title="Basic Tutorial No. 2 Video" height="400" width="600"></iframe>
+Watch this video to learn about editing Pokédex entries and other Pokédex data (click on the thumbnail):
 
-<video width="600" height="400" controls>
-<source src="https://www.youtube.com/embed/vCO3grm6qEE" type="video/mp4">
-Your browser doesn't support the video tag.
-</video>
+[![Basic Tutorial #2 Thumbnail](https://cdn.discordapp.com/attachments/569655701333606400/1201771565117608067/Thumbnail_50_percent.png?ex=65cb07fc&is=65b892fc&hm=02011feb2f6f2a902768cbf278037c1082fd6598e65be7bf6c397514ab42d748&)](https://www.youtube.com/watch?v=vCO3grm6qEE)
 
 8. **Which Pokémon shouldn’t be replaced?**
 
