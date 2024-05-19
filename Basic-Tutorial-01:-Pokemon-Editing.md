@@ -11,7 +11,7 @@ No matter what you want to do you’ll first need to download and open up your v
 
 Once you load the ROM, you’ll be presented with this screen:
 
-![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036313887173247037/unknown.png)
+![enter image description here](https://i.imgur.com/F6NYZz0.png)
 
 Go ahead and click on the “Pokemon” box, or type “data.pokemon” into the “Explore More” bar. Everything else from here will go from there. By the way, if you ever want to get back to this screen, click the little house in the top left.
 
@@ -20,13 +20,13 @@ When you go to data.pokemon, you’ll be shown a table of Pokemon in the game, a
 
 Now we want to find a Pokémon we want to edit. If you want, you can scroll down and click on the Pokemon you want. But if you would rather type in their name and search for them, try here:
 
-![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036314201842536509/unknown.png)
+![enter image description here](https://i.imgur.com/nlkHvla.png)
 
 We’re just going to edit Bulbasaur for now, but this applies the same no matter which ‘mon you’re editing
 
 For now lets focus on this part:
 
-![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036314657637552199/unknown.png).
+![enter image description here](https://i.imgur.com/IDdlhNu.png).
 
 Here we have the Pokemon’s name, stats, type, and sprite. You can fill in the name and stats to change them, but bear in mind:  
 - For names, they can only be 10 characters long max.
@@ -35,7 +35,7 @@ Here we have the Pokemon’s name, stats, type, and sprite. You can fill in the 
 
 For now I’m going to rewrite my stats and name to be something completely random, lets see...
 
-![Perfect.](https://cdn.discordapp.com/attachments/738721953921237034/1036315137142964316/unknown.png)
+![Perfect.](https://i.imgur.com/mYsgLWw.png)
 
 ## **Other stats**
 There are a bunch of other important stats with Pokémon that you can change beneath this which I’ll briefly explain the purpose of:  
@@ -60,7 +60,7 @@ There are a bunch of other important stats with Pokémon that you can change ben
 
 **ability(1&2)** - What abilities the Pokémon can have. Note that Emerald doesn't have Hidden Abilities and thus adding them in would require a new table.
 
-![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036318427637358632/unknown.png)
+![enter image description here](https://i.imgur.com/QxgQHzS.png)
 
 ## Changing Evolution Methods
 Now to change how and what our Pokémon evolves into. Emerald gives us an excessive 5 evolution slots per Pokémon (shout out to Eevee). However, Emerald only has certain evolution methods available. Some of them are obvious but some of the more obscure one's we'll quickly explain.
@@ -79,26 +79,26 @@ Now to change how and what our Pokémon evolves into. Emerald gives us an excess
 
 Beyond these options (and the basic level up, happiness and trade evolutions), there are no other ways to evolve a Pokémon by default. So if you want to have a Pokémon evolve by Location/Level up and Gender/Other you will have to do some hexdec editing (tutorials do exist!).
 
-![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036577246216990731/unknown.png)
+![enter image description here](https://i.imgur.com/eb0ie6C.png)
 
 ## Editing Learnset
 Implementing new moves is also just as easy as everything else in this tutorial. Below where you can implement evolutions, there's a section that shows what moves a Pokémon can learn, and what level they learn it at:
 
-![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036578649530441768/unknown.png)
+![enter image description here](https://i.imgur.com/hqv9QGM.png)
 
 The syntax is pretty simple: 
 
     ( "Move Name" levelLearned )
 
-If your move doesn't have a space in it's name, you don't need the quotes around it (but it also doesn't hurt).
+If your move doesn't have a space in its name, you don't need the quotes around it (but it also doesn't hurt).
 
-Above this is also the pointer for the Pokémon's move learnset. Trainers and Wild versions of the Pokémon may call to this to find out what moves a Pokémon should know from level up (usually just learning the "last four".)
+Above this is also the pointer for the Pokémon's move learnset. Trainers and Wild versions of the Pokémon may call to this to find out what moves a Pokémon should know from level up (usually just learning the "last four.")
 
-If you add more moves than the Pokémon initially knew into it's move pool, then it's pointers will update! For instance...
+If you add more moves than the Pokémon initially knew into its move pool, then it's pointers will update! For instance...
 
-![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036582774762643527/unknown.png)
+![enter image description here](https://i.imgur.com/zvtPGHQ.png)
 
-You'll notice the list is now different, longer, and the pointer has changed! Previously you would have to do all this on your own, but Hex Maniac handles it all ahead of time for you!
+You'll notice the list is now different, longer, and the pointer has changed! Previously you would have to do all this on your own, but Hex Maniac Advance handles it all ahead of time for you!
 
 Below here, you'll see the TM moves and Tutor moves the Pokémon can learn. They are pretty simple to edit, but if you want to change the actual options on offer, you'll need to go to a different tutorial. 
 
@@ -106,21 +106,21 @@ Below here, you'll see the TM moves and Tutor moves the Pokémon can learn. They
 
 This is probably the hardest part of this tutorial (and it's not really that hard.) Next to all the numbers we've been editing, you've probably seen the Sprites to the side.
 
-![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036584342962569286/unknown.png)
+![enter image description here](https://i.imgur.com/n7JA0Ma.png)
 
 This shows Bulbsaur's front sprite,  what you see in the wild, and Bulbasuar's back sprite, and if you scroll down further you can see how that displays.
 
 Bulbasaur is cute and all, but we want to tweak him a little. If you hit the "Edit" button under Bulbasuar's Front Sprite.
 
-![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036585107164762142/unknown.png)
+![This image is temporary](https://cdn.discordapp.com/attachments/561296209529274380/1241847501397688392/image.png?ex=664bb01c&is=664a5e9c&hm=76ccdfe9ce6c09d2ec8795ff1aa64b57687ce4b7ab7b4f82c6d871c75b312bac&)
 
-This is the in-house image editor for Hex Maniac. In here you can change the image using the palette selected for that Pokémon! This is ideal for small tweaks and changes
+This is the in-house image editor for Hex Maniac Advance. In here you can change the image using the palette selected for that Pokémon! This is ideal for small tweaks and changes
 
 The tools available are a select tool, a simple pencil, a fill bucket and a color picker tool. Simple, but also very much for touch ups. You'll also notice beneath the tools are a blue dot and an empty hexagon. Switching between the two will change the sprite being displayed, with the first one being the default sprite, and the second one being the "animation" sprite.
 
 Anyway, here's our little touch up!
 
-![he put his foot down](https://cdn.discordapp.com/attachments/738721953921237034/1036586527364493442/unknown.png)
+![he put his foot down](https://i.imgur.com/B9TmVOD.png)
 
 Bear in mind if you edit a sprite, it'll get moved (like when we made the length of the list moves longer).
 
@@ -139,11 +139,11 @@ If you're drawing your own sprite of a future 'mon or even a fakemon, then that'
 - Sprites cannot contain more than 16 discrete colors, with the first color at index 0 being used as a transparent color.
 - Opacity is not supported beyond a binary "see-through" / "not see-through" (no half visible pixels here).
 
-![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036592164626509904/unknown.png)
+![enter image description here](https://i.imgur.com/BreXpZ4.png)
 
 Here's the sprite I'll be using that I got of PokéAPI and edited to fit the conditions with Aseprite. Once it's saved, hit the "Import" button annnd...
 
-![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036592107554603088/unknown.png)
+![enter image description here](https://i.imgur.com/skFNwK1.png)
 
 You'll get this pop up. Hex Maniac automatically changes the stored palette to fit the imported .png, but it gives you options on how to handle it.
 
@@ -153,18 +153,18 @@ You'll get this pop up. Hex Maniac automatically changes the stored palette to f
 
 I'm hitting **Greedy**.
 
-![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036593677990105119/unknown.png)
+![enter image description here](https://i.imgur.com/55k3fDH.png)
 
 And just like magic, our boy is in. We're not done quite yet though.
 
-![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036593927089823764/unknown.png)
+![enter image description here](https://i.imgur.com/H92xZiq.png)
 
 You'll notice Salandit is sitting a little low in the frame and generally looks a little off. We just need to tweak the values! 
 
 - **width** and **height** should change the scale of your sprite, but they can be fiddly; I recommend simply making your sprite smaller in the .png if you want it to be smaller.
 - **yOffset** is how low down the sprite should be. Flying Pokémon should be off the ground, and bigger Pokémon might need to sit a little lower to fit in frame. Remember; bigger number means lower down (cause computers).
 
-![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036596807674896404/unknown.png)
+![enter image description here](https://i.imgur.com/z1mKj55.png)
 
 Better.
 
@@ -181,13 +181,13 @@ And changing Shiny Pokémon is just changing a palette! No uploading 2 or 3 more
 
 Under where you put in the backsprite, you will find two palettes; the first is the default palette, and the second is the shiny palette:
 
-![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036599142660722788/unknown.png)
+![enter image description here](https://i.imgur.com/yDdAurB.png)
 
 The first has already changed thanks to changing the sprites, but now we need to change the shiny palette. If you click on one of the colored cubes, you will see a color wheel which you can slide and move around. Remember: Changing the first color (index-0) will change nothing as it's always invisible.
 
 If you want to be able to see your sprite as you change the palette to tinker, click the arrow next to the "palette" pointer number. then you can see your shiny Pokémon as you edit.
 
-![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036606301939175495/unknown.png)
+![enter image description here](https://i.imgur.com/dLG84Me.png)
 
 There are quicker ways to do this using Scripts, but this tutorial is only the basics.
 
@@ -202,12 +202,12 @@ Use the "Edit" function to adjust the colors of your Pokémon if it looks wrong 
 
 	Palette 0  Palette 1  Palette 2
 
-| ![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036610519181828117/unknown.png) | ![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036610790343581726/unknown.png) | ![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036610952994508881/unknown.png)|
+| ![enter image description here](https://i.imgur.com/lnYJV7W.png) | ![enter image description here](https://i.imgur.com/gYRJMIC.png) | ![enter image description here](https://i.imgur.com/JQLUSST.png)|
 |--|--|--|
 
 Here's my Salandit icon using Palette 0; as you can see, not perfect, but recognizable.
 
-![enter image description here](https://cdn.discordapp.com/attachments/738721953921237034/1036612826292289556/unknown.png)
+![enter image description here](https://i.imgur.com/FiFtglI.png)
 
 ## That's all folks!
 And with that, we've changed everything you could possibly want to about a Pokémon! Granted there are some details that you may not have been able to change quite how you wanted, but this should give you a basic understanding of how to use HexManiac... and if you need, be something you can refer back to! 
