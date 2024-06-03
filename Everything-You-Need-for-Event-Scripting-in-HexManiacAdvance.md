@@ -1,5 +1,6 @@
 
-General Tutorials:
+## General Tutorials:
+
 | ID | Tutorial  | Description |
 | -- | --------- | ----------- |
 | O1 | [Getting Started](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Getting-Started) | Learn what event scripts are, how to reach them, and some basics. |
@@ -13,10 +14,17 @@ General Tutorials:
 | O9 | [Map Header Scripts](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-Map-Header-Scripts) | Writing scripts that are tied to a map, rather than an NPC. |
 | O10 | [A Complete Example](https://github.com/haven1433/HexManiacAdvance/wiki/Overworld-Scripting-%E2%80%90-A-Complete-Example) | Writing a script that uses specials, flags, and sections to give the player an item. |
 
-Specific Topics:
+## Specific Topics:
+
 | ID | Tutorial  | Description |
 | -- | --------- | ----------- |
 | O11 | [[Trainer Encounters]] | |
 | O12 | [[Legendary Pokémon Encounters]] | |
 | O13 | [Differentiating XSE's and HMA's Script Editors](https://www.youtube.com/watch?v=l9L6k_gvo8c) | Comparing command syntax, shortcuts, and more. |
 | O14 | [Multichoices](https://youtu.be/tkbsgpzvNko) | Constructing boxes of options for the player to select from. |
+
+## Guest Tutorials:
+
+| Tutorial | Author |
+| -------- | ------ |
+| [How To Make Starter Pokemon Selection](https://www.youtube.com/watch?v=5SEvoaIxpNo&t=1s&ab_channel=KingCradi) | King Cradi |
