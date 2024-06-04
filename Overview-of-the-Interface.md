@@ -1,6 +1,6 @@
 # Main Interface
 
-![](https://cdn.discordapp.com/attachments/757371993900449845/1033944879270740009/unknown.png)
+![](https://i.imgur.com/Kbuutq3.png)
 
 Once you load a file, the main interface has a few differences to other hex editors you would use.
 * Instead of showing a text representation off to the side, text is recognized and translated inline.
