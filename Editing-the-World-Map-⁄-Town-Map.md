@@ -1,4 +1,4 @@
-(This tutorial was translated from Spanish to English. The original `.pdf` file: https://cdn.discordapp.com/attachments/1028725876059275284/1055531910140526674/world_map_tutorial.pdf)
+(This tutorial was translated from Spanish to English. The original `.pdf` file: <missing link>)
 
 # Credits
 Authors: Nexxo 18 and Shiny Hunter
@@ -22,7 +22,7 @@ Well, since this really isn't a complicated thing, I'll keep it short, since thi
 topic. The first thing to do is download this template, it has the perfect measurements to be inserted
 through HMA (HexManiacAdvance), well, here I will leave the template.
 
-![](https://cdn.discordapp.com/attachments/561296209529274380/1097291930515292231/image.png)
+![](https://i.imgur.com/ijOagm7.png)
 
 Before you start editing, I'll clarify a few things for you, so you don't make common mistakes. The first
 thing is that in the black border zone DO NOT TOUCH, even if you make changes it will not be seen in
@@ -34,20 +34,20 @@ World Map, in case you do not have your own.
 
 HGSS: 
 
-![](https://cdn.discordapp.com/attachments/561296209529274380/1097292001973641267/image.png)
+![](https://i.imgur.com/iJaALJ5.png)
 
 By PokeJose:
 
-![](https://cdn.discordapp.com/attachments/561296209529274380/1097292147901870190/image.png)
+![](https://i.imgur.com/qbmnoXZ.png)
 
 Unova 5th Gen:
 
-![](https://cdn.discordapp.com/attachments/561296209529274380/1097292576245157958/image.png)
+![](https://i.imgur.com/MhZBgbU.png)
 
 Well, once you have made your World Map (WM), it is important that they have clearly indexed it, well, we have
 made enough progress with this, so here is my WM deformity for this topic.
 
-![](https://cdn.discordapp.com/attachments/561296209529274380/1097292699717095514/image.png)
+![](https://i.imgur.com/iZ0oYW3.png)
 
 Don't throw your beautiful World Map in my face please, well, as you can see, don't touch the black area
 at all, but the red and blue area, even if I don't put any kind of route or town on it, perfect, now I would
@@ -57,13 +57,13 @@ Ok, assuming you already have your World Map, let's start here. Step 1 Well, let
 will clearly be to open our Fire Red Rom in HMA. once done, we go to the "Graphics" section then
 "townmap" and finally "tilemap" We will click on "import" 
 
-![](https://cdn.discordapp.com/attachments/561296209529274380/1097292851932573726/image.png)
+![](https://i.imgur.com/IO9FYRk.png)
 
 and we will select our World Map, something that I want you to take into account, is that HMA will
 possibly repoint your World Map, even so, HMA will save the new address of your World Map, but if you
 want to choose in which zone you want your map, just do the following:
 
-![](https://cdn.discordapp.com/attachments/561296209529274380/1097292958694395984/image.png)
+![](https://i.imgur.com/t6Dd8hu.png)
 
 If you look at the bottom right, you will see that there is a bar that indicates an address, on the right it
 clearly says "free space", well, you know what it's for, right? I will explain, in that bar they will replace
@@ -71,7 +71,7 @@ the address that is placed by the one that they will obviously have and want, I 
 necessary to clarify it but that new address must be free, FF bone everywhere. Well, that would be it, now we click on "import" and
 select your beautiful World Map. 
 
-![](https://cdn.discordapp.com/attachments/561296209529274380/1097293073366659155/image.png)
+![](https://i.imgur.com/53axZme.png)
 
 This will appear here, well, since I already realized that English is not your thing, I will explain each
 option. "Smart": This option will fix incompatibilities automatically, it will try to achieve a balance
@@ -84,7 +84,7 @@ once explained, which one should we choose? I normally choose "Greedy", since I 
 other sprites or eliminate them, but this depends on each person, they can try, as long as they have
 backup copies. 
 
-![](https://cdn.discordapp.com/attachments/561296209529274380/1097293177943248906/image.png)
+![](https://i.imgur.com/sbMjERS.png)
 
 As you can see, it's already imported, here I was lucky and the black color was placed at the beginning,
 the black color is the color that will be transparent in the game, so yes, it should always be at the
