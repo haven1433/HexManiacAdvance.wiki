@@ -13,7 +13,7 @@ On the left edge of the application, you can find a list of tools. Each tool pro
 
 ## Text Tool
 
-![](https://cdn.discordapp.com/attachments/757371993900449845/1033945410147991603/unknown.png)
+![](https://imgur.com/wbuCmvX)
 
 Ctrl+Click on a string to automatically open the text tool. This tool's width matches the width of the game's dialog box for easy line management.
 
@@ -23,7 +23,7 @@ The text tool can be used to modify individual text, or text in an array of data
 
 ## Table Tool
 
-![](https://cdn.discordapp.com/attachments/757371993900449845/1033945989364580352/unknown.png)
+![](https://i.imgur.com/rxvcTXr.png)
 
 Right Click on a table to show an option to open the table tool. This shows the same information from the table, but only a single element, with labels next to every item. It also provides drop-downs for enumerations (such as types, abilities, and items) and gives a richer editing experience for text in the table. The main view is great for copy/paste or rich editing, but the table tool provides an experience more similar to what some competing tools provide.
 
