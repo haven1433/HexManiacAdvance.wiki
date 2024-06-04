@@ -1,4 +1,4 @@
-(This tutorial was translated from Spanish to English. The original thread in Spanish: https://whackahack.com/foro/threads/fr-como-insertar-worldmap-con-hma-easy-manito.67674/#post-496057)
+(This tutorial was translated from Spanish to English. The original thread in Spanish: https://whackahack.com/foro/threads/fr-como-insertar-worldmap-con-hma-easy-manito.67674)
 
 # Credits
 Authors: Nexxo 18 and Shiny Hunter
