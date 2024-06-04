@@ -2,4 +2,4 @@ These tutorials are centered around creating and editing move animations for the
 
 ## Expanding Move Particles [(video)](https://youtu.be/2wQnJMhmnaQ)
 
-Some moves from later generations might not necessarily use the existing graphics, so adding more of them to the game is an option to make their animations stand out. However, moving this table to another language...
+Some moves from later generations might not necessarily use the existing graphics, so adding more of them to the game is an option to make their animations stand out. However, moving this table to another location would cause a few problems, such as messing up Groudon's rocks in the introduction scene and the sparkle animation when sending out a shiny Pokémon. This tutorial demonstrates solving those problems. 
