@@ -13,7 +13,7 @@ On the left edge of the application, you can find a list of tools. Each tool pro
 
 ## Text Tool
 
-![](https://imgur.com/wbuCmvX)
+![](https://i.imgur.com/wbuCmvX.png)
 
 Ctrl+Click on a string to automatically open the text tool. This tool's width matches the width of the game's dialog box for easy line management.
 
