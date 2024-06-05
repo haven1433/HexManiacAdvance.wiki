@@ -103,7 +103,7 @@ Not all of the logic is handled by the ViewModels. Whenever the user clicks a bu
 
 ## TabView
 
-![TabView](https://cdn.discordapp.com/attachments/879351293322350592/1070877325002014810/image.png)
+![TabView](https://i.imgur.com/TDBUkA6.png)
 
 _Parts of the TabView. The tools (in blue), the anchor editor (in red), and the row headers (in yellow). The column headers (in orange) are rendered by the HorizontalSlantedTextControl helper class._
 
@@ -138,6 +138,6 @@ As mentioned earlier, the ViewPort contains a Width and Height, and any cell wit
 
 For performance reasons, the `FormatDrawer` uses a combination of `FormattedText`s (for special cases) and `GlyphRun`s (for bulk drawing). Working with `GlyphRun` is painful, so most is abstracted away into the `GlyphCollector` helper class. Using `FormattedText` makes the code easy to work with, but a little slow. Using `GlyphRun` makes it possible to draw entire rows in a single sweep, massively speeding up the rendering.
 
-![FormatDrawer](https://cdn.discordapp.com/attachments/757371993900449845/1070877703353409626/image.png)
+![FormatDrawer](https://i.imgur.com/Rv4Vvv1.png)
 
 _The FormatDrawer asks each cell for a DataFormat, and renders the cell differently depending on the DataFormat. It can render the cell as text, a number, an enum, a pointer, or many other things. The HexContent then adds extras like the cell-grid borders, the selection border, and horizontal scrolling as needed. The HexContent is in charge of all mouse and keyboard input, but lets the FormatDrawer do most of the conditional drawing logic._
