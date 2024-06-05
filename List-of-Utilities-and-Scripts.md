@@ -21,7 +21,7 @@ Misc
 
 Adding Mechanics From Later Generations
 * [[Scripts - Fairy Type]]
-* [[Scripts - Physical Special Split]]
+* [Scripts - Physical Special Split](https://github.com/haven1433/HexManiacAdvance/wiki/Scripts-%E2%80%90-Physical-Special-Split)
 * [[Scripts - Pixilate-Style Abilities]]
 
 Patches
