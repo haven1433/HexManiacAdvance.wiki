@@ -46,7 +46,7 @@ You need to use the Regional Pokédex first because Hoenn’s is not the same as
 
 Watch this video to learn about editing Pokédex entries and other Pokédex data (click on the thumbnail):
 
-[![Basic Tutorial #2 Thumbnail](https://cdn.discordapp.com/attachments/569655701333606400/1201771565117608067/Thumbnail_50_percent.png?ex=65cb07fc&is=65b892fc&hm=02011feb2f6f2a902768cbf278037c1082fd6598e65be7bf6c397514ab42d748&)](https://www.youtube.com/watch?v=vCO3grm6qEE)
+[![Basic Tutorial #2 Thumbnail](https://i.imgur.com/8YzR5Ur.png)](https://www.youtube.com/watch?v=vCO3grm6qEE)
 
 8. **Which Pokémon shouldn’t be replaced?**
 
