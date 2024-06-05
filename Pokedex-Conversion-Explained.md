@@ -4,16 +4,16 @@ The generation 3 pokemon games have 2 separate pokedex lists: one for each pokem
 
 Since each pokemon has 2 different dex locations, GameFreak decided to include a 'conversion' table, that lets them jump straight from a pokemon's regional number to their national number. Here are some examples:
 ```
-@regionaldex/treecko 1
-@nationaldex/treecko 252
-@hoennToNational/0 252
+@data.pokedex.regional/treecko 1
+@data.pokedex.national/treecko 252
+@data.pokedex.hoennToNational/0 252
 ```
 ```
-@regionaldex/bulbasaur 203
-@nationaldex/bulbasaur 1
-@hoennToNational/202 1
+@data.pokedex.regional/bulbasaur 203
+@data.pokedex.national/bulbasaur 1
+@data.pokedex.hoennToNational/202 1
 ```
-Note that the third table (hoennToNational) can be determined using the values in the other two tables. Specifically, the third table's result at the index given by `regionaldex` is the value given by `nationaldex`. Note that the index's are off by one, because the pokedex starts indexing at `1` while HexManiacAdvance starts indexing at `0`.
+Note that the third table (`data.pokedex.hoennToNational`) can be determined using the values in the other two tables. Specifically, the third table's result at the index given by `data.pokedex.regional` is the value given by `data.pokedex.national`. Note that the index's are off by one, because the pokedex starts indexing at `1` while HexManiacAdvance starts indexing at `0`.
 
 # Automatic Update
 
@@ -25,6 +25,6 @@ To make HexManiacAdvance calculate the values of the third table for you, select
 
 # FireRed and LeafGreen
 
-In FireRed and LeafGreen, you'll notice that the `regionaldex` table still looks exactly like the Hoenn regional dex, not like the Kanto regional dex. That's because GameFreak decided to cheat a little: in these two games, the regionaldex and nationaldex use the same table (`nationaldex`), and the other two tables mentioned here are ignored. They simply place a limiter in the regionaldex function to limit it to 151 pokemon, which isn't too difficult, since a similar limiter already was in use for the hoenn dex. (Note that in Ruby/Sapphire/Emerald, every pokemon gets a regionaldex number, even if it's not in the regional dex.)
+In FireRed and LeafGreen, you'll notice that the `data.pokedex.regional` table still looks exactly like the Hoenn regional dex, not like the Kanto regional dex. That's because GameFreak decided to cheat a little: in these two games, the regional dex and national dex use the same table (`data.pokedex.national`), and the other two tables mentioned here are ignored. They simply place a limiter in the `data.pokedex.national` data to limit it to 151 pokemon, which isn't too difficult, since a similar limiter already was in use for the hoenn dex. (Note that in Ruby/Sapphire/Emerald, every pokemon gets a regional-dex number, even if it's not in the regional dex.) You can edit the length of the regional dex using `scripts.pokedex.regional.length`.
 
-Anyway, that means that keeping the `hoennToNational` table in sync doesn't really matter for FireRed / LeafGreen. However, the functionality is still available, in case you choose to modify FireRed / LeafGreen to take advantage of these extra tables.
+Anyway, that means that keeping the `data.pokedex.hoennToNational` table in sync doesn't really matter for FireRed / LeafGreen. However, the functionality is still available, in case you choose to modify FireRed / LeafGreen to take advantage of these extra tables.
