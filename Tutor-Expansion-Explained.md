@@ -72,12 +72,12 @@ normalTutor:
     ldr   r0, [pc, <tutorMoveTable>]
     lsl   r1, r1, #1
     add   r1, r1, r0
-    ldrh  r0, [r1, #0]             @ r0 = (uint16)ROM[tutormoves + tutorID * 2]
+    ldrh  r0, [r1, #0]             @ r0 = (uint16)ROM[data.pokemon.moves.tutors + tutorID * 2]
 done:
     pop   {r1}
     bx    r1
 tutorMoveTable:
-    .word <tutormoves>
+    .word <data.pokemon.moves.tutors>
 ```
 
 The most important piece of logic is the section labeled `normalTutor`. Note that it
@@ -135,7 +135,7 @@ normalTutor:
     ldr   r1, [pc, <tutorTable>]
     lsl   r0, r0, #1
     add   r0, r0, r1
-    ldrh  r0, [r0, #0]    @ r0 = (uint16)ROM[tutorcompatibility + pokemonID * 2]
+    ldrh  r0, [r0, #0]    @ r0 = (uint16)ROM[data.pokemon.moves.tutorcompatibility + pokemonID * 2]
     asr   r0, r2          @ r0 >>= tutorMoveID
     mov   r1, #1
     and   r0, r1
@@ -145,7 +145,7 @@ cannotLearn:
     mov   r0, #0
     b     <done>
 tutorTable:
-    .word <tutorcompatibility>
+    .word <data.pokemon.moves.tutorcompatibility>
 canLearn:
     mov   r0, #1
 done:
@@ -187,13 +187,13 @@ and use the bottom 3 bits to select which bit we need.
 Psuedocode:
 ```
 GetTutorMove(tutorID):
-    moveID = ROM[tutormoves + tutorID*2]
+    moveID = ROM[data.pokemon.moves.tutors + tutorID*2]
 
 CanPokemonLearnTutorMove(pokemonID, tutorID):
     bytesPerPokemon = ceiling(tutormoves_count / 8)
     tutorByte = tutorID >> 3
     tutorBit  = tutorID & 7
-    isCompatible = ROM[tutorcompatibility + pokemonID*bytesPerPokemon + tutorByte] >> tutorBit
+    isCompatible = ROM[data.pokemon.moves.tutorcompatibility + pokemonID*bytesPerPokemon + tutorByte] >> tutorBit
 ```
 
 ### Editing Special 397
@@ -217,7 +217,7 @@ GetTutorMove:                 @ r0 = tutorID. At the end, r0 = moveID.
     ldrh  r0, [r0, r1]
     bx    lr
 tutormovestable:
-    .word <tutormoves>
+    .word <data.pokemon.moves.tutors>
 ```
 
 When you take out the special cases, this routine is actually really simple.
@@ -242,20 +242,20 @@ CanPokemonLearnTutorMove: @ r0=pokemonID, r1=tutorMoveID
     mov   r2, #7
     and   r1, r2          @ r1 = tutorBit
     ldr   r2, [pc, <tutorcompatibilitytable>]
-    ldrb  r0, [r2, r0]    @ r0 = ROM[tutorcompatibility + pokemonID*bytesPerPokemon + tutorByte]
+    ldrb  r0, [r2, r0]    @ r0 = ROM[data.pokemon.moves.tutorcompatibility + pokemonID*bytesPerPokemon + tutorByte]
     lsr   r0, r1          @ r0 isCompatible
     mov   r2, #1
     and   r0, r2
     bx    lr
 tutorcompatibilitytable:
-    .word <tutorcompatibility>
+    .word <data.pokemon.moves.tutorcompatibility>
 tutormoves_count:
-    .word ::tutormoves
+    .word ::data.pokemon.moves.tutors
 ```
 
 We removed the special cases and the input trimming.
 We also removed the push/pop logic since we don't need branch-link.
-And finally, we told HexManiac to keep the last word equal to tutormoves,
+And finally, we told HexManiac to keep the last word equal to data.pokemon.moves.tutors,
 so the routine will continue working as the user adds more tutors and expands the width.
 
 The new routine is much shorter than the original, so there's no need to move it.
