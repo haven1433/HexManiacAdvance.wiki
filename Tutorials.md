@@ -9,7 +9,7 @@ These tutorials were compiled from the community and cover many topics, basic an
 | Basic 4: Editing Shiny Odds                  | Greenphx          | [Wiki](https://github.com/haven1433/HexManiacAdvance/wiki/Basic-Tutorial-04:-Editing-Shiny-Odds) |
 | Basic 5: Editing Items                       | Starstruck Shiny            | [YouTube](https://youtu.be/r_ESkfgR1iY) |
 | Basic 6: Editing Trainers                    | Starstruck Shiny            | [YouTube](https://www.youtube.com/watch?v=NZoIevjHBsc&ab_channel=StarstruckShiny) |
-| Basic 7: Making a custom Overworld character | _It could be You!_          | _pending_ |
+| Basic 7: Making a custom Overworld character | King Cradi                  | [YouTube](https://www.youtube.com/watch?v=ptwcy02OIx0) |
 | Basic 8: Creating/Using patches              | Starstruck Shiny            | [YouTube](https://www.youtube.com/watch?v=oSP-RmC6gp8) |
 | Basic 9: Using HMA scripts                   | Starstruck Shiny            | [YouTube](https://youtu.be/UBcwRh-uADo) |
 | Basic 10: Editing Starter Pokemon            | EmiyaSora (Keyblade Friend) | [Wiki](https://github.com/haven1433/HexManiacAdvance/wiki/Basic-Tutorial-10:-Starter-Pokemon-Editing) |
