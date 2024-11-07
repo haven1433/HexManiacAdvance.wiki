@@ -9,6 +9,9 @@ https://www.youtube.com/watch?v=r_ESkfgR1iY
 ### Basic Tutorial #6: Trainer Editing
 https://www.youtube.com/watch?v=NZoIevjHBsc
 
+### Basic Tutorial #7: Making a Custom Overworld Character
+https://www.youtube.com/watch?v=ptwcy02OIx0
+
 ### Basic Tutorial #8: Creating & Applying Patches
 https://www.youtube.com/watch?v=oSP-RmC6gp8
 
