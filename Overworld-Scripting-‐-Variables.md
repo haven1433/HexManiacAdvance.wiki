@@ -123,8 +123,7 @@ The ROM hacker can write a test script that has something like `setvar [var numb
 
 ![Celadon City's Route 16 Gate script](https://i.imgur.com/ph0gIfv.png)
 
-This above image used an existing script to demonstrate the [Find Uses] feature, but the process is still the same.
+This above image used an existing script to demonstrate the [Find Uses] feature, but the process is still the same. Below is a sample search results tab that can show up if a variable number is already used.
 
 ![Search results for var. 405E](https://i.imgur.com/VfSQyDD.png)
 
-This is a sample search results tab that can show up if a variable number is already used.
