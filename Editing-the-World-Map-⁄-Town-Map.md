@@ -92,6 +92,6 @@ beginning of the palette, now, what if Does it not appear at the beginning of th
 another tool to edit the position of the palette? NO, for that we have HMA, the only thing we will do to
 bring our background color to the beginning of the palette is click on it and drag it keeping click, until the
 beginning of the palette, well, you see that it was not difficult?, perfect. We already finished the part of
-inserting our World Map, simply give "Crtl + S" and test. I hope they have not been heavy and I hope they
+inserting our World Map, simply give "Ctrl + S" and test. I hope they have not been heavy and I hope they
 have not had problems. Sorry for the spelling mistakes and mistakes I probably made explaining, it's not
 my thing, good luck and see you. 
