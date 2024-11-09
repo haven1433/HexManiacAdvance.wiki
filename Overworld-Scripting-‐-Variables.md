@@ -24,7 +24,7 @@ The variable aliases list can be found in the [`default.toml`](https://github.co
 | **`varResult`** | **`0x800D`** |
 | `varItemID` | `0x800E` |
 | `varLastTalked` | `0x800F` |
-| `varContestRank` | `0x8010` (TBA) |
+| `varContestRank` | `0x8010` |
 | `varContestCat` | `0x8011` |
 | `varMonBoxID` | `0x8012` |
 | `varMonBoxPos` | `0x8013` |
