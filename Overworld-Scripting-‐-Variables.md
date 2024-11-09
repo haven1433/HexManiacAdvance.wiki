@@ -121,10 +121,10 @@ Ruby and Sapphire's decomps make looking for unused variables trickier as their 
 
 The ROM hacker can write a test script that has something like `setvar [var number] [value]`. `[var number]` would be the variable number to check while `[value]` can be any integer. Afterwards, right-click the variable number, and click [Find Uses]. A new tab will open up that contains bytes and scripts that already use said variable. If no results were found, then the variable is unused by the ROM.
 
-![Celadon City's Route 16 Gate script](https://cdn.discordapp.com/attachments/1116807427967422525/1157742917604085820/image.png)
+![Celadon City's Route 16 Gate script](https://i.imgur.com/ph0gIfv.png)
 
 This above image used an existing script to demonstrate the [Find Uses] feature, but the process is still the same.
 
-![Search results for var. 405E](https://cdn.discordapp.com/attachments/561296209529274380/1157744647754498159/image.png)
+![Search results for var. 405E](https://i.imgur.com/VfSQyDD.png)
 
 This is a sample search results tab that can show up if a variable number is already used.
