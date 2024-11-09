@@ -110,9 +110,9 @@ This is probably the hardest part of this tutorial (and it's not really that har
 
 This shows Bulbsaur's front sprite,  what you see in the wild, and Bulbasuar's back sprite, and if you scroll down further you can see how that displays.
 
-Bulbasaur is cute and all, but we want to tweak him a little. If you hit the "Edit" button under Bulbasuar's Front Sprite.
+Bulbasaur is cute and all, but we want to tweak him a little. If you hit the "Edit" button under Bulbasuar's front sprite...
 
-![This image is temporary](https://cdn.discordapp.com/attachments/561296209529274380/1241847501397688392/image.png?ex=664bb01c&is=664a5e9c&hm=76ccdfe9ce6c09d2ec8795ff1aa64b57687ce4b7ab7b4f82c6d871c75b312bac&)
+<img src="https://i.imgur.com/yx02RqZ.png" width="650"></img>
 
 This is the in-house image editor for Hex Maniac Advance. In here you can change the image using the palette selected for that Pokémon! This is ideal for small tweaks and changes
 
