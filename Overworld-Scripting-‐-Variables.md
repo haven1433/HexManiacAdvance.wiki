@@ -82,11 +82,11 @@ To store this value for later use — as this particular variable can change wit
 # Script Tiles
 The reason why most script tiles cause the game to freeze upon being stepped on is that there are a few fields that the user left blank. 
 
-<img src="https://i.imgur.com/k4pc652.png" width="700" height="444"></img>
+<img src="https://i.imgur.com/k4pc652.png" width="700"></img>
 
 Notice that the `Trigger` field defaults to 0000. This is not a valid variable number. It will need to be changed to one of the valid variable numbers. Choose an unused variable number to have the most control over when a script tile can or cannot activate. The next heading will cover that. Script tiles check for the specified variable in the `Trigger` field.
 
-<img src="https://i.imgur.com/QQajVtS.png" width="700" height="468"></img>
+<img src="https://i.imgur.com/QQajVtS.png" width="700"></img>
 
 For this tutorial, the variable number 0x40FF will be used for the `Trigger` field. Notice that, in the image below, the preceding 0x was omitted. This field will always be in hexadecimal, so the 0x is implied.
 
