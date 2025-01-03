@@ -40,7 +40,6 @@ Battle Flags:
 | No Running            | `0x903` | Cannot run away during this battle | Yes |
 | No Catching/Running   | `0x904` | Cannot catch Pokémon or run away during this battle | Yes |
 | Trainer Catching      | `0x905` | Can catch trainer Pokémon during this trainer battle | Yes |
-| Exp Share             | `0x906` | All Pokémon gain experience after the battle | |
 | Double Battle         | `0x907` | The next battle will be a double battle, if possible | |
 | Smart Wild            | `0x90C` | The next wild Pokémon you face will use AI instead of random moves. | Yes |
 | Scale Wild Pokémon    | `0x90D` | Wild Pokémon levels will match your team's **lowest** level | |
