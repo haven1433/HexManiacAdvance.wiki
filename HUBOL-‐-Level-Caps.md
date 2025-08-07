@@ -22,4 +22,4 @@ Yes, you can also use `subvar`. If you have, for example, a quest where the play
 Remember to set the variable to the first level cap after getting the starter Pokémon; otherwise, the level cap will be 0!
 
 # Download
-The `.hma` script is currently available on Discord [here](https://cdn.discordapp.com/attachments/1116807427967422525/1400609268092239925/Level_caps_-_HUBOL.hma).
+The `.hma` script is currently available on Discord [here](https://cdn.discordapp.com/attachments/1116807427967422525/1400609268092239925/Level_caps_-_HUBOL.hma?ex=68952b87&is=6893da07&hm=47fe6f0d544a319bb4928d5255d049f4e2a263578b3937a8db5ba672e2107901&).
