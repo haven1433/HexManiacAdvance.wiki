@@ -23,7 +23,7 @@ Change that pointer to 2D4A94, which instead refers to the primary overworld til
 
 3) In the green box, you define the positions of the 3 colors that will act as illuminated colors during nighttime. These are usually the white or blue window lights of houses, for example. 
 
-### Paco chose positions C, D, and E in the palette (cause those are the index of the colors I've used for MY windows). Change them accordingly to the ones you want to use.
+### Paco chose positions C, D, and E in the palette (because those are the index of the colors they've used for _their_ windows). Change them accordingly to the ones you want to use.
 
 To summarize, every color at positions C, D, and E in palette set 8 will now be treated as a light source during night transitions.
 Furthermore, since we changed the pointer to use the main outdoor tileset (2D4A94), this behavior will now apply to all tilesets, as long as the maps are marked as outdoor.
