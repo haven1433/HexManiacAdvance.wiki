@@ -58,3 +58,4 @@ These tutorials were compiled from the community and cover many topics, basic an
 
 # HUBOL Tutorials
 * [Level Caps](https://github.com/haven1433/HexManiacAdvance/wiki/HUBOL-%E2%80%90-Level-Caps) by Defa
+* [Expanding the Day/Night System](https://github.com/haven1433/HexManiacAdvance/wiki/HUBOL-%E2%80%90-Extending-the-Day-%E2%81%84-Night-System-for-All-Outdoor-Maps) by PacoScarso
