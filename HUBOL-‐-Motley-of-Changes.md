@@ -7,6 +7,21 @@ Credits: YeahPotato
 
 Go to address `14C8306` and change `03` to `06`. Then, go to `1453A8A` and change `8D E7` to `00 00`. Now, all wild, egg, and gift Pokémon will generate with Perfect IVs. 
 
+# Fix & Expand the Back Sprites Table
+Credits: Defa and Invis
+
+By default, the palettes for Brendan and May backsprites are wrong in the CFRU. This `.hma` file will fix them so you can use them for the player character or in tag battles; plus, it also allows you to expand the back sprites table to let you add more Trainer backsprites.
+
+If you get an error window when applying the patch, select "Ignore" to apply it: it will still work.
+
+After applying the patch, in the Goto Menu, you will find `clearformat`. Go there, and then right click on the byte and select Clear Format.
+
+Whenever you add one new back sprite, you have to change the parameters (on the left) "sprite" under `graphics.trainers.palettes.back` and "c" under `graphics.trainers.sprites.back.enter` to the index of the new back sprite, as shown in the screenshot.
+
+<img width="389" height="559" alt="back sprites asset" src="https://github.com/user-attachments/assets/08eca4dd-894a-479b-84e0-73996ab9ffc9" />
+
+Attached [here](https://cdn.discordapp.com/attachments/1116807427967422525/1395461563950960842/Fix__Expand_backsprites_table_-_HUBOL.hma?ex=689637db&is=6894e65b&hm=8555c1fd2e5f2a87453d3ea8b90a240de461ed21ab372a23a0237b8bb0fc792a&) is the `.hma` script from the Discord server.
+
 # Using the Perfect IVs Table
 Credits: Defa, Sylinuser, and YeahPotato
 
