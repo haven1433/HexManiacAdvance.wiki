@@ -57,4 +57,4 @@ These tutorials were compiled from the community and cover many topics, basic an
 * [[What are HMA Scripts?]]
 
 # HUBOL Tutorials
-* [Level Caps](https://github.com) by Defa
+* [Level Caps](https://github.com/haven1433/HexManiacAdvance/wiki/HUBOL-%E2%80%90-Level-Caps) by Defa
