@@ -22,6 +22,62 @@ Whenever you add one new back sprite, you have to change the parameters (on the 
 
 Attached [here](https://cdn.discordapp.com/attachments/1116807427967422525/1395461563950960842/Fix__Expand_backsprites_table_-_HUBOL.hma?ex=689637db&is=6894e65b&hm=8555c1fd2e5f2a87453d3ea8b90a240de461ed21ab372a23a0237b8bb0fc792a&) is the `.hma` script from the Discord server.
 
+# Hail in Generation IX
+
+## Turning Hail Damage Off
+Credits: Defa
+
+To disable the passive damage from Hail, go to address `1474E14`, and change `00 21` to `08 E0`.
+
+## +50% Defense Boost to Ice-Types
+Credits: Defa and YeahPotato
+
+Add this routine to free space, and note the offset.
+
+```arm
+    ldrh  r2, [r3, #0]
+    mov   r3, #192
+    lsl   r3, r3, #1 @384, WEATHER_HAIL_ANY
+    tst   r2, r3
+    beq   checksandstorm
+    ldr   r3, [sp, #24]
+    mov   r1, #15 @TYPE_ICE
+    cmp   r3, #0
+    beq   skip1
+    ldr   r0, [r6, #8]
+    ldr   r3, =0x09490F71 @IsMonOfType
+    bl    linker
+    b     skip2
+skip1:
+    ldr   r0, [sp, #20]
+    ldr   r3, =0x094508C5 @IsOfType
+    bl    linker
+skip2:
+    cmp   r0, #0
+    beq   back
+    mov   r3, #15
+    ldr   r0, [r6, #36]
+    lsl   r2, r0, #0
+    mul   r2, r3
+    mov   r1, #10
+    lsl   r0, r2, #0
+    ldr   r3, =0x09400427 @__aeabi_uidiv
+    bl    linker
+    str   r0, [r6, #36]
+back:
+    ldr   r3, =0x0945EB6D @back to Stat Buffs - Attacker
+linker:
+    bx    r3
+checksandstorm:
+    mov   r3, #24
+    tst   r2, r3
+    beq   back
+    ldr   r3, =0x0945EB45 @back after hook
+    bx    r3
+```
+
+Go to `145EB3C`, and change `1A 88 18 23 1A 42 13 D0` to `00 4A 10 47 <offset+1>`.
+
 # Using the Perfect IVs Table
 Credits: Defa, Sylinuser, and YeahPotato
 
