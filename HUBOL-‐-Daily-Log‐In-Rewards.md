@@ -1,7 +1,5 @@
 Click [here](https://github.com/haven1433/HexManiacAdvance/wiki/Haven's-Unofficial-Build-Of-Leon's-Dynamic-Pokemon-Expansion---Complete-FireRed-Upgrade-Rombase) for HUBOL's main page. HUBOL is short for "Haven's Unofficial Build of Leon's dynamic Pokémon expansion."
 
-Credits: Defa, DontJoelMe - OceanBlue, and YeahPotato
-
 Also known as "Perrennial Per-Frame scripts."
 
 Credits: Defa
