@@ -55,3 +55,6 @@ These tutorials were compiled from the community and cover many topics, basic an
 
 # HMA Scripts
 * [[What are HMA Scripts?]]
+
+# HUBOL Tutorials
+* [Level Caps](https://github.com) by Defa
