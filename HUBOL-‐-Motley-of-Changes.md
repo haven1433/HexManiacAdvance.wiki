@@ -650,11 +650,8 @@ section2:
 
 </details>
 
-Image | Example Video
---|--
-<img width="271" height="271" alt="honeytree" src="https://github.com/user-attachments/assets/7c2620a6-8c60-4b58-aa0f-3b7c5d38947a" />|<video src="https://github.com/user-attachments/assets/00aedd3a-568e-4a1e-bc4d-f2bbc856a36e" width="271"></video>
-
-https://github.com/user-attachments/assets/4e310bee-b71c-4d38-868b-0e45cbb33635
+### Example Video
+https://github.com/user-attachments/assets/00aedd3a-568e-4a1e-bc4d-f2bbc856a36e
 # Pre-Battle Mugshots
 Credits: Shiny Miner
 
