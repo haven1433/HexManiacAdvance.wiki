@@ -96,6 +96,7 @@ When you import your sprite, you will get this pop-up with 3 options. Here is wh
 Because we created a new palette and changed the palette ID address for this sprite, the Greedy option only shows 9 sprites that will be broken. This is the correct number, as it is saying that the only sprites that have this palette are the one that you are working on and its 8 other frames. If the number is higher than 9, verify that you changed the palette ID correctly. Otherwise, Click [Greedy] now. 
 
 **Congratulations!** Your sprite has been added!
+
 <img width="248" height="319" alt="image" src="https://github.com/user-attachments/assets/f961c7f7-6f44-4f3f-829a-de464dba61a7" />
 
 ## Other Frames
