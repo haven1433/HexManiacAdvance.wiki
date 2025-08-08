@@ -7,6 +7,514 @@ Credits: YeahPotato
 
 Go to address `14C8306` and change `03` to `06`. Then, go to `1453A8A` and change `8D E7` to `00 00`. Now, all wild, egg, and gift Pokémon will generate with Perfect IVs. 
 
+# Fade Overworld Background Hack
+Credits: Invis and Yak Attack
+
+Add this to your `.toml` file:
+```
+[[NamedAnchors]]
+Name = '''graphics.gSpecificTilesetFades'''
+Address = 0x14BE604
+Format = '''[tilesetPointer<[isCompressed. isSecondary. unused: tileset<> pal<`ucp4:0123456789ABCDEF`> blockset<> animation<> attributes<>]1> paletteNumToFade. unused. index1. unused. color1:|t|red::.|green::.|blue::. index2. unused. color2:|t|red::.|green::.|blue::. index3. unused. color3:|t|red::.|green::.|blue::. tilesetPalFadeEnd: index4. unused. color4:|t|red::.|green::.|blue::. index5. unused. color5:|t|red::.|green::.|blue::. index6. unused. color6:|t|red::.|green::.|blue::. index7. unused. color7:|t|red::.|green::.|blue::. index8. unused. color8:|t|red::.|green::.|blue::. index9. unused. color9:|t|red::.|green::.|blue::. index10. unused. color10:|t|red::.|green::.|blue::. index11. unused. color11:|t|red::.|green::.|blue::. index12. unused. color12:|t|red::.|green::.|blue::. index13. unused. color13:|t|red::.|green::.|blue::. index14. unused. color14:|t|red::.|green::.|blue::. index15. unused. color15:|t|red::.|green::.|blue::. index16. unused. color16:|t|red::.|green::.|blue::. index17. unused. color17:]3'''
+```
+
+Insert the following routine into free space, and then place a pointer at address 070478: `<offset+1>`. It supports up to 768 entries by default, but it's a u32 - change it to 3*2^x (between 1 and 24) to get between 6 and 16777216 window lighting entries! You have to expand the table to 768, or else it will read garbage data.
+
+```arm
+1463CF8:
+    push  {r4-r7, lr}
+    ldr   r3, [pc, <1464014>] @ = 0x02037AB8
+    ldrb  r2, [r3, #8]
+    sub   sp, #76
+    str   r3, [sp, #32]
+    cmp   r2, #127
+    bls   <1463D08>
+    b     <1463F9C>
+1463D08:
+    mov   r3, #160
+    ldr   r4, [pc, <1464018>] @ = 0x040000D4
+    ldr   r0, [pc, <146401C>] @ = 0x020375F8
+    ldr   r1, [pc, <1464020>] @ = 0x040000D8
+    lsl   r3, r3, #19
+    str   r0, [r4, #0]
+    ldr   r2, [pc, <1464024>] @ = 0x80000200
+    str   r3, [r1, #0]
+    ldr   r3, [pc, <1464028>] @ = 0x040000DC
+    ldr   r5, [pc, <146402C>] @ = 0x02036DFC
+    str   r2, [r3, #0]
+    ldr   r2, [r3, #0]
+    ldrb  r2, [r5, #23]
+    str   r4, [sp, #52]
+    str   r0, [sp, #40]
+    str   r1, [sp, #56]
+    str   r3, [sp, #44]
+    cmp   r2, #9
+    bhi   <1463D3A>
+    mov   r3, #1
+    lsl   r3, r2
+    ldr   r2, [pc, <1464030>] @ = 785
+    tst   r3, r2
+    beq   <1463D3A>
+    b     <146400A>
+1463D3A:
+    ldr   r0, [pc, <1464034>] @ = 0x08079E0D
+    ldr   r3, [pc, <1464038>] @ = 0x08077651
+    bl    <146431E>
+    sub   r4, r0, #0
+    bne   <1463D50>
+    ldr   r3, [pc, <146403C>] @ = 0x0203E043
+    ldrb  r3, [r3, #0]
+    cmp   r3, #0
+    bne   <1463D50>
+    b     <1463F7C>
+1463D50:
+    ldr   r3, [pc, <1464040>] @ = 0x03005EA0
+    mov   r1, #10
+    ldrb  r0, [r3, #7]
+    ldrb  r7, [r3, #6]
+    bl    <1400426>
+    mov   r2, #6
+    lsl   r6, r7, #0
+    mul   r6, r2
+    lsl   r0, r0, #24
+    lsr   r0, r0, #24
+    ldr   r3, [pc, <1464044>] @ = 0x094BE6E8
+    add   r6, r6, r0
+    lsl   r6, r6, #2
+    add   r2, r3, r6
+    ldrb  r2, [r2, #2]
+    str   r2, [sp, #12]
+    mov   r2, #1
+    ldrh  r3, [r6, r3]
+    str   r3, [sp, #28]
+    ldr   r3, [sp, #32]
+    ldrb  r3, [r3, #7]
+    str   r2, [sp, #8]
+    cmp   r3, #127
+    bhi   <1463D90>
+    ldr   r2, [pc, <1464048>] @ = 0x02037F34
+    ldr   r3, [pc, <146404C>] @ = 1734
+    ldrb  r3, [r2, r3]
+    sub   r3, r3, #1
+    neg   r2, r3
+    adc   r2, r3
+    str   r2, [sp, #8]
+1463D90:
+    sub   r3, r4, #1
+    sbc   r4, r3
+    mov   r3, #128
+    ldr   r2, [pc, <1464050>] @ = 0xFFFF17FF
+    lsl   r3, r3, #4
+    neg   r4, r4
+    and   r4, r3
+    mov   r12, r2
+    lsl   r3, r4, #0
+    add   r3, r12
+    str   r3, [sp, #16]
+    ldr   r3, [pc, <1464054>] @ = 0x0203E049
+    ldrb  r2, [r3, #0]
+    str   r3, [sp, #60]
+    ldr   r3, [sp, #12]
+    str   r2, [sp, #36]
+    cmp   r3, r2
+    bne   <1463DC0>
+    ldr   r3, [pc, <1464058>] @ = 0x0203E04A
+    ldr   r2, [sp, #28]
+    ldrh  r3, [r3, #0]
+    cmp   r3, r2
+    bne   <1463DC0>
+    b     <1463ED6>
+1463DC0:
+    ldr   r3, [sp, #8]
+    cmp   r3, #0
+    bne   <1463DCE>
+    ldr   r0, [r5, #0]
+    ldr   r3, [pc, <146405C>] @ = 0x08059AD9
+    bl    <146431E>
+1463DCE:
+    mov   r4, #0
+    ldr   r6, [pc, <1464060>] @ = 0x0203C757
+    strb  r4, [r6, #0]
+    bl    <1463CE0>
+    cmp   r0, r4
+    bne   <1463DDE>
+    b     <1463FEA>
+1463DDE:
+    ldr   r3, [pc, <146402C>] @ = 0x02036DFC
+    ldr   r1, [r3, #0]
+    ldr   r3, [pc, <1464064>] @ = <graphics.gSpecificTilesetFades>
+    ldr   r0, [r1, #16]
+    ldr   r2, [r3, r4]
+    cmp   r0, r2
+    bne   <1463DEE>
+    b     <1463FA0>
+1463DEE:
+    ldr   r1, [r1, #20]
+    cmp   r1, r2
+    bne   <1463DF6>
+    b     <1463FA0>
+1463DF6:
+    add   r4, r4, #76
+    mov   r3, #228
+    lsl   r3, #8 @ Supports up to 256 entries by default, but it's a u32 - change to 3^x (between 1 and 24) to get between 6 and 16777216 (lol) entries
+    cmp   r4, r3
+    bne   <1463DDE>
+    mov   r3, #1
+1463DFE:
+    strb  r3, [r6, #0]
+    mov   r3, #0
+    str   r3, [sp, #20]
+1463E04:
+    ldr   r3, [sp, #20]
+    ldr   r2, [sp, #16]
+    lsl   r3, r3, #20
+    lsl   r2, r2, #31
+    bpl   <1463E7E>
+    ldr   r2, [sp, #28]
+    str   r2, [sp, #64]
+    ldr   r2, [sp, #20]
+    lsl   r4, r2, #5
+    ldr   r2, [pc, <1464068>] @ = 0x020371F8
+1463E18:
+    add   r4, r4, r2
+    ldr   r2, [pc, <146406C>] @ = 0x0203B830
+    lsr   r3, r3, #16
+    add   r2, r3, r2
+    str   r2, [sp, #24]
+    ldr   r2, [pc, <1464070>] @ = 0x0203B840
+    add   r3, r3, r2
+    str   r3, [sp, #48]
+1463E28:
+    ldrh  r5, [r4, #0]
+    cmp   r5, #0
+    beq   <1463E70>
+    ldr   r3, [sp, #24]
+    ldrb  r3, [r3, #0]
+    cmp   r3, #0
+    bne   <1463E70>
+    ldrb  r6, [r4, #0]
+    ldrb  r7, [r4, #1]
+    lsl   r6, r6, #27
+    lsl   r5, r5, #22
+    lsl   r7, r7, #25
+    lsr   r6, r6, #27
+    lsr   r5, r5, #27
+    lsr   r7, r7, #27
+    lsl   r3, r5, #0
+    str   r7, [sp, #0]
+    lsl   r2, r6, #0
+    ldr   r1, [sp, #12]
+    add   r0, sp, #64
+    bl    <1463AE8>
+    ldr   r3, [sp, #8]
+    strh  r0, [r4, #0]
+    cmp   r3, #0
+    bne   <1463E70>
+    lsl   r3, r5, #0
+    str   r7, [sp, #0]
+    lsl   r2, r6, #0
+    ldr   r1, [sp, #12]
+    add   r0, sp, #64
+    bl    <1463AE8>
+    mov   r3, #128
+    lsl   r3, r3, #3
+    strh  r0, [r4, r3]
+1463E70:
+    ldr   r3, [sp, #24]
+    ldr   r2, [sp, #48]
+    add   r3, r3, #1
+    add   r4, r4, #2
+    str   r3, [sp, #24]
+    cmp   r3, r2
+    bne   <1463E28>
+1463E7E:
+    ldr   r3, [sp, #16]
+    lsr   r3, r3, #1
+    str   r3, [sp, #16]
+    ldr   r3, [sp, #20]
+    add   r3, r3, #1
+    str   r3, [sp, #20]
+    cmp   r3, #16
+    bne   <1463E04>
+    mov   r2, r13
+    ldr   r3, [sp, #60]
+    ldrb  r2, [r2, #12]
+    strb  r2, [r3, #0]
+    mov   r2, r13
+    ldr   r3, [pc, <1464058>] @ = 0x0203E04A
+    ldrh  r2, [r2, #28]
+    strh  r2, [r3, #0]
+    ldr   r3, [sp, #8]
+    cmp   r3, #0
+    bne   <1463EB8>
+    lsl   r4, r3, #0
+1463EA6:
+    lsl   r0, r4, #0
+    add   r4, r4, #1
+    ldr   r3, [pc, <1464074>] @ = 0x0807AB75
+    lsl   r4, r4, #24
+    bl    <146431E>
+    lsr   r4, r4, #24
+    cmp   r4, #13
+    bne   <1463EA6>
+1463EB8:
+    ldr   r3, [sp, #36]
+    cmp   r3, #255
+    bne   <1463ED6>
+    ldr   r3, [sp, #52]
+    ldr   r2, [sp, #40]
+    str   r2, [r3, #0]
+    mov   r3, #160
+    ldr   r2, [sp, #56]
+    lsl   r3, r3, #19
+    str   r3, [r2, #0]
+    ldr   r3, [pc, <1464078>] @ = 0x80000100
+    ldr   r2, [sp, #44]
+    str   r3, [r2, #0]
+    ldr   r3, [sp, #44]
+    ldr   r3, [r3, #0]
+1463ED6:
+    ldr   r3, [sp, #12]
+    cmp   r3, #0
+    beq   <1463F7C>
+    mov   r4, #128
+    ldr   r7, [pc, <146407C>] @ = 0x0000FFFF
+    lsl   r4, r4, #1
+1463EE2:
+    mov   r5, #1
+    tst   r7, r5
+    beq   <1463F6C>
+    lsl   r0, r4, #0
+    bl    <1466BFC>
+    cmp   r0, #0
+    beq   <1463F6C>
+    cmp   r0, #5
+    beq   <1463F6C>
+    mov   r1, #0
+    ldr   r3, [sp, #28]
+    ldr   r2, [pc, <1464080>] @ = 0x0203C756
+    str   r3, [sp, #68]
+    ldrb  r2, [r2, #0]
+    lsr   r3, r4, #4
+    str   r1, [sp, #8]
+    cmp   r2, r1
+    beq   <1463F14>
+    ldr   r2, [pc, <1464084>] @ = 0x030030F0
+    ldr   r1, [pc, <1464088>] @ = 1081
+    ldrb  r2, [r2, r1]
+    lsr   r2, r5
+    bic   r5, r2
+    str   r5, [sp, #8]
+1463F14:
+    mov   r6, #0
+    ldr   r2, [pc, <146406C>] @ = 0x0203B830
+    lsl   r3, r3, #4
+    add   r3, r3, r2
+    str   r3, [sp, #16]
+1463F1E:
+    add   r5, r4, r6
+    lsl   r5, r5, #16
+    ldr   r3, [pc, <146401C>] @ = 0x020375F8
+    lsr   r5, r5, #16
+    lsl   r5, r5, #1
+    add   r1, r5, r3
+    ldrh  r3, [r1, #0]
+    cmp   r3, #0
+    beq   <1463F66>
+    ldr   r2, [sp, #16]
+    ldrb  r2, [r2, r6]
+    cmp   r2, #0
+    bne   <1463F66>
+    ldr   r2, [sp, #8]
+    cmp   r2, #0
+    beq   <1463F44>
+    ldr   r2, [pc, <146408C>] @ = 0x00007FFF
+    cmp   r3, r2
+    beq   <1463F66>
+1463F44:
+    ldrh  r3, [r1, #0]
+    ldrb  r2, [r1, #0]
+    ldrb  r1, [r1, #1]
+    lsl   r1, r1, #25
+    lsr   r1, r1, #27
+    lsl   r3, r3, #22
+    lsl   r2, r2, #27
+    lsr   r3, r3, #27
+    str   r1, [sp, #0]
+    lsr   r2, r2, #27
+    ldr   r1, [sp, #12]
+    add   r0, sp, #68
+    bl    <1463AE8>
+    mov   r3, #160
+    lsl   r3, r3, #19
+    strh  r0, [r5, r3]
+1463F66:
+    add   r6, r6, #1
+    cmp   r6, #16
+    bne   <1463F1E>
+1463F6C:
+    mov   r3, #128
+    add   r4, r4, #16
+    lsl   r4, r4, #16
+    lsr   r7, r7, #1
+    lsr   r4, r4, #16
+    lsl   r3, r3, #2
+    cmp   r4, r3
+    bne   <1463EE2>
+1463F7C:
+    mov   r2, #0
+    ldr   r3, [pc, <1464090>] @ = 0x02037AC8
+    str   r2, [r3, #0]
+    ldr   r3, [sp, #32]
+    ldrb  r3, [r3, #9]
+    add   r2, r2, #3
+    and   r3, r2
+    cmp   r3, #2
+    bne   <1463F9C>
+    ldr   r3, [sp, #32]
+    ldrb  r3, [r3, #7]
+    cmp   r3, #127
+    bls   <1463F9C>
+    ldr   r3, [pc, <1464094>] @ = 0x0807141D
+    bl    <146431E>
+1463F9C:
+    add   sp, #76
+    pop   {r4-r7, pc}
+1463FA0:
+    add   r3, r3, r4
+    ldrb  r5, [r3, #4]
+    cmp   r5, #11
+    beq   <1463FDC>
+1463FA8:
+    ldr   r3, [pc, <146406C>] @ = 0x0203B830
+    mov   r12, r3
+    ldr   r3, [pc, <1464064>] @ = <graphics.gSpecificTilesetFades>
+    lsl   r2, r5, #4
+    add   r3, r3, #6
+    add   r12, r2
+    add   r3, r3, r4
+1463FB6:
+    ldrb  r0, [r3, #0]
+    cmp   r0, #255
+    bne   <1463FBE>
+    b     <1463DF6>
+1463FBE:
+    ldr   r7, [pc, <1464068>] @ = 0x020371F8
+    add   r1, r0, r2
+    ldrh  r5, [r3, #2]
+    lsl   r1, r1, #1
+    strh  r5, [r1, r7]
+    ldr   r7, [sp, #8]
+    cmp   r7, #0
+    bne   <1463FD2>
+    ldr   r7, [sp, #40]
+    strh  r5, [r1, r7]
+1463FD2:
+    mov   r1, #1
+    mov   r5, r12
+    add   r3, r3, #4
+    strb  r1, [r5, r0]
+    b     <1463FB6>
+1463FDC:
+    ldr   r0, [pc, <1464098>] @ = 0x0809BBC1
+    ldr   r3, [pc, <1464038>] @ = 0x08077651
+    bl    <146431E>
+    cmp   r0, #0
+    beq   <1463FA8>
+    b     <1463DF6>
+1463FEA:
+    ldr   r3, [sp, #8]
+    cmp   r3, #0
+    bne   <1463FF8>
+    ldr   r0, [r5, #0]
+    ldr   r3, [pc, <146405C>] @ = 0x08059AD9
+    bl    <146431E>
+1463FF8:
+    mov   r2, #128
+    ldr   r3, [pc, <146409C>] @ = 0x081E5ED9
+    lsl   r2, r2, #2
+    mov   r1, #0
+    ldr   r0, [pc, <146406C>] @ = 0x0203B830
+    bl    <146431E>
+    mov   r3, #0
+    b     <1463DFE>
+146400A:
+    mov   r2, #0
+    ldr   r3, [pc, <1464054>] @ = 0x0203E049
+    strb  r2, [r3, #0]
+    b     <1463F7C>
+1464014:
+    .word 0x02037AB8
+1464018:
+    .word 0x040000D4
+146401C:
+    .word 0x020375F8
+1464020:
+    .word 0x040000D8
+1464024:
+    .word 0x80000200
+1464028:
+    .word 0x040000DC
+146402C:
+    .word 0x02036DFC
+1464030:
+    .word 0x00000311
+1464034:
+    .word 0x08079E0D
+1464038:
+    .word 0x08077651
+146403C:
+    .word 0x0203E043
+1464040:
+    .word 0x03005EA0
+1464044:
+    .word 0x094BE6E8
+1464048:
+    .word 0x02037F34
+146404C:
+    .word 0x000006C6
+1464050:
+    .word 0xFFFF17FF
+1464054:
+    .word 0x0203E049
+1464058:
+    .word 0x0203E04A
+146405C:
+    .word 0x08059AD9
+1464060:
+    .word 0x0203C757
+1464064:
+    .word <graphics.gSpecificTilesetFades>
+1464068:
+    .word 0x020371F8
+146406C:
+    .word 0x0203B830
+1464070:
+    .word 0x0203B840
+1464074:
+    .word 0x0807AB75
+1464078:
+    .word 0x80000100
+146407C:
+    .word 0x0000FFFF
+1464080:
+    .word 0x0203C756
+1464084:
+    .word 0x030030F0
+1464088:
+    .word 0x00000439
+146408C:
+    .word 0x00007FFF
+1464090:
+    .word 0x02037AC8
+1464094:
+    .word 0x0807141D
+1464098:
+    .word 0x0809BBC1
+146409C:
+    .word 0x081E5ED9
+```
+
 # Fix & Expand the Back Sprites Table
 Credits: Defa and Invis
 
