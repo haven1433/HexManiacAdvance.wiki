@@ -20,6 +20,9 @@ Format = '''[tilesetPointer<[isCompressed. isSecondary. unused: tileset<> pal<`u
 
 Insert the following routine into free space, and then place a pointer at address 070478: `<offset+1>`. It supports up to 768 entries by default, but it's a u32 - change it to 3*2^x (between 1 and 24) to get between 6 and 16777216 window lighting entries! You have to expand the table to 768, or else it will read garbage data.
 
+<details>
+<summary>Routine Code</summary>
+ 
 ```arm
 1463CF8:
     push  {r4-r7, lr}
@@ -514,6 +517,8 @@ Insert the following routine into free space, and then place a pointer at addres
 146409C:
     .word 0x081E5ED9
 ```
+ 
+</details>
 
 # Fix & Expand the Back Sprites Table
 Credits: Defa and Invis
