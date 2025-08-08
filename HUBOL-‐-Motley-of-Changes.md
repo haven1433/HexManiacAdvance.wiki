@@ -21,7 +21,7 @@ Format = '''[tilesetPointer<[isCompressed. isSecondary. unused: tileset<> pal<`u
 Insert the following routine into free space, and then place a pointer at address 070478: `<offset+1>`. It supports up to 768 entries by default, but it's a u32 - change it to 3*2^x (between 1 and 24) to get between 6 and 16777216 window lighting entries! You have to expand the table to 768, or else it will read garbage data.
 
 <details>
-<summary>Routine Code</summary>
+<summary>Routine Code (click me)</summary>
  
 ```arm
 1463CF8:
@@ -590,6 +590,45 @@ checksandstorm:
 ```
 
 Go to `145EB3C`, and change `1A 88 18 23 1A 42 13 D0` to `00 4A 10 47 <offset+1>`.
+
+# Pre-Battle Mugshots
+Credits: Shiny Miner
+
+Tutorial Battles need to be defined a specific way:
+
+```arm
+.equ VAR_PRE_BATTLE_MUGSHOT_STYLE, 0x503A
+.equ VAR_PRE_BATTLE_MUGSHOT_SPRITE, 0x503B
+
+.global Mugshot_script
+
+Mugshot_script:
+    msgbox BattleMe 0x6
+    setvar 0x8000 0xfefe
+    setvar VAR_PRE_BATTLE_MUGSHOT_STYLE 0x2
+    setvar VAR_PRE_BATTLE_MUGSHOT_SPRITE 0x0
+    trainerbattle3 0x3 0x146 0x100 LossMessage
+    end
+```
+
+Changes: You need to use the `trainerbattle 03` macro, and the var 0x8000 should be set to `0xFEFE`.
+
+This is the script invis made (You can use as a test):
+
+```
+section0: # BFAAC0
+  lock
+  faceplayer
+  setvar 0x8000 0xFEFE
+  trainerbattle 03 Franklin 0x100 auto
+  release
+  end
+```
+
+Note: This doesn't work for `trainerbattle 09`.
+
+<img width="240" height="160" alt="test-3" src="https://github.com/user-attachments/assets/f177a730-e98e-4884-87c9-4edb3051ff48" />
+
 
 # Using the Perfect IVs Table
 Credits: Defa, Sylinuser, and YeahPotato
