@@ -7,6 +7,17 @@ Credits: YeahPotato
 
 Go to address `14C8306` and change `03` to `06`. Then, go to `1453A8A` and change `8D E7` to `00 00`. Now, all wild, egg, and gift Pokémon will generate with Perfect IVs. 
 
+# Change Obedience Levels
+Credits: Defa
+
+- Go to `14427A4` → change `0A` (level 10) for 0 badges' obedience level.
+- Go to `1442822` → change `1E` (level 30) for 2 badges' obedience level.
+- Go to `144281A` → change `32` (level 50) for 4 badges' obedience level.
+- Go to `144281E` → change `46` (level 70) for 6 badges' obedience level.
+
+Apply obedience levels to Pokémon owned by the player:
+- Go to `1442574` → change `50 D0` to `00 00`. 
+
 # Fade Overworld Background Hack
 Credits: Invis and Yak Attack
 
