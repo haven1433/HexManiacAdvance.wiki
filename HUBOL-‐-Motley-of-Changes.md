@@ -602,6 +602,59 @@ checksandstorm:
 
 Go to `145EB3C`, and change `1A 88 18 23 1A 42 13 D0` to `00 4A 10 47 <offset+1>`.
 
+# Instant Honey Tree Script
+Credits: Invis
+
+It's basically a similar version to YeahPotato's Headbutt tree script from #other-resources. It's suggested to set the encounter rate for this to 100.
+Use a signpost event set to "Facing Any" for this. The palette codes for the colours used in the tree: 2BBD, 2B39, 2693, 2A10, 21AC, 196B, 2CC6, 1909.
+
+<details>
+<summary> Code (click me) </summary>
+
+```
+section0: 
+  lockall
+  checkitem Honey 1
+  if.no.goto <section1>
+  msgbox.yesno <auto>
+{
+Do you want to put some honey on
+this tree to attract Pokemon?
+}
+  if.no.goto <section2>
+  removeitem Honey 1
+  msgbox.default <auto>
+{
+[player] puts some honey on
+the tree.
+}
+  closeonkeypress
+  special RockSmashWildEncounter
+  releaseall
+  end
+
+section1: 
+  msgbox.default <auto>
+{
+This tree looks like a good place to
+attract wild Pokemon with honey.
+}
+  releaseall
+  end
+
+section2: 
+  closeonkeypress
+  releaseall
+  end
+```
+
+</details>
+
+Image | Example Video
+--|--
+<img width="271" height="271" alt="honeytree" src="https://github.com/user-attachments/assets/7c2620a6-8c60-4b58-aa0f-3b7c5d38947a" />|<video src="https://github.com/user-attachments/assets/00aedd3a-568e-4a1e-bc4d-f2bbc856a36e" width="271"></video>
+
+https://github.com/user-attachments/assets/4e310bee-b71c-4d38-868b-0e45cbb33635
 # Pre-Battle Mugshots
 Credits: Shiny Miner
 
