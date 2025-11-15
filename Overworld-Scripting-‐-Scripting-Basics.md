@@ -5,6 +5,7 @@ So you know [what event scripts are](https://github.com/haven1433/HexManiacAdvan
 # Introduction
 This scripting tutorial will hone in on individual commands that are commonly used when configuring NPCs and map scripts in the overworld, as well as how scripts are divided up in Hex Maniac Advance (HMA) and what the `<auto>` argument does. Having the information on what these commands do will allow ROM hack developers to get the most out of this API; in other words, they can create characters and overworld events that work exactly how they want them to work.
 
+**There is also a [video version](https://www.youtube.com/watch?v=iHd8VKNZCCY) by Invis that teaches scripting for beginners for you to check out!**
 
 # Sections
 Many preexisting and user-created scripts have branching code so that different things can happen when running a single script. These variations could be attributed to the player's progression in the game, random chance, or whether or not the player has room for more Pokémon/items. Regardless of the reasoning, HMA divides code segments into sections to make the whole script easier to follow, and they're labeled by numbers (`section0`, `section1`, and so on) instead of locations in the ROM.
