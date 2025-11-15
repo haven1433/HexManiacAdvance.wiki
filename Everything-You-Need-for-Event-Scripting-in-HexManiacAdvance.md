@@ -19,9 +19,10 @@
 | ID | Tutorial  | Description |
 | -- | --------- | ----------- |
 | O11 | [[Trainer Encounters]] | Using the trainer template and editing NPC trainers on the fly. |
-| O12 | [[Legendary Pokémon Encounters]] | Creating events for legendary Pokémon |
+| O12 | [[Legendary Pokémon Encounters]] | Creating events for legendary Pokémon. |
 | O13 | [Differentiating XSE's and HMA's Script Editors](https://www.youtube.com/watch?v=l9L6k_gvo8c) | Comparing command syntax, shortcuts, and more. |
 | O14 | [Multichoices](https://youtu.be/tkbsgpzvNko) | Constructing boxes of options for the player to select from. |
+| O15 | [Comparing Similar Scripting Commands](https://www.youtube.com/watch?v=MikZPrUP21k) | Differentiating HMA's sound, text box, and movement commands. |
 
 ## Guest Tutorials:
 
