@@ -53,6 +53,7 @@ These tutorials were compiled from the community and cover many topics, basic an
 * [Forcing a Silent Pokémon Evolution in FireRed](https://github.com/haven1433/HexManiacAdvance/wiki/Silent-Pok%C3%A9mon-Evolutions-Tutorial) by Mechanical / Ben
 * [Inserting THUMB Code](https://youtu.be/gbihXV8i13w) by Starstruck Shiny ([Part 1](https://youtu.be/gbihXV8i13w)) ([Part 2](https://youtu.be/Tv0AhiQAlws))
 * [Editing Song Loop Properties (ft. Sappy)](https://www.pokecommunity.com/threads/tutorial-how-to-replace-fanfares-and-non-looping-songs-with-fully-looped-tracks-in-gen-3-games.537885/) by Joey Zeed
+* [Tile & Block Editing](https://www.youtube.com/watch?v=Tv_nyGHqtTE) by Invis
 
 # HMA Scripts
 * [[What are HMA Scripts?]]
