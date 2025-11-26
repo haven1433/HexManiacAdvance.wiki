@@ -92,7 +92,7 @@ The syntax is pretty simple:
 
 If your move doesn't have a space in its name, you don't need the quotes around it (but it also doesn't hurt).
 
-Above this is also the pointer for the Pokémon's move learnset. Trainers and Wild versions of the Pokémon may call to this to find out what moves a Pokémon should know from level up (usually just learning the "last four.")
+Above this is also the pointer for the Pokémon's move learnset. Trainers and Wild versions of the Pokémon may call to this to find out what moves a Pokémon should know from level up (usually just learning the "last four.").
 
 If you add more moves than the Pokémon initially knew into its move pool, then it's pointers will update! For instance...
 
@@ -114,7 +114,7 @@ Bulbasaur is cute and all, but we want to tweak him a little. If you hit the "Ed
 
 <img src="https://i.imgur.com/yx02RqZ.png" width="650"></img>
 
-This is the in-house image editor for Hex Maniac Advance. In here you can change the image using the palette selected for that Pokémon! This is ideal for small tweaks and changes
+This is the in-house image editor for Hex Maniac Advance. In here you can change the image using the palette selected for that Pokémon! This is ideal for small tweaks and changes.
 
 The tools available are a select tool, a simple pencil, a fill bucket and a color picker tool. Simple, but also very much for touch ups. You'll also notice beneath the tools are a blue dot and an empty hexagon. Switching between the two will change the sprite being displayed, with the first one being the default sprite, and the second one being the "animation" sprite.
 
@@ -123,6 +123,8 @@ Anyway, here's our little touch up!
 ![he put his foot down](https://i.imgur.com/B9TmVOD.png)
 
 Bear in mind if you edit a sprite, it'll get moved (like when we made the length of the list moves longer).
+
+Notice Bulbasaur's beige background. That never shows up in-game because the top-left color in the palette is for transparency, and it just is colored beige for this Pokémon.
 
 
 ## Changing Sprites
@@ -136,7 +138,7 @@ If you're adding a future 'mon into Emerald, then go to PokeAPI online to downlo
 If you're drawing your own sprite of a future 'mon or even a fakemon, then that's great! Just bear in mind the following limits:
 
 - Sprites must be 64x64.
-- Sprites cannot contain more than 16 discrete colors, with the first color at index 0 being used as a transparent color.
+- Sprites cannot contain more than 16 discrete colors, **with the first color at index 0 (the top left) being used as a transparent color.**
 - Opacity is not supported beyond a binary "see-through" / "not see-through" (no half visible pixels here).
 
 ![enter image description here](https://i.imgur.com/BreXpZ4.png)
