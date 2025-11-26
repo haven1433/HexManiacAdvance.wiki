@@ -21,3 +21,9 @@ There are a handful of empty spaces in between. **You _can_ edit them, but there
 In the Pokémon table, click on one of the "?" slots. For the three times that you see "This is used by 25 pointers.", you will need to click [Repoint] and [All] so that HMA makes the necessary copies. You will then be able to edit the sprites freely.
 
 You can use the `givePokemon` command to give players one of the "?" slots to bypass the Pokédex.
+
+## Can I edit Pokémon Radical Red (or some other ROM hack)?
+You cannot. Hex Maniac Advance is not designed for editing other people's ROM hacks. Lots of them have data shifted around that Hex Maniac Advance cannot pick up on, so if you tried to open the ROM yourself, you might not see every Pokémon, table, item, etc. There are ROM bases like SCADE and HUBOL you can use if you want a head start in making your own ROM hack.
+
+## How do I add new abilities?
+Adding abilities is actually a lot harder than adding moves. While you can go to `data.abilities.names` and expand the table with the [Add _n_ New] button, all of the abilities' _effects_ are hard-coded in the battle mechanics themselves. Thus, it is difficult to change how much health a Pokémon needs to be at for its Blaze boost to activate (for instance), and it is almost impossible to add more speed-boosting abilities like Slush Rush and Sand Rush. There are some guides out there that will help you add certain abilities, such as [this one](https://www.pokecommunity.com/threads/ability-resource-thread.343264/) from PokéCommunity, and there is [a guide](https://youtu.be/UBcwRh-uADo?si=7U68svTZcUBhnPli&t=475) for using an HMA script that adds Pixilate-style abilities.
