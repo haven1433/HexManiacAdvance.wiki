@@ -2,7 +2,7 @@
 # The Goal
 This tutorial lets you add type-changing abilities to FireRed. Pokemon with these abilities change all moves of one type to another, similar to the later generation abilities **Pixilate, Normalize, Galvanize, and Refrigerate**. You can also provide power boosts, like how [Pixilate](https://bulbapedia.bulbagarden.net/wiki/Pixilate_(Ability)) gives a 20% boost to normal-turned-fairy moves.
 
-Download the script: [Right click this text and choose `Save link as...`](https://raw.githubusercontent.com/haven1433/HexManiacAdvance/master/src/HexManiac.WPF/Scripts/ability_type_swaps.hma).
+Download the script: [Right click this text, choose `Save link as...`, and save it as an HMA file](https://raw.githubusercontent.com/haven1433/HexManiacAdvance/refs/heads/master/src/HexManiac.WPF/Scripts/Add%20Mechanics%20From%20Later%20Generations/AnyGame_PixilateStyleAbilities.hma).
 
 # Using the Script
 0. _(Optional)_ **If you haven't edited your move stats table format, you can skip this step.** Open this script in your favorite text editor and modify the line that mentions `BattleMove.type` if you've adjusted where your moves store their type. Likewise, you may want to change the part that mentions `BattleMove.power`. For example, if you've used HMA's move expansion routine, you'll want to change the type offset from `#2` to `#3`, and the power offset from `#1` to `#2`.
