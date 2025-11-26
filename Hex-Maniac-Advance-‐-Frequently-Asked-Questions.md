@@ -41,3 +41,15 @@ How will I know which tables are safe to expand? First, make backups of your ROM
 This one's interesting. You certainly can replace this type with a new type, but Eggs will have that type, and the type will not be physical nor special. This means that, by default, ???-type attacks will deal no damage.
 
 If you want to add the Fairy type to your ROM, you can follow [this guide](https://youtu.be/UBcwRh-uADo?si=UN7MWou7SYa13v2c&t=269) and keep the ??? type intact. Things like HUBOL and the CFRU often add the Fairy type for you.
+
+## HMA crashed! What do I do?
+If this happens, click [Copy a crash message to the clipboard]. You can report an issue on GitHub or join our Discord by clicking on the corresponding link. On Discord, paste your crash log in #hma-bug-reports and describe what happened before the crash. If you are on an older version of HMA, you should get a newer version because the bug you might be facing could have been fixed already.
+
+It's recommended to save your file often when editing your ROM hack. If HMA crashes, it's safer to quit without saving.
+
+## HMA showed a debug assert! What do I do?
+If you see a message that looks like this:
+
+<img src="https://i.imgur.com/mlDaElh.png" width=350>
+
+...then HMA hasn't quite crashed, but there is a conflict with your game data and the data HMA is trying to show. Click [Debug], and copy the stack trace. If you haven't already joined our Discord server, click [Report] to join. Paste the stack trace in #hma-bug-reports, as well as what you were doing prior to this pop-up. Regardless of the circumstance, HMA should _never_ show any debug asserts!
