@@ -18,4 +18,7 @@ Below is an explanation of all of the types of header scripts, as well as exampl
 | Dive Warp     | Run after the player dives or emerges | Only used to determine whether the player should emerge in the sealed chamber |
 | Return to Field | Run after exiting bag or finishing battle, but not when entering a map. Used rarely, when something must only happen on reload. | Trainer Town (2-10) to show sprites |
 
+# Making Your Own Map Scripts
+[![Thumbnail of King Cradi's Map Script Tutorial](https://i.ytimg.com/vi/6GBPpVugw60/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBQ0YQWLYf-waVAIXISqPie5zbZ5w)](https://youtu.be/6GBPpVugw60)
 
+King Cradi has a more in-depth video guide on map scripting for ROM hackers to watch: It also covers some examples and use cases.
