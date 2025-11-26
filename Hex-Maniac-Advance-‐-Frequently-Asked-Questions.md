@@ -27,3 +27,10 @@ You cannot. Hex Maniac Advance is not designed for editing other people's ROM ha
 
 ## How do I add new abilities?
 Adding abilities is actually a lot harder than adding moves. While you can go to `data.abilities.names` and expand the table with the [Add _n_ New] button, all of the abilities' _effects_ are hard-coded in the battle mechanics themselves. Thus, it is difficult to change how much health a Pokémon needs to be at for its Blaze boost to activate (for instance), and it is almost impossible to add more speed-boosting abilities like Slush Rush and Sand Rush. There are some guides out there that will help you add certain abilities, such as [this one](https://www.pokecommunity.com/threads/ability-resource-thread.343264/) from PokéCommunity, and there is [a guide](https://youtu.be/UBcwRh-uADo?si=7U68svTZcUBhnPli&t=475) for using an HMA script that adds Pixilate-style abilities.
+
+## Can I extend any table using the [Add _n_ New] button?
+Absolutely not! Lots of tables are actually _unsafe_ to expand, even though they let you press that button. Some of the main tables that are not safe to expand include Pokémon (both names and stats), Moves, Move Tutors, TMs, Trainers, and Pokédex entries. There are some tables that are safe to expand, however, such as abilities, trainer classes, and the big wild Pokémon table. 
+
+Some tables need a "light switch" to become safe to extend. Click [Utilities], and hover over [Expand]. A few tables can be extended after clicking their corresponding utility; namely, moves and move tutors.
+
+How will I know which tables are safe to expand? First, make backups of your ROM so that you aren't punished for making mistakes. Second, ask us in the Discord server!
