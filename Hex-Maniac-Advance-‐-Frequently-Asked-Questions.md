@@ -36,3 +36,8 @@ Absolutely not! Lots of tables are actually _unsafe_ to expand, even though they
 Some tables need a "light switch" to become safe to extend. Click [Utilities], and hover over [Expand]. A few tables can be extended after clicking their corresponding utility; namely, moves and move tutors.
 
 How will I know which tables are safe to expand? First, make backups of your ROM so that you aren't punished for making mistakes. Second, ask us in the Discord server!
+
+## Can I edit the ??? type?
+This one's interesting. You certainly can replace this type with a new type, but Eggs will have that type, and the type will not be physical nor special. This means that, by default, ???-type attacks will deal no damage.
+
+If you want to add the Fairy type to your ROM, you can follow [this guide](https://youtu.be/UBcwRh-uADo?si=UN7MWou7SYa13v2c&t=269) and keep the ??? type intact. Things like HUBOL and the CFRU often add the Fairy type for you.
