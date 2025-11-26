@@ -11,3 +11,13 @@ HUBOL is short for "Haven's Unofficial Build of Leon's DPE/CFRU Rombase." It's a
 
 ## Can I get Generation 9 Pokémon?
 Not really. The HUBOL only adds Pokémon from generations 4 to 8, and there hasn't been a ROM base compatible with Hex Maniac Advance that contains the Paldea roster. You will have to manually replace existing Pokémon to fit in the generation 9 Pokémon.
+
+## Can I edit the "?" slots between Celebi and Treecko?
+<img src="https://i.imgur.com/yZPPnh6.png" width=700>
+
+There are a handful of empty spaces in between. **You _can_ edit them, but there are caveats.** Note that all 25 spaces share the same palettes, sprites, and cries. These slots are hard-coded to use Unown's cry. Also, there are no Pokédex entries for these slots, so catching them in Pokémon Emerald will cause crashes. Some of these problems can be worked around, however.
+
+### Solutions
+In the Pokémon table, click on one of the "?" slots. For the three times that you see "This is used by 25 pointers.", you will need to click [Repoint] and [All] so that HMA makes the necessary copies. You will then be able to edit the sprites freely.
+
+You can use the `givePokemon` command to give players one of the "?" slots to bypass the Pokédex.
