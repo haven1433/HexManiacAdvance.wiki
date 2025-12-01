@@ -10,7 +10,7 @@ HUBOL is short for "Haven's Unofficial Build of Leon's DPE/CFRU Rombase." It's a
 [This page](https://github.com/haven1433/HexManiacAdvance/wiki/Haven's-Unofficial-Build-Of-Leon's-Dynamic-Pokemon-Expansion---Complete-FireRed-Upgrade-Rombase) has some more information. Note that this is only available for **FireRed v1.0** and not other base ROMs.
 
 ## Can I get Generation 9 Pokémon?
-Not really. The HUBOL only adds Pokémon from generations 4 to 8, and there hasn't been a ROM base compatible with Hex Maniac Advance that contains the Paldea roster. You will have to manually replace existing Pokémon to fit in the generation 9 Pokémon.
+Not really. The HUBOL only adds Pokémon from generations 4 to 8, and there hasn't been a ROM base compatible with Hex Maniac Advance that contains the Paldea roster. You will have to manually replace existing Pokémon to fit in the generation 9 Pokémon. **Also,** there are no plans on making this a feature built into HMA.
 
 ## Can I edit the "?" slots between Celebi and Treecko?
 <img src="https://i.imgur.com/yZPPnh6.png" width=700>
