@@ -53,3 +53,6 @@ If you see a message that looks like this:
 <img src="https://i.imgur.com/mlDaElh.png" width=350>
 
 ...then HMA hasn't quite crashed, but there is a conflict with your game data and the data HMA is trying to show. Click [Debug], and copy the stack trace. If you haven't already joined our Discord server, click [Report] to join. Paste the stack trace in #hma-bug-reports, as well as what you were doing prior to this pop-up. Regardless of the circumstance, HMA should _never_ show any debug asserts!
+
+## Can I delete maps? Can I "start fresh" by having no maps at all?
+No to both of these. It's always better to leave a map unused. Maps don't take _that much_ space, and your game could run into other issues (like crashes) if it tries to load such a deleted map by other means. As for a clean slate, it would be very, very tedious to remake all the new houses, Pokémon Centers/Marts, and routes. Editing the connections of different maps will still save time and work in the long run.
