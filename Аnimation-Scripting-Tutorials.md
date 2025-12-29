@@ -7,3 +7,7 @@ Some moves from later generations might not necessarily use the existing graphic
 ## Recoloring Move Particles [(video)](https://www.youtube.com/watch?v=KnYBjgV8A_o)
 
 This tutorial demonstrates making a few later-generation move animations that are based off of existing animations, but with recolored graphics. Expanding the table of move particles is recommended to avoid jeopardizing vanilla moves' animations. Not all move animations can be used with different particle colors because of limitations with the `createvisualtask` command (as opposed to the lax `createsprite` command).
+
+## Mixing & Matching Move Particles [(video)](https://www.youtube.com/watch?v=KjoV5cVBCpE)
+
+This tutorial also demonstrates making a few move animations from later generations that are based off of existing animations; however, we will switch out entire move particles instead of just color palettes. Different move particles have different sizes and number of animation frames (distinct sprites in the same "slot"), so there are changes you will need to make in the sprite template data (referenced by a `createsprite` command) so that the animation does not play out weirdly. 
