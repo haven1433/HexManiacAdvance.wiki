@@ -23,9 +23,10 @@
 | O13 | [Differentiating XSE's and HMA's Script Editors](https://www.youtube.com/watch?v=l9L6k_gvo8c) | Comparing command syntax, shortcuts, and more. |
 | O14 | [Multichoices](https://youtu.be/tkbsgpzvNko) | Constructing boxes of options for the player to select from. |
 | O15 | [Comparing Similar Scripting Commands](https://www.youtube.com/watch?v=MikZPrUP21k) | Differentiating HMA's sound, text box, and movement commands. |
+| O16 | Scrolling Multichoices | Constructing boxes of options that can scroll up and down. [[Emerald]](https://www.youtube.com/watch?v=Jd8p_u-pS48) [[FireRed]](https://youtu.be/dtzvCKoG42A)
 
 ## Guest Tutorials:
 
 | Tutorial | Author |
 | -------- | ------ |
-| [How To Make Starter Pokemon Selection](https://www.youtube.com/watch?v=5SEvoaIxpNo&t=1s&ab_channel=KingCradi) | King Cradi |
+| [How To Make Starter Pokémon Selection](https://www.youtube.com/watch?v=5SEvoaIxpNo&t=1s&ab_channel=KingCradi) | King Cradi |
