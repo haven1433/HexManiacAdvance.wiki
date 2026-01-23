@@ -54,6 +54,7 @@ These tutorials were compiled from the community and cover many topics, basic an
 * [Inserting THUMB Code](https://youtu.be/gbihXV8i13w) by Starstruck Shiny ([Part 1](https://youtu.be/gbihXV8i13w)) ([Part 2](https://youtu.be/Tv0AhiQAlws))
 * [Editing Song Loop Properties (ft. Sappy)](https://www.pokecommunity.com/threads/tutorial-how-to-replace-fanfares-and-non-looping-songs-with-fully-looped-tracks-in-gen-3-games.537885/) by Joey Zeed
 * [Tile & Block Editing](https://www.youtube.com/watch?v=Tv_nyGHqtTE) by Invis
+* [Teambuilding Strategies](https://youtu.be/bsleiJoHnws) by Starstruck Shiny
 
 # HMA Scripts
 * [[What are HMA Scripts?]]
