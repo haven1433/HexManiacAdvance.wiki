@@ -55,8 +55,8 @@ These tutorials were compiled from the community and cover many topics, basic an
 * [Editing Song Loop Properties (ft. Sappy)](https://www.pokecommunity.com/threads/tutorial-how-to-replace-fanfares-and-non-looping-songs-with-fully-looped-tracks-in-gen-3-games.537885/) by Joey Zeed
 * [Tile & Block Editing](https://www.youtube.com/watch?v=Tv_nyGHqtTE) by Invis
 * [Teambuilding Strategies](https://youtu.be/bsleiJoHnws) by Starstruck Shiny
-* [Removing FireRed's Tutorial](https://youtu.be/Gir74sYZQtU) by DontJoelMe
-* [Transparent Text boxes in FireRed/HUBOL](https://github.com/haven1433/HexManiacAdvance/issues/65535) by Aeon961 and Omile961
+* [Removing FireRed's Tutorial](https://youtu.be/B5DWXeqfD4I) by DontJoelMe
+* [Transparent Text boxes in FireRed/HUBOL](https://www.youtube.com/watch?v=rOMKT-HtnQ0) by Aeon961 and Omile961
 
 # HMA Scripts
 * [[What are HMA Scripts?]]
