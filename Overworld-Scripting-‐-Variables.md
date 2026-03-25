@@ -97,7 +97,7 @@ The `Elevation` field is more of a map-editor attribute. This field determines w
 ## Caution
 One important thing about script tiles is that the script will always be executing when the player is on one of them (if all conditions were met). If the script ends, it starts back up again. There is a way to prevent this infinite loop and force the script to run once. 
 
-In the script, there must be a command present to alter the value of the variable that is being checked. The `setvar` command is the most recommended command to use, but `addvar` and `subvar` can also be used, depending on the scenario/use cases of the particular variable. For instance, the above script tile checks to see if varable 0x4050 is set to 3. If the tile's script has a `setvar 0x4050 1` command that will always be executed, then the conditions for the script tile will no longer be met, and the player will no longer be stuck until the game is reset.
+In the script, there must be a command present to alter the value of the variable that is being checked. The `setvar` command is the most recommended command to use, but `addvar` and `subvar` can also be used, depending on the scenario/use cases of the particular variable. For instance, the above script tile checks to see if variable 0x4050 is set to 3. If the tile's script has a `setvar 0x4050 1` command that will always be executed, then the conditions for the script tile will no longer be met, and the player will no longer be stuck until the game is reset.
 
 # Choosing an Unused Variable
 
