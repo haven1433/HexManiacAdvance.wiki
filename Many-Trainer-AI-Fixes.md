@@ -71,3 +71,49 @@ Search the address **2DD75D [EM]** or **1DB3A3 [FR]**.
 ```
 
 The Pursuit (2DD845 in Emerald or 1DB48B in Fire Red) and Curse (2DD645 in Emerald or 1DB293 in Fire Red) scripts should also be modified in case you have edited Ghost to be special and Dark to be physical: just change every `if_equal 7` to `if_equal 11`. In case HMA doesn't let you edit Curse, just change 2DD648 and 2DD650 (Both in Emerald) or 1DB296 and 1DB29E (Both in Fire Red) from 07 to 11.
+
+# [EM/FR] How to fix trainer AI (Sandstorm and Hail checks during semi-invunerable moves)
+
+From the pokeemerald repo: "The scripts for checking type-resistance to weather for semi-invulnerable moves are swapped. The result is that the AI is encouraged to stall while taking damage from weather."
+
+The way to fix this is going to address **2DDA3D [EM]** or **1DB677 [FR].** You will see:
+
+[EM]
+``` if_status target 128 <2DDAAC>
+  if_status2 target 0x10000000 <2DDAAC>
+  if_status3 target 4 <2DDAAC>
+  get_weather
+  if_equal 3 <2DDA6D>
+  if_equal 2 <2DDA88>
+  goto <2DDA98>
+```
+[FR]
+```  if_status target 128 <1DB6E6>
+  if_status2 target 0x10000000 <1DB6E6>
+  if_status3 target 4 <1DB6E6>
+  get_weather
+  if_equal 3 <1DB6A7>
+  if_equal 2 <1DB6C2>
+  goto <1DB6D2>
+```
+
+Just swap the addresses in the if_equals:
+
+[EM]
+```  if_status target 128 <2DDAAC>
+  if_status2 target 0x10000000 <2DDAAC>
+  if_status3 target 4 <2DDAAC>
+  get_weather
+  if_equal 3 <2DDA88> 
+  if_equal 2 <2DDA6D>
+  goto <2DDA98>
+```
+[FR]
+```  if_status target 128 <1DB6E6>
+  if_status2 target 0x10000000 <1DB6E6>
+  if_status3 target 4 <1DB6E6>
+  get_weather
+  if_equal 3 <1DB6C2>
+  if_equal 2  <1DB6A7>
+  goto <1DB6D2>
+```
