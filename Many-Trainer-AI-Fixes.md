@@ -10,7 +10,8 @@ Search the address **2DD75D [EM]** or **1DB3A3 [FR]**.
 2. You should see this code:
 
 [EM]
-```  get_type 1
+```  
+  get_type 1
   if_equal 7 <2DD77C>
   get_type 3
   if_equal 7 <2DD77C>
@@ -20,7 +21,8 @@ Search the address **2DD75D [EM]** or **1DB3A3 [FR]**.
 ```
 
 [FR]
-``` get_type 1
+``` 
+  get_type 1
   if_equal 7 <1DB3C2>
   get_type 3
   if_equal 7 <1DB3C2>
@@ -31,7 +33,8 @@ Search the address **2DD75D [EM]** or **1DB3A3 [FR]**.
 
 **Change it to:**
 [EM]
-```  get_type 0
+```  
+  get_type 0
   if_equal 7 <2DD77C>
   get_type 2
   if_equal 7 <2DD77C>
@@ -40,7 +43,8 @@ Search the address **2DD75D [EM]** or **1DB3A3 [FR]**.
   goto <2DD78A>`
 ```
 [FR]
-``` get_type 0
+``` 
+  get_type 0
   if_equal 7 <1DB3C2>
   get_type 2
   if_equal 7 <1DB3C2>
@@ -52,7 +56,8 @@ Search the address **2DD75D [EM]** or **1DB3A3 [FR]**.
 **If you have edited Ghost to be special and Dark to be physical, their IDs are swapped, so change it to this instead:**
 
 [EM]
-```  get_type 0
+```  
+  get_type 0
   if_equal 17 <2DD77C>
   get_type 2
   if_equal 17 <2DD77C>
@@ -61,7 +66,8 @@ Search the address **2DD75D [EM]** or **1DB3A3 [FR]**.
   goto <2DD78A>
 ```
 [FR]
-```  get_type 0
+```  
+  get_type 0
   if_equal 17 <1DB3C2>
   get_type 2
   if_equal 17 <1DB3C2>
@@ -79,7 +85,8 @@ From the pokeemerald repo: "The scripts for checking type-resistance to weather 
 The way to fix this is going to address **2DDA3D [EM]** or **1DB677 [FR].** You will see:
 
 [EM]
-``` if_status target 128 <2DDAAC>
+``` 
+  if_status target 128 <2DDAAC>
   if_status2 target 0x10000000 <2DDAAC>
   if_status3 target 4 <2DDAAC>
   get_weather
@@ -88,7 +95,8 @@ The way to fix this is going to address **2DDA3D [EM]** or **1DB677 [FR].** You 
   goto <2DDA98>
 ```
 [FR]
-```  if_status target 128 <1DB6E6>
+```   
+  if_status target 128 <1DB6E6>
   if_status2 target 0x10000000 <1DB6E6>
   if_status3 target 4 <1DB6E6>
   get_weather
@@ -100,7 +108,8 @@ The way to fix this is going to address **2DDA3D [EM]** or **1DB677 [FR].** You 
 Just swap the addresses in the if_equals:
 
 [EM]
-```  if_status target 128 <2DDAAC>
+```  
+  if_status target 128 <2DDAAC>
   if_status2 target 0x10000000 <2DDAAC>
   if_status3 target 4 <2DDAAC>
   get_weather
@@ -109,11 +118,35 @@ Just swap the addresses in the if_equals:
   goto <2DDA98>
 ```
 [FR]
-```  if_status target 128 <1DB6E6>
+```  
+  if_status target 128 <1DB6E6>
   if_status2 target 0x10000000 <1DB6E6>
   if_status3 target 4 <1DB6E6>
   get_weather
   if_equal 3 <1DB6C2>
   if_equal 2  <1DB6A7>
   goto <1DB6D2>
+```
+
+# [EM/FR] How to fix trainer AI (Façade)
+Normally, trainer AI checks if the target is statused to use Façade, but it should check if the user is statused.
+
+Go to address **2DDAF7 [EM]** or **1DB731 [FR]**, and change 00 to 01.
+
+The script goes from
+
+[EM and FR]
+``` 
+  if_not_status target 216 <section0>
+  score 1
+  end
+```
+
+To
+
+[EM and FR]
+``` 
+  if_not_status user 216 <section0>
+  score 1
+  end
 ```
