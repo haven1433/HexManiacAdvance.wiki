@@ -150,3 +150,76 @@ To
   score 1
   end
 ```
+
+# [EM] How to fix trainer AI (Protect Spam)
+
+I think this is the most important fix.
+
+If you have played Gen 3, you may have noticed how frequently the AI uses Protect. (It almost always uses it on the first turn if there is no weather move.) This is due to a programming error: the AI checks if your last move **HASN'T** been Lock-On or MInd Reader (meaning, almost always); if it is the case, the AI prioritizes Protect. In order to fix this, we have to modify the code so the AI prioritizes protect if your last move **HAS** been Lock-On or MInd Reader.
+
+1. Go to scripts.battle.ai.trainer and the CheckViability. Search for the address **2DD694**.
+
+2. You should see this code:
+
+```
+  get_protect_count user
+  if_more_than 1 <2DD75A>
+  if_status user 128 <2DD751>
+  if_status2 user 0x10000000 <2DD751>
+  if_status3 user 32 <2DD751>
+  if_status2 user 0x000F0000 <2DD751>
+  if_status3 user 4 <2DD751>
+  if_status3 user 6144 <2DD751>
+  if_has_move_with_effect target HealHalfSelf <2DD751>
+  if_has_move_with_effect target RaiseDefenseAndImproveRollingMoves <2DD751>
+  if_status target 128 <2DD730>
+  if_status2 target 0x10000000 <2DD730>
+  if_status3 target 32 <2DD730>
+  if_status2 target 0x000F0000 <2DD730>
+  if_status3 target 4 <2DD730>
+  if_status3 target 6144 <2DD730>
+  get_last_used_move target
+  get_move_effect_from_result
+  if_not_equal 94 <2DD730>
+  goto <2DD732>
+```
+
+Just change:
+`if_not_equal 94 <2DD730>` to `if_equal 94 <2DD730>`.
+
+That's it.
+
+# [FR] How to fix trainer AI (Protect Spam)
+
+(It's the same situation as in Emerald, but the addresses are different.)
+
+1. Go to scripts.battle.ai.trainer and the CheckViability. Search for the address **1DB2E2**.
+
+2. You should see this code:
+
+```
+  get_protect_count user
+  if_more_than 1 <1DB3A0>
+  if_status user 128 <1DB397>
+  if_status2 user 0x10000000 <1DB397>
+  if_status3 user 32 <1DB397>
+  if_status2 user 0x000F0000 <1DB397>
+  if_status3 user 4 <1DB397>
+  if_status3 user 6144 <1DB397>
+  if_has_move_with_effect target HealHalfSelf <1DB397>
+  if_has_move_with_effect target RaiseDefenseAndImproveRollingMoves <1DB397>
+  if_status target 128 <1DB37E>
+  if_status2 target 0x10000000 <1DB37E>
+  if_status3 target 32 <1DB37E>
+  if_status2 target 0x000F0000 <1DB37E>
+  if_status3 target 4 <1DB37E>
+  if_status3 target 6144 <1DB37E>
+  get_last_used_move target
+  get_move_effect_from_result
+  if_not_equal 94 <1DB37E>
+  goto <1DB380>
+```
+
+Just change `if_not_equal 94 <1DB37E>` to `if_equal 94 <1DB37E>`.
+
+That's it.
