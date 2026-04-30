@@ -58,6 +58,7 @@ These tutorials were compiled from the community and cover many topics, basic an
 * [Removing FireRed's Tutorial](https://youtu.be/B5DWXeqfD4I) by DontJoelMe
 * [Transparent Text boxes in FireRed/HUBOL](https://www.youtube.com/watch?v=rOMKT-HtnQ0) by Aeon961 and Omile961
 * [Two-Line Ability Descriptions](https://www.youtube.com/watch?v=CZu4rJekBXA) by Starstruck Shiny
+* [[Many Trainer AI Fixes]] by MeKomoATuPrima
 
 # HMA Scripts
 * [[What are HMA Scripts?]]
