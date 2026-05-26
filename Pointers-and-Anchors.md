@@ -64,3 +64,6 @@ Select any byte in the data, then type `^`, followed by a name and optionally a 
 And then hit space to commit the anchor. If the data can be interpreted as text, you'll see the change immediately. If it can't, HMA will display an error.
 
 For more information about adding new anchors with formats, see the [[Formats]] page.
+
+# Learn More
+To learn more about pointers and anchors, watch [this tutorial](https://www.youtube.com/watch?v=7r-1HyYchHM) by Invis. It also covers their relation with the ``.toml`` file each ROM has.
