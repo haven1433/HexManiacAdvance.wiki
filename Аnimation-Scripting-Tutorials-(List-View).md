@@ -1,3 +1,5 @@
+These tutorials are centered around creating and editing move animations for the Generation III handheld games. All move animations use their own scripting language (denoted by the `asc` formatting in Hex Maniac Advance) to configure their appearance during battles. It aims to teach ROM hackers the basics and intricacies of animation scripting and using the different elements of move animations to make new moves stand out from the existing ones. The ordering of these tutorials can change at any time.
+
 [PC-Friendly Version](https://github.com/haven1433/HexManiacAdvance/wiki/%D0%90nimation-Scripting-Tutorials)
 
 ## Expanding Move Particles [(video)](https://youtu.be/2wQnJMhmnaQ)
