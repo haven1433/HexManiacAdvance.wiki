@@ -544,7 +544,8 @@ Whenever you add one new back sprite, you have to change the parameters (on the 
 
 <img width="389" height="559" alt="back sprites asset" src="https://github.com/user-attachments/assets/08eca4dd-894a-479b-84e0-73996ab9ffc9" />
 
-Attached [here](https://cdn.discordapp.com/attachments/1116807427967422525/1395461563950960842/Fix__Expand_backsprites_table_-_HUBOL.hma?ex=689637db&is=6894e65b&hm=8555c1fd2e5f2a87453d3ea8b90a240de461ed21ab372a23a0237b8bb0fc792a&) is the `.hma` script from the Discord server.
+Attached <a href="https://raw.githubusercontent.com/ShinyTillDawn/HexManiacArchival/refs/heads/main/.hma%20Scripts/CFRU-specific/Fix%20%26%20Expand%20back%20sprites%20table%20-%20HUBOL.hma" download>here</a> is the `.hma` script from the Discord server. Right-click and select "Save link as..." once the page opens up.
+
 
 # Hail in Generation IX
 
