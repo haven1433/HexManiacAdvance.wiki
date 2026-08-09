@@ -59,6 +59,7 @@ These tutorials were compiled from the community and cover many topics, basic an
 * [Transparent Text boxes in FireRed/HUBOL](https://www.youtube.com/watch?v=rOMKT-HtnQ0) by Aeon961 and Omile961
 * [Two-Line Ability Descriptions](https://www.youtube.com/watch?v=CZu4rJekBXA) by Starstruck Shiny
 * [[Many Trainer AI Fixes]] by MeKomoATuPrima
+* [[New Field Moves Via the Party Menu & How to Add a Reskinned Clone of Rock Smash]] by Tamamushi Erika and Defa
 
 # HMA Scripts
 * [[What are HMA Scripts?]]
