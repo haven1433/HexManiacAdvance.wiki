@@ -70,3 +70,4 @@ These tutorials were compiled from the community and cover many topics, basic an
 * [Perennial Per-Frame Script (Daily Log-In Rewards)](https://github.com/haven1433/HexManiacAdvance/wiki/HUBOL-%E2%80%90-Daily-Log%E2%80%90In-Rewards) by Defa
 * [Trainer Sliding Messages & In‐Battle Music Changes](https://github.com/haven1433/HexManiacAdvance/wiki/HUBOL-%E2%80%90-Trainer-Sliding-Messages-&-In%E2%80%90Battle-Music-Changes) by Defa, DontJoelMe, and Invis
 * [Adding New Overworld Sprites & Particles](https://github.com/haven1433/HexManiacAdvance/wiki/HUBOL-%E2%80%90-Adding-New-Sprites-&-Particles) by DontJoelMe
+* [How to Re-enable the Ash Falling Weather](https://github.com/haven1433/HexManiacAdvance/wiki/HUBOL-%E2%80%90-Reenabling-the-Ash-Falling-Weather) by Tamamushi Erika
