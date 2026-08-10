@@ -75,3 +75,19 @@ Our new code grew in size, which means it worked. Now, I've circled a couple of 
 In my hack, I have a brick sprite at overworld sprite index number 179, which translates to 0xB3 in hex, so I am going to change the red circled byte from 0x60 to 0xB3, so that Brick Break's code checks if there's a brick in front of the player instead of a cracked rock.
 
 (figure 16)
+
+Now that the red byte has been changed to the correct overworld sprite index, we're going to look at the orange circle now. This is the pointer to the script that will play when we execute our new field move. For this example, I'm just going to make Brick Break perform a text box that says "test." This test script is located at 903F70, so we'll replace the pointer with <903F70>.
+
+(figure 17)
+
+Now that all of this is done, we're going to take note of the offset located at the yellow byte. In my example, this byte is at 903E99. This offset is important in the next step.
+
+(figure 18)
+
+Remember the **cursor callback table**? Go back to the offest that you repointed this table to. At the very end of this table, write down a pointer to the offset of the yellow circled byte, followed by `0D 00 00 00`. In my case, I'm writing `<903E99> 0D 00 00 00`:
+
+(figure 19)
+
+And we're done! We have successfully caused the game to execute a script when using a newly-added field move from the party menu when facing a specific NPC Overworld sprite.
+
+(figures 20 & 21)
