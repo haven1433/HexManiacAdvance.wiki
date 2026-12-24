@@ -52,7 +52,7 @@ Would you like a Smeargle?
   end
 
 section1: # FFFE30
-  givePokemon SMEARGLE 5 ???????? 0 0 0     # Grants the Smeargle at Level 5.
+  givePokemon SMEARGLE 5 ???????? 0 0 0     # Grants the Smeargle at Level 5, holding no item.
   msgbox.autoclose <auto>
 {
 You received a Smeargle!
