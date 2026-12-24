@@ -31,6 +31,7 @@ These tutorials were compiled from the community and cover many topics, basic an
 * [[Getting HexManiacAdvance to recognize extra pokemon added with PGE]]
 * [[Everything You Need for Event Scripting in HexManiacAdvance]]
 * [Animation Scripting Tutorials for Moves](https://github.com/haven1433/HexManiacAdvance/wiki/%D0%90nimation-Scripting-Tutorials)
+* [[THUMB Assembly Coding Tutorials]]
 
 # Videos
 * [How to edit Text](https://www.youtube.com/watch?v=FPqmbglCKKQ&feature=youtu.be)
